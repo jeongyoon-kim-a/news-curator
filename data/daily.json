@@ -1,64 +1,24 @@
 {
-  "generated_at": "2026-11-29T01:55:16.529355+00:00",
-  "total_articles": 11,
+  "generated_at": "2026-11-30T02:31:42.182851+00:00",
+  "total_articles": 12,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 3,
+      "count": 1,
       "articles": [
         {
-          "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-          "summary": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-          "published": "2026-11-28T10:15:53+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-          "summary": "Alphabet Inc.’s Google has expressed interest in renting more computing capacity from SpaceX, Elon Musk said on social media early Saturday without elaborating.",
-          "published": "2026-11-28T12:41:48+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSnVTR3g3MDBGemJZSkQ2UjZNUk9PbEpvQWo4eHJlcldXTDR0NG9QRlVkcmN2RW80cVpqbEE0Z2JGUE5SeTE1eVpleGtiUk9lRlRDR3J0YXhQS2YxTEhxdmN3cFZZWk52WHc?oc=5",
-          "summary": "스페이스X 우주 데이터센터 100만기 승인에 과학계 반발 &nbsp;&nbsp; AI타임스",
-          "published": "2026-11-28T08:09:45+00:00",
+          "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\" - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xb1EzbXEzN3FMcTRRYVVtM0ZPVFpRaTBNU1RPTjhSVmVXMXdXeWFfcUl4cHRIMDczUFJYRjB3YVZkM002TEN5S2tSNGZFTWRoNEVIT0VGd3g2dnk0WU1hUGJFb0FfT3ZpWFE?oc=5",
+          "summary": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\" &nbsp;&nbsp; AI타임스",
+          "published": "2026-11-29T05:48:52+00:00",
           "source_key": "aitimes",
           "source_name": "AI타임스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 6,
+          "score": 11,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 8,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -70,22 +30,22 @@
     },
     "bigtech": {
       "display_name": "빅테크",
-      "count": 7,
+      "count": 8,
       "articles": [
         {
-          "title": "클라우드 먹통에 속수무책인 기업들…기존 재해복구론 한계",
-          "link": "https://zdnet.co.kr/view/?no=20261128080743",
-          "summary": "[지디넷코리아]글로벌 클라우드와 인공지능(AI) 서비스 장애가 잇따르면서 기업의 기존 재해복구(DR) 전략에도 변화가 필요하다는 분석이 나왔다. 외부 서비스 의존도가 높아진 상황에서 시스템이 정상화되기만을 기다리기보다 장애 중에도 필수 업무를 이어갈 수 있는 대체 수단을 확보하는 것이 중요해지고 있다.28일 글로벌 시장조사기관 가트너가 발간한 '사이버 공격과 클라우드·서비스형 소프트웨어(SaaS) 장애 발생 시 비즈니스 연속성' 보고서에 따르면, 기업이 직접 통제할 수 없는 IT 서비스 장애가 늘어나면서 기존 재해복구 체계만으로는 업무 중단에 대응하기 어려워지고 있다.이달 마이크로소프트(MS) 365와 워크데이에서 하루 안팎의 서비스 장애가 발생했다. 지난 9월에는 MS 애저 클라우드 18개 리전에서 장애가 발생했으며 10월에는 구글 클라우드 런던 지역 내 가용 영역(존)에서 약 8시간 동안 서비스 장애가 이어졌다. 아마존웹서비스(AWS)도 지난 5월 미국 북버지니아 지역에서 장애를",
-          "published": "2026-11-29T00:22:51+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+          "link": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+          "summary": "The cloud-computing giant is gearing up&nbsp;to sell chips to other companies but must persuade them its silicon is good enough.",
+          "published": "2026-11-29T22:00:05+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 13,
+          "score": 14,
           "score_breakdown": {
-            "keyword": 9,
-            "source": 1,
+            "keyword": 8,
+            "source": 3,
             "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -93,105 +53,99 @@
           "event_labels": []
         },
         {
-          "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\" - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nSVRHZmcxOFhsQVFXNDlEbDlUeXNyVmtYNXJsTXF4eG8xTGdZZGoxMDkwT3hrVG9jRElhUlRUZFh1WVNjd1doRXI2QXdNYm45bGlkT2NEbFIxdHgtUXZReUQ0T3ZXV1dGVGc?oc=5",
-          "summary": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\" &nbsp;&nbsp; AI타임스",
-          "published": "2026-11-28T03:02:54+00:00",
+          "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+          "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
+          "published": "2026-11-29T18:00:00+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYXd3MDh3eFRaWDRoRktRMVI0a0cyTnN1V0p4UzJpZlNCNGlQVVlfWTJRUTBmVHBfWGxzRjdOWFB4QXg3M3VNcE13M0h3U1RCVl81SkpWaEI0R2FzZll5MGJaeUpWV29BTFBBdkxnTHk?oc=5",
+          "summary": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-11-29T22:39:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Netflix, Fox and Amazon Compete for the Next World Cup",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-11-29/netflix-fox-and-amazon-compete-for-the-next-world-cup",
+          "summary": "The World Cup just set TV records. Why are so many media giants skipping the next one?",
+          "published": "2026-11-29T23:30:01+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\" - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqOG1NQVEtQ1otTGh1WjBRX0tVY0N0ajlvUG0tTlhMcDVtZHlSbmpIeEdOQ0V6eV9RLUdSblZsZkt1MlVYTW50MDFKRGozanJOMk9kOFdKV0dOM0RDZzMzbTVKcGlPLVQ2Wnc?oc=5",
+          "summary": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\" &nbsp;&nbsp; AI타임스",
+          "published": "2026-11-29T07:40:27+00:00",
           "source_key": "aitimes",
           "source_name": "AI타임스",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 9,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 2,
             "recency": 1,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "\"美정보당국, 젠슨 황 불륜 상대 간첩 증거 찾지 못해\"",
-          "link": "https://zdnet.co.kr/view/?no=20261128130441",
-          "summary": "[지디넷코리아]미국 정보당국이 젠슨 황 엔비디아 최고경영자(CEO)와 불륜 관계였던 중국 기술 기업 임원 앨리스 황이 중국 정보기관 지시로 황 CEO를 감시했다는 증거를 찾지 못했다고 월스트리트저널(WSJ)이 28일(현지시간) 보도했다. WSJ에 따르면 미국 당국자들은 지난 24일 최고 기밀 브리핑에서 미 의회 보좌진에게 이 같은 내용을 전달했다. 브리핑에는 중앙정보국(CIA), 연방수사국(FBI), 국가정보국장실(ODNI), 국가안보국(NSA) 당국자들이 참석했다. 이들은 상·하원 정보위원회와 양원 지도부 보좌진에게 현재까지 조사 결과를 설명했다. 논의 내용에 정통한 관계자들은 미국이 현재까지 수집한 증거상 앨리스 황과 황 CEO의 관계가 중국의 조직적 공작이 아닌 연인 관계였을 가능성이 크다고 전했다. 다만 일부 관계자는 새 정보를 확보하면 이러한 평가가 달라질 수 있다고 덧붙였다. 앨리스 황은 엔비디아 반도체를 중국으로 밀수한 혐의를 받는 메가스피드의 고위 임원이었다.브리핑 진",
-          "published": "2026-11-28T06:36:17+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "LGU+, 30일 5G SA 전국 상용화",
-          "link": "https://zdnet.co.kr/view/?no=20261129003531",
-          "summary": "[지디넷코리아]LG유플러스가 30일부터 5G 단독모드(SA) 서비스를 전국에서 시작한다. 애플 아이폰 17·18 시리즈와 삼성전자 갤럭시 S26 시리즈, 갤럭시 Z폴드7·Z플립7·Z플립7 FE 이용자가 우선 대상이다.LG유플러스는 이들 단말을 쓰는 통합요금제 가입자 가운데, 가입자 은닉 식별자(SUCI)를 지원하는 유심이나 eSIM을 가진 고객부터 단독모드를 적용한다고 29일 밝혔다. SUCI는 휴대전화가 통신망에 접속할 때 가입자 고유번호를 암호화하는 5G 표준 보안 기술이다. 대상 단말은 제조사 펌웨어 업데이트를 거쳐야 단독모드를 쓸 수 있으며, 지원 단말은 제조사별 업데이트 일정에 맞춰 늘린다.기존 비단독모드(NSA)는 망 접속과 제어를 LTE망이 맡고 데이터 전송에만 5G망을 썼다. 단독모드는 접속과 제어, 데이터 전송을 모두 5G망에서 처리한다. LG유플러스는 이를 통해 웹 접속 시간이 줄고 단말 배터리 효율도 높아질 수 있다고 설명했다.이용 조건과 업데이트 방법은 LG유플",
-          "published": "2026-11-29T00:00:03+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
-          "link": "https://zdnet.co.kr/view/?no=20261129025205",
-          "summary": "[지디넷코리아]\"엔비디아 GPU가 중국으로 우회반출 됐다는 증거는 없다. 그레이스 블랙웰 시스템은 거의 2톤이다. 그런 것을 주머니나 백팩에 넣고 다닐 수는 없다(2025년 5월, 타이베이).\"\"데이터센터용 GPU 시스템은 무게는 2톤에 부품 150만 개로 구성됐다. 가끔 누군가 엔비디아 GPU가 밀수된다고 하는데 정말 그런지 한 번 보고 싶다(같은 해 12월, 미국 CSIS에서).\"젠슨 황 엔비디아 CEO가 자사 GPU의 중국 우회반출 의혹이 불거질 때마다 했던 말들이다. 그러나 그의 발언이 설득력을 잃게 될 정황이 최근 포착됐다.미국 정부 허가 없이 중국으로 반출할 수 없는 최신 AI 시스템인 그레이스 블랙웰 기반 서버가 중국 상하이 소재 데이터센터에 설치된 사실이 드러난 것이다.블룸버그는 27일(현지시간) \"중국 상하이의 '양쯔강 삼각주 프로젝트' 데이터센터에서 엔비디아 블랙웰 울트라 GPU 기반 GB300 NVL72 서버 랙이 확인됐다\"고 보도했다. GB300은 미국 수출통제",
-          "published": "2026-11-29T00:12:32+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "화웨이 하모니OS 1억대...독자 앱 생태계 만들었다",
-          "link": "https://zdnet.co.kr/view/?no=20261128160909",
-          "summary": "[지디넷코리아]화웨이의 독자 운영체제 하모니OS 5·6·7을 탑재한 기기가 1억대를 넘어섰다. 미국의 제재로 신형 스마트폰에 구글 플레이를 탑재할 수 없게 된 화웨이가 안드로이드 앱 호환을 중단하고 독자 운영체제로 전환한 지 약 2년 만이다. 올해 3분기 중국 본토 스마트폰 판매에서 하모니OS가 차지한 비중은 22%로 애플 iOS(18%)를 앞섰다.화웨이에 따르면 하모니OS 5·6·7을 탑재한 스마트폰, 태블릿, PC가 지난 16일 기준 1억대를 넘어섰다. 하모니OS에서 이용할 수 있는 앱과 서비스는 46만개, 등록 개발자는 1200만명을 각각 넘어섰다. 지난 2019년 미국 상무부가 화웨이를 수출 제한 명단에 올리자 구글은 화웨이와 일부 거래를 중단했다. 화웨이는 공개 소스인 안드로이드 코드를 계속 쓸 수 있었지만 신형 스마트폰에 구글플레이와 유튜브, 지메일 등 구글 앱을 탑재하는 데 필요한 라이선스를 확보할 수 없게 됐다. 구글 플레이에서 앱을 내려받던 해외 이용자에게는 새 화웨",
-          "published": "2026-11-28T07:09:09+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "中데이터센터에 탑재된 엔비디아 첨단 칩 … 젠슨 황 '첫 시험대' - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EX2Jxb0JpYXZHcXJqOWxlam5xMkhyaFpnQVV5dVhCTHN3UVBTaHBCdHlSVmxsUVlJSlBXRWxZZEE5ZUZySV81WjRWSGVFbUR0dGc?oc=5",
+          "summary": "中데이터센터에 탑재된 엔비디아 첨단 칩 … 젠슨 황 '첫 시험대' &nbsp;&nbsp; 매일경제",
+          "published": "2026-11-29T08:35:07+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 8,
           "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
+            "keyword": 5,
+            "source": 2,
             "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -199,20 +153,40 @@
           "event_labels": []
         },
         {
-          "title": "사이트 여는 것만으로도 해킹…텔레그램, 구형 iOS 보안 경고",
-          "link": "https://zdnet.co.kr/view/?no=20261128153922",
-          "summary": "[지디넷코리아]텔레그램 창업자인 파벨 두로프가 아이폰 사용자들을 대상으로 한 대규모 해킹 위협을 경고하고, 개인 데이터 보호를 위해 iOS를 최신 버전으로 업데이트할 것을 권고했다.콤메르산트, 베스티, 이즈베스티야 등 여러 외신은 이 같은 내용을 28일(현지시간) 보도했다.두로프는 \"사용자들의 아이폰이 대규모로 해킹당하고 있다. iOS가 조금이라도 오래되면 모든 데이터가 위험에 처한다. 해킹에는 단지 사이트를 여는 것만으로 충분할 수 있다\"고 말했다.텔레그램은 구형 iOS 버전 사용자들에게 보안 경고 알림을 발송했고, 두로프는 이 알림의 스크린샷을 X에 공개하며 대규모 해킹 위협을 경고했다. 그러면서 사용자들이 개인 데이터를 보호하려면 운영체제를 즉시 업데이트해야 한다고 강조했다.애플의 공식 대응이나 추가 업데이트 계획은 아직 보도되지 않았다.애플은 2025년 3월 iOS 18.3.2 업데이트를 배포하며 웹킷(WebKit) 브라우저 엔진의 취약점을 해결한 바 있다. 당시 애플은 \"악",
-          "published": "2026-11-28T06:45:51+00:00",
+          "title": "UK Streaming Services Viewers to Pay BBC License Fee, Times Says",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
+          "summary": "UK viewers of streaming services including Netflix and Amazon Prime Video will have to pay the BBC license fee under plans to reform the way the public service broadcaster is funded, the Sunday Times reported.",
+          "published": "2026-11-29T09:06:56+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "잡코리아, 'AI 이력서 에이전트' 출시...\"30년 채용 데이터 활용\"",
+          "link": "https://zdnet.co.kr/view/?no=20261130092237",
+          "summary": "[지디넷코리아]잡코리아는 구직자 접점의 인공지능(AI) 서비스 확대 일환으로 자체 채용 데이터를 활용해 구직자의 이력서 작성 부담을 줄이고 서류 전형 경쟁력을 높이는 'AI 이력서 에이전트'를 선보인다고 30일 밝혔다.새 서비스는 AI가 서류의 보완점을 알려주는 데 그치지 않고 실제 문서를 고치는 작업까지 맡는 것이 특징이다. 잡코리아 개인회원은 별도 비용 없이 ▲PC ▲모바일 웹 ▲애플리케이션에서 해당 기능을 쓸 수 있다. 로그인한 뒤 이력서 관리 페이지 위쪽의 배너를 선택하면 된다.이용자는 플랫폼에 저장해 둔 ▲이력서 ▲PDF ▲워드 문서 ▲이미지 ▲링크 등을 활용할 수 있다. AI가 제출된 정보를 분석해 잡코리아의 서식에 맞게 배치하기 때문에 각 항목을 직접 채울 필요가 줄어든다.▲문서 제목 ▲경력기술서 ▲프로젝트 및 수상 이력 ▲해외 경험 등도 점검 대상이다. AI는 보완할 대목과 그 이유를 안내한다. 자기소개서의 경우 지원자의 경험과 장점이 부각되도록 글의 짜임새와 문구를 ",
+          "published": "2026-11-30T01:09:33+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 5,
+          "score": 7,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
-            "recency": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -225,20 +199,20 @@
       "count": 1,
       "articles": [
         {
-          "title": "AI로 목소리 흉내, 3억5000만원 가로채...미국서 징역 47개월",
-          "link": "https://zdnet.co.kr/view/?no=20261128162644",
-          "summary": "[지디넷코리아]AI로 인기 스트리머의 목소리를 흉내 내 26만 달러(약 3억 5000만원) 상당의 가상자산을 가로챈 미국 남성이 징역 47개월을 선고받았다. 밈코인 프로젝트 운영진은 스트리머 명의의 계약서와 AI로 만든 음성 녹음을 받고 홍보 계약이 성사된 것으로 믿었다.28일 씨넷재팬에 따르면 미국 플로리다주 남부 연방지방법원이 자금세탁과 가중 신원 도용 혐의에 대해 유죄를 인정한 데이비드 앤서니 산체스(36)에게 징역 47개월을 선고했다다. 법원은 피해자 배상도 명령했다.법원 기록에 따르면 산체스는 인기 스트리머 ‘니온(N3ON)’의 것처럼 꾸민 온라인 계정으로 밈코인 프로젝트 운영진에 접근했다. 니온 본인과 대리인을 번갈아 사칭하며 니온이 프로젝트에 참여해 홍보를 맡기로 했다고 속였다.산체스는 니온 명의로 계약을 체결하고, 본인이 참여를 수락한 것처럼 꾸미기 위해 니온의 목소리를 모방한 AI 음성 녹음을 보냈다. 운영진은 산체스가 관리하는 계좌로 약 26만 달러 상당의 가상자산",
-          "published": "2026-11-28T07:26:44+00:00",
+          "title": "트럼프 일가 가상자산 WLFI 전주 대비 66% 폭락…역대 최저가",
+          "link": "https://zdnet.co.kr/view/?no=20261130093426",
+          "summary": "[지디넷코리아]도널드 트럼프 미국 대통령 일가가 지원하는 프로젝트 ‘월드리버티파이낸셜’이 발행한 가상자산 WLFI가 폭락하면서 역대 최저가를 기록했다. 30일 코인마켓캡에 따르면, WLFI은 최근 24시간 대비 약 10% 떨어진 0.01482 달러에 거래 중이다. 일주일 대비로는 66% 떨어진 가격이다.특히 WLFI은 지난 28일 하루 만에 약 50% 급락했다. 이날 월드리버티파이낸셜 관련 지갑에서 대규모 이더리움 매도가 포착됐다.블록체인 분석 플랫폼 아캄 인텔리전스에 따르면 ‘월드리버티파이낸셜 전략 준비금’으로 표시된 지갑에서 이더리움 1만 2121개가 탈중앙화거래소 통합 서비스 코우스왑(CoW Swap)을 통해 매도됐다.매도 대금은 약 2006만 달러로, 달러 스테이블코인 USDC 1758만 달러와 월드리버티파이낸셜이 발행한 USD1 248만 달러로 전환됐다.시장에서는 이번 매도가 월드리버티파이낸셜 기존 대출과 관련됐을 가능성이 제기됐다. 앞서 월드리버티파이낸셜은 올해 초 탈중앙",
+          "published": "2026-11-30T00:56:49+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 5,
+          "score": 14,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 10,
             "source": 1,
-            "recency": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -248,13 +222,57 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "매장 결제 단말기도 AI 장착한다",
+          "link": "https://zdnet.co.kr/view/?no=20261130082615",
+          "summary": "[지디넷코리아]인공지능(AI)이 결제 데이터를 자동 분석해 매장 운영 변화를 짚어주는 ‘토스포스 AI’가 30일 정식 서비스에 들어갔다.매장 데이터 분석 기능으로 토스 포스를 도입한 카페와 음식점 점주는 ‘토스비즈니스’ 앱에서 별도 비용 없이 AI 분석 기능을 쓸 수 있다. 이 서비스는 2개월간 시범 운영을 거쳤으며, 시범 운영 기간 동안 앱에 접속한 점주 가운데 73%가 AI 기능을 실제로 이용했다.AI 기능에는 ‘오늘 장사 브리핑’과 ‘동네 매출 비교하기’가 있다. ‘오늘 장사 브리핑’은 점주가 별도로 묻거나 입력하지 않아도 AI가 토스 포스 결제 데이터를 읽어 하루 단위의 주요 변동 사항을 추려준다. ‘동네 매출 비교하기’는 지역, 업종, 규모 등 비슷한 조건의 인근 매장과 매출을 견줘 보여주며, 데이터는 비식별 처리된다. 기존에는 자영업자가 직접 현장을 살피거나 유료 툴을 써야 파악할 수 있었던 지역별 인기 메뉴와 메뉴별 가격 비교 정보도 무료로 열린다. 시범운영 기간 점주들",
+          "published": "2026-11-30T01:08:15+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "earnings"
+          ]
+        }
+      ]
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "특징주, 미래에셋증권-증권 테마 상승세에 5.51% ↑ - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GRnpxeXBIamRDVGdnUnVwaUlJLVZvVzMzdjlzLS1yZ2o3MjJTV1BsV1ctbHYtVmllX2FMQmx1RlJLR05TOFlNdEFKeGFxUk9HMUE?oc=5",
+          "summary": "특징주, 미래에셋증권-증권 테마 상승세에 5.51% ↑ &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-11-30T00:53:10+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "mirae_asset",
+          "category_display": "미래에셋",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     }
   }
 }
