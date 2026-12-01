@@ -1,24 +1,66 @@
 {
-  "generated_at": "2026-11-30T02:31:42.182851+00:00",
-  "total_articles": 12,
+  "generated_at": "2026-12-01T09:45:53.234406+00:00",
+  "total_articles": 15,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
+      "count": 3,
       "articles": [
         {
-          "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\" - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xb1EzbXEzN3FMcTRRYVVtM0ZPVFpRaTBNU1RPTjhSVmVXMXdXeWFfcUl4cHRIMDczUFJYRjB3YVZkM002TEN5S2tSNGZFTWRoNEVIT0VGd3g2dnk0WU1hUGJFb0FfT3ZpWFE?oc=5",
-          "summary": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\" &nbsp;&nbsp; AI타임스",
-          "published": "2026-11-29T05:48:52+00:00",
+          "title": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENkxOQWNkTzM4OURSWHhFUWVUZXlnOWZtaW1ueHd4N1MyLVdtTG9rVHZFRThoRnp4OG9USExUSVkyNEZuTFhHN1VpZGxvdVB3SDlTLXdNRWNLUm4zU0RTaTEzeTJ3eWV6TnpmVElwNWg?oc=5",
+          "summary": "테슬라·스페이스X 합병 가시화…투자자가 주목할 세 가지는 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-11-30T22:46:43+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 13,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KMmc1NGtFWlRTMlZCejhYMHhqaV9kSUhzWkJxdS01d3hGaGpBTWZ5ejZvSmNrU1Zpel9BdjhjaXp2OF9oSXRTczk5Z2VFY0pGMGRCcEF5cnFsUURJSUg3QlJSclZMS3Q5eVE?oc=5",
+          "summary": "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-01T04:07:16+00:00",
           "source_key": "aitimes",
           "source_name": "AI타임스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 11,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 8,
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+          "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;",
+          "published": "2026-11-30T13:10:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -33,18 +75,125 @@
       "count": 8,
       "articles": [
         {
-          "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
-          "link": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
-          "summary": "The cloud-computing giant is gearing up&nbsp;to sell chips to other companies but must persuade them its silicon is good enough.",
-          "published": "2026-11-29T22:00:05+00:00",
+          "title": "Situational Awareness’ Anthropic forecast sparks debate – and doubt – in China",
+          "link": "https://www.scmp.com/tech/big-tech/article/3376322/situational-awareness-anthropic-forecast-sparks-debate-and-doubt-china",
+          "summary": "Former OpenAI researcher Leopold Aschenbrenner’s latest prediction that Anthropic could become the world’s most valuable company has sparked debate in China, with some netizens questioning his recent investment track record. In a 164-page letter dated last week, Aschenbrenner predicted that Anthropic, the developer of the Claude series of AI models, would see its annualised revenue soar to up to US$780 billion by the end of 2027 due to its accelerating performance gains. “The leading lab with...",
+          "published": "2026-11-30T14:30:08+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 17,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 4,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "earnings",
+            "funding"
+          ]
+        },
+        {
+          "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
+          "summary": "Amazon joins AMD, Microsoft and the other companies hoping to dethrone Nvidia or, at least, put a dent in its dominance. Can they make a chip good enough?&nbsp;",
+          "published": "2026-12-01T00:33:53+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 14,
+          "score": 15,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+          "summary": "Apple Inc. has identified at least 481 trade secrets that it alleges were stolen in a talent raid by OpenAI — with the AI company’s hardware chief taking a key role in the alleged heist.",
+          "published": "2026-11-30T23:40:57+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 13,
           "score_breakdown": {
             "keyword": 8,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TzhKVWVUTnBRRWVlbHV0bzlEbXJXRVpnOVNUcEZja1I0aUluTXo1MTA2bURlQWdNZ0JKVnhNSVVUM2NXSkhKY3k3cUlpVE5LMGpyUWctckZ5SEg1Ti1aSm14cDZKWVNyRzVLWklvQ3c?oc=5",
+          "summary": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-01T06:52:48+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 13,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "After Nvidia’s crisis, how high will the US chip wall against China go?",
+          "link": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+          "summary": "It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a political storm as the very hardware behind Nvidia’s rise sits at the centre of a geopolitical flashpoint, caught between Beijing’s AI ambitions and...",
+          "published": "2026-11-30T22:00:17+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "funding"
+          ]
+        },
+        {
+          "title": "Malaysia Asks US for Nvidia Chip Buyer List to Enforce Curbs",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+          "summary": "Malaysia has asked the US to list the companies importing Nvidia Corp.’s AI chips, saying the Southeast Asian nation lacked basic information needed to enforce Washington’s tighter restrictions on advanced tech shipments.",
+          "published": "2026-12-01T04:08:39+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
             "source": 3,
             "recency": 3,
             "event_bonus": 0,
@@ -53,10 +202,10 @@
           "event_labels": []
         },
         {
-          "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
-          "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
-          "published": "2026-11-29T18:00:00+00:00",
+          "title": "Australia Delays Review of Anthropic Data Hub That Drew Flak",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-30/queensland-pauses-review-of-anthropic-data-center-to-study-impact",
+          "summary": "Australia’s Queensland state has extended its review of a planned data center that has Anthropic PBC as its main tenant to study the facility’s impact on electricity and water resources and the local community.",
+          "published": "2026-11-30T22:43:52+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -73,120 +222,20 @@
           "event_labels": []
         },
         {
-          "title": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYXd3MDh3eFRaWDRoRktRMVI0a0cyTnN1V0p4UzJpZlNCNGlQVVlfWTJRUTBmVHBfWGxzRjdOWFB4QXg3M3VNcE13M0h3U1RCVl81SkpWaEI0R2FzZll5MGJaeUpWV29BTFBBdkxnTHk?oc=5",
-          "summary": "엔비디아까지 끌어올린 美 증시 반등…AI 투자심리 전환점 되나 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-11-29T22:39:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+          "link": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+          "summary": "Anthropic PBC’s Claude AI system found flaws in some advanced encryption standards, but none of the weaknesses identified thus far pose an imminent threat to today’s computer systems.",
+          "published": "2026-11-30T23:54:36+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Netflix, Fox and Amazon Compete for the Next World Cup",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-11-29/netflix-fox-and-amazon-compete-for-the-next-world-cup",
-          "summary": "The World Cup just set TV records. Why are so many media giants skipping the next one?",
-          "published": "2026-11-29T23:30:01+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 3,
             "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\" - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqOG1NQVEtQ1otTGh1WjBRX0tVY0N0ajlvUG0tTlhMcDVtZHlSbmpIeEdOQ0V6eV9RLUdSblZsZkt1MlVYTW50MDFKRGozanJOMk9kOFdKV0dOM0RDZzMzbTVKcGlPLVQ2Wnc?oc=5",
-          "summary": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\" &nbsp;&nbsp; AI타임스",
-          "published": "2026-11-29T07:40:27+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "中데이터센터에 탑재된 엔비디아 첨단 칩 … 젠슨 황 '첫 시험대' - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EX2Jxb0JpYXZHcXJqOWxlam5xMkhyaFpnQVV5dVhCTHN3UVBTaHBCdHlSVmxsUVlJSlBXRWxZZEE5ZUZySV81WjRWSGVFbUR0dGc?oc=5",
-          "summary": "中데이터센터에 탑재된 엔비디아 첨단 칩 … 젠슨 황 '첫 시험대' &nbsp;&nbsp; 매일경제",
-          "published": "2026-11-29T08:35:07+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "UK Streaming Services Viewers to Pay BBC License Fee, Times Says",
-          "link": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
-          "summary": "UK viewers of streaming services including Netflix and Amazon Prime Video will have to pay the BBC license fee under plans to reform the way the public service broadcaster is funded, the Sunday Times reported.",
-          "published": "2026-11-29T09:06:56+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "잡코리아, 'AI 이력서 에이전트' 출시...\"30년 채용 데이터 활용\"",
-          "link": "https://zdnet.co.kr/view/?no=20261130092237",
-          "summary": "[지디넷코리아]잡코리아는 구직자 접점의 인공지능(AI) 서비스 확대 일환으로 자체 채용 데이터를 활용해 구직자의 이력서 작성 부담을 줄이고 서류 전형 경쟁력을 높이는 'AI 이력서 에이전트'를 선보인다고 30일 밝혔다.새 서비스는 AI가 서류의 보완점을 알려주는 데 그치지 않고 실제 문서를 고치는 작업까지 맡는 것이 특징이다. 잡코리아 개인회원은 별도 비용 없이 ▲PC ▲모바일 웹 ▲애플리케이션에서 해당 기능을 쓸 수 있다. 로그인한 뒤 이력서 관리 페이지 위쪽의 배너를 선택하면 된다.이용자는 플랫폼에 저장해 둔 ▲이력서 ▲PDF ▲워드 문서 ▲이미지 ▲링크 등을 활용할 수 있다. AI가 제출된 정보를 분석해 잡코리아의 서식에 맞게 배치하기 때문에 각 항목을 직접 채울 필요가 줄어든다.▲문서 제목 ▲경력기술서 ▲프로젝트 및 수상 이력 ▲해외 경험 등도 점검 대상이다. AI는 보완할 대목과 그 이유를 안내한다. 자기소개서의 경우 지원자의 경험과 장점이 부각되도록 글의 짜임새와 문구를 ",
-          "published": "2026-11-30T01:09:33+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -199,69 +248,15 @@
       "count": 1,
       "articles": [
         {
-          "title": "트럼프 일가 가상자산 WLFI 전주 대비 66% 폭락…역대 최저가",
-          "link": "https://zdnet.co.kr/view/?no=20261130093426",
-          "summary": "[지디넷코리아]도널드 트럼프 미국 대통령 일가가 지원하는 프로젝트 ‘월드리버티파이낸셜’이 발행한 가상자산 WLFI가 폭락하면서 역대 최저가를 기록했다. 30일 코인마켓캡에 따르면, WLFI은 최근 24시간 대비 약 10% 떨어진 0.01482 달러에 거래 중이다. 일주일 대비로는 66% 떨어진 가격이다.특히 WLFI은 지난 28일 하루 만에 약 50% 급락했다. 이날 월드리버티파이낸셜 관련 지갑에서 대규모 이더리움 매도가 포착됐다.블록체인 분석 플랫폼 아캄 인텔리전스에 따르면 ‘월드리버티파이낸셜 전략 준비금’으로 표시된 지갑에서 이더리움 1만 2121개가 탈중앙화거래소 통합 서비스 코우스왑(CoW Swap)을 통해 매도됐다.매도 대금은 약 2006만 달러로, 달러 스테이블코인 USDC 1758만 달러와 월드리버티파이낸셜이 발행한 USD1 248만 달러로 전환됐다.시장에서는 이번 매도가 월드리버티파이낸셜 기존 대출과 관련됐을 가능성이 제기됐다. 앞서 월드리버티파이낸셜은 올해 초 탈중앙",
-          "published": "2026-11-30T00:56:49+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 14,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
-    },
-    "korea_fintech": {
-      "display_name": "한국 핀테크",
-      "count": 1,
-      "articles": [
-        {
-          "title": "매장 결제 단말기도 AI 장착한다",
-          "link": "https://zdnet.co.kr/view/?no=20261130082615",
-          "summary": "[지디넷코리아]인공지능(AI)이 결제 데이터를 자동 분석해 매장 운영 변화를 짚어주는 ‘토스포스 AI’가 30일 정식 서비스에 들어갔다.매장 데이터 분석 기능으로 토스 포스를 도입한 카페와 음식점 점주는 ‘토스비즈니스’ 앱에서 별도 비용 없이 AI 분석 기능을 쓸 수 있다. 이 서비스는 2개월간 시범 운영을 거쳤으며, 시범 운영 기간 동안 앱에 접속한 점주 가운데 73%가 AI 기능을 실제로 이용했다.AI 기능에는 ‘오늘 장사 브리핑’과 ‘동네 매출 비교하기’가 있다. ‘오늘 장사 브리핑’은 점주가 별도로 묻거나 입력하지 않아도 AI가 토스 포스 결제 데이터를 읽어 하루 단위의 주요 변동 사항을 추려준다. ‘동네 매출 비교하기’는 지역, 업종, 규모 등 비슷한 조건의 인근 매장과 매출을 견줘 보여주며, 데이터는 비식별 처리된다. 기존에는 자영업자가 직접 현장을 살피거나 유료 툴을 써야 파악할 수 있었던 지역별 인기 메뉴와 메뉴별 가격 비교 정보도 무료로 열린다. 시범운영 기간 점주들",
-          "published": "2026-11-30T01:08:15+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "earnings"
-          ]
-        }
-      ]
-    },
-    "mirae_asset": {
-      "display_name": "미래에셋",
-      "count": 1,
-      "articles": [
-        {
-          "title": "특징주, 미래에셋증권-증권 테마 상승세에 5.51% ↑ - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GRnpxeXBIamRDVGdnUnVwaUlJLVZvVzMzdjlzLS1yZ2o3MjJTV1BsV1ctbHYtVmllX2FMQmx1RlJLR05TOFlNdEFKeGFxUk9HMUE?oc=5",
-          "summary": "특징주, 미래에셋증권-증권 테마 상승세에 5.51% ↑ &nbsp;&nbsp; 매일경제 마켓",
-          "published": "2026-11-30T00:53:10+00:00",
+          "title": "흔들리는 트럼프 미디어, 10억달러 부채 상환 위해 결국 비트코인 매각 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQek5RQzMyR3YtS1JWSDBzbXVkdHdKaDY0TVNfMVc4UDBMTGpwQ21tTGlJd0JvdTJ6V05FVzBQT3MyRlN5dHVodkhNQ0RvTm9pQTFucnBtTFRxWFJWamI2eDFKT2ZkT0x2b3BmMGhLOXZzV3hhYlVQQnFuekRub3hzZm4tUjBkVHZz?oc=5",
+          "summary": "흔들리는 트럼프 미디어, 10억달러 부채 상환 위해 결국 비트코인 매각 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-01T06:20:57+00:00",
           "source_key": "mk_economy",
           "source_name": "매일경제",
           "source_weight": 2,
-          "category": "mirae_asset",
-          "category_display": "미래에셋",
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
           "score": 10,
           "score_breakdown": {
             "keyword": 5,
@@ -273,6 +268,79 @@
           "event_labels": []
         }
       ]
+    },
+    "korea_fintech": {
+      "display_name": "한국 핀테크",
+      "count": 3,
+      "articles": [
+        {
+          "title": "강원도·카카오 손잡고 소상공인 판로 확대…온라인 매출 껑충 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5RVhiZV9xR0hhR3c5aS1kRTdmQldCeTUwNl95WlA2U0FLb25mdmdrNEZqS3ZDMWcwTlFhdUZHcC1hTnVjZ293TXVOTVR0bWRYcWc?oc=5",
+          "summary": "강원도·카카오 손잡고 소상공인 판로 확대…온라인 매출 껑충 &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-12-01T08:39:36+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "earnings"
+          ]
+        },
+        {
+          "title": "네이버 뉴스제휴 기준 5점 낮춘다…내년 언론사 최소 2곳 선정 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSFhoczNZdkI4V1Y0WVUzenhyX0NjdUV4alVpenNLVTNJSFFJMTdYamdER080RGZGUkIwbzk2Q2FwN1A0NktHOUlYbHJlNHpBVEE?oc=5",
+          "summary": "네이버 뉴스제휴 기준 5점 낮춘다…내년 언론사 최소 2곳 선정 &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-12-01T06:05:00+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "카카오게임즈, '오딘Q: 발키리스콜' 티저 공개…토르·발키리 등장",
+          "link": "https://zdnet.co.kr/view/?no=20261201160314",
+          "summary": "[지디넷코리아]카카오게임즈가 신작 MMORPG '오딘Q: 발키리스콜'의 티저 영상에서 거인에 맞서는 아스가르드 전사들과 신규 종족 '발키리'를 선보였다.카카오게임즈는 라이온하트 스튜디오가 개발 중인 '오딘Q: 발키리스콜'의 공식 티저 영상을 공개했다고 1일 밝혔다.'오딘의 이름으로'를 콘셉트로 제작한 영상은 북유럽 신화 속 '라그나로크'를 배경으로 한다. 불꽃을 휘감은 거인이 성벽을 무너뜨리고 천둥의 신 '토르'와 아스가르드 전사, 발키리가 전장에 나서 거인과 맞서는 장면을 담았다.'오딘Q: 발키리스콜'은 '오딘: 발할라 라이징'의 세계관을 계승한 작품이다. 라이온하트 스튜디오가 언리얼 엔진 5를 기반으로 개발하고 있으며, 내년 1월 출시를 목표로 한다.카카오게임즈와 라이온하트 스튜디오는 영상 공개와 함께 한국·대만·일본 공식 유튜브 채널을 개설했다. 사전예약은 오는 29일 오전 11시(한국 시간), 대만 현지 시간으로는 오전 10시에 세 지역에서 동시에 시작한다.김주익 카카오게임즈",
+          "published": "2026-12-01T07:50:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
+    },
+    "mirae_asset": {
+      "display_name": "미래에셋",
+      "count": 0,
+      "articles": []
     }
   }
 }
