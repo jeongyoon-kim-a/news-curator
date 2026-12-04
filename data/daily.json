@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-03T20:55:06.388590+00:00",
-  "total_articles": 20,
+  "generated_at": "2026-12-04T10:33:21.469995+00:00",
+  "total_articles": 16,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 3,
+      "count": 2,
       "articles": [
         {
-          "title": "Tesla’s Pricey Stock Means SpaceX Risks Overpaying in Merger",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger",
-          "summary": "Elon Musk wants to combine his two biggest ventures, SpaceX and Tesla Inc., into one company in what would be the largest merger ever, but investors in the space exploration and satellite side of his operation could end up with the short end of the deal.",
-          "published": "2026-12-03T11:15:35+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "\"테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WTkx2U3BSS3RGemNVakNjNGs4cE5FX09INXJVLW5Wb3FXNmNvd21MRFFfS1BPcjZraURRVklOQlFBZVExRXNVM3dMOUtXN3lDYWlVZFB5Zk1aeG9UX1pZZGcxUVhSVlk3c0JUNU5UUUk?oc=5",
+          "summary": "\"테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-03T21:47:46+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 18,
+          "score": 12,
           "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
-            "recency": 2,
+            "keyword": 6,
+            "source": 2,
+            "recency": 1,
             "event_bonus": 3,
             "noise_penalty": 0
           },
@@ -29,40 +29,20 @@
           ]
         },
         {
-          "title": "오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회...새 계약 체결 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSWVMQ0NBTTh2ZnFrWUFqZkRtTlB4MzhraDNHRWpmYk1VM3U0dFFrd0U0amdnS1RoZUMyOXRNcDVMOUsyRWN4czluRFNuUFVMWUktSnBWVFNxVnVidE8tRjBHUU1uaVFNX1E?oc=5",
-          "summary": "오픈AI, 스페이스X '그록 빌드' 모델 공급 중단 철회...새 계약 체결 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-03T07:49:32+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "머스크 주목 AI로 만든 한국 게임 ‘슬롯바운드’...출시 전 과정 공개 행사 열린다",
+          "link": "https://zdnet.co.kr/view/?no=20261204162254",
+          "summary": "[지디넷코리아]게임 개발 경력이 전혀 없던 1인 개발자가 AI 도구로 만든 게임이 스팀 출시 일주일 만에 20만 장 넘게 팔렸다. 최근 국내외에서 화제가 된 인디게임 '슬롯바운드(Slotbound)' 이야기다.이 게임을 만든 개발자가 기획부터 개발, 출시까지 전 과정을 직접 풀어놓는 행사가 열린다.데브멘토(대표 이병희)는 오는 15일 스페이스쉐어 삼성역센터에서 'AI로 혼자 게임 만들어 성공하기: 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것' 세미나를 개최한다.이번 세미나는 1인 개발자가 AI를 활용해 게임을 어떻게 개발해야 하는지, AI가 코드를 작성해주는 시대가 됐지만 사람이 무엇을 해야 할 것인지 등에 대해 경험을 공유하는 것에 중점을 뒀다.첫 번째 세션은 김환희 서브레벨게임즈 대표(홍익대 게임학부 겸임교수)가 발표한다. 서브레벨게임즈는 개발자 1명과 아티스트 1명이 일하는 스튜디오로, 지금까지 70개가 넘는 HTML5 게임을 출시했고 2026년 미니게임 메이커스 챌린지에",
+          "published": "2026-12-04T07:22:54+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 6,
+          "score": 9,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kYlM2OHVLeVVZYkFFc1JWY0pGYWU1YnpqTTBkX2dYMWNMVnpJbkc3WDU5TjNuU2Q0bUk3dVRoYWUtMFdObmNXLU1YdnV5M0RPMlhodU03djU0T3dYOThWUktTU2VWczA4UHc?oc=5",
-          "summary": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-03T07:59:43+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -75,120 +55,12 @@
       "count": 8,
       "articles": [
         {
-          "title": "Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances",
-          "summary": "Nscale Plc has pushed its initial public offering until next year, adding pressure on the British neocloud to secure financing to meet commitments to data center customers, including Anthropic PBC and Microsoft Corp.",
-          "published": "2026-12-03T15:21:03+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 16,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "Nvidia’s Huang Says He Doesn’t Know Details of SEC Conversations",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-says-he-doesn-t-know-details-of-sec-conversations",
-          "summary": "Jensen Huang said he is aware Nvidia Corp. is in discussions with the Securities and Exchange Commission, when asked if there is an active investigation by the Wall Street regulator into the chipmaker.",
-          "published": "2026-12-03T18:15:51+00:00",
+          "title": "European Stocks Steady as OpenAI Slowdown Hits Tech Sentiment",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+          "summary": "European stocks were steady after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
+          "published": "2026-12-04T08:11:02+00:00",
           "source_key": "bloomberg_markets",
           "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 14,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "Chinese AI experts reject Anthropic and OpenAI calls to ‘pace’ frontier research",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376612/chinese-ai-experts-reject-anthropic-and-openai-calls-pace-frontier-research",
-          "summary": "Several prominent Chinese figures in artificial intelligence have cautioned against China slowing down its AI industry unnecessarily, in a rebuke to calls from the heads of OpenAI and Anthropic to “pace” frontier AI development. The comments – made at the International AI Cooperation and Governance Forum in Hong Kong on Wednesday – came days after OpenAI’s Sam Altman and Anthropic’s Dario Amodei again called for AI development to be slowed amid rising concerns over humans losing control of the..",
-          "published": "2026-12-03T01:30:15+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Megaspeed Tried to Hide Some Servers From Nvidia, CEO Huang Says",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/megaspeed-tried-to-hide-some-servers-from-nvidia-ceo-huang-says",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new details about how the company became suspicious that Megaspeed International was involved in chip smuggling.",
-          "published": "2026-12-03T16:48:37+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Nvidia CEO Says Alice Huang Affair Lasted to About Early ’26",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang, testifying in a US Senate hearing, disclosed new details on the extramarital affairs that led to his 11-day ouster from the chipmaker he co-founded.",
-          "published": "2026-12-03T17:06:27+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "NYC’s One-Day $60 Million Anthropic Haul Shows AI Revenue Boost",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/nyc-s-one-day-60-million-anthropic-haul-shows-ai-revenue-boost",
-          "summary": "Anthropic PBC’s blockbuster initial public offering wasn’t just a windfall for its founders and early backers — it was an immediate boon to New York City’s tax coffers.",
-          "published": "2026-12-03T19:00:38+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
@@ -205,10 +77,96 @@
           ]
         },
         {
-          "title": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\"",
-          "link": "https://zdnet.co.kr/view/?no=20261203191843",
-          "summary": "[지디넷코리아]젠슨 황 엔비디아 CEO가 3일(현지시간) 미 상원 은행위원회 공개청문회를 앞두고 \"미국 정부의 대중국 반도체 수출통제 준수를 위해 내부 통제를 강화하겠다\"고 밝혔다.젠슨 황 CEO는 미 상원 은행위원회가 2일 사전 공개한 세 페이지 분량 모두발언에서 \"이사회에 국가안보 및 수출통제 감독위원회를 구성하고, 수출통제 담당 임원직을 신설하는 한편 AI 반도체 밀수 탐지·방지를 위한 자체 기술을 개발해 배포했다\"고 밝혔다.이번 모두발언은 지난 1일 미 하원 외교위원회·중국특별위원회 비공개 증언 당시와 비교해 엔비디아의 수출통제 책임과 내부 대응책에 무게를 뒀다.젠슨 황 CEO는 1일 \"미국이 AI 인프라 주도권을 중국에 넘겨서는 안 되며, 미국 기업에 대한 수출 규제가 중국 기업의 성장과 글로벌 영향력 확대를 초래할 수 있다\"고 주장했다.반면 이번 모두발언에서는 엔비디아의 수출통제 및 보안 관련 대응책을 전면에 배치했다.엔비디아 이사회는 지난달 17일 미국 정부의 수출통제 ",
-          "published": "2026-12-03T10:31:08+00:00",
+          "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+          "summary": "OpenAI is trailing a revenue goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s payoff may prove disappointing.",
+          "published": "2026-12-04T04:12:01+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "earnings"
+          ]
+        },
+        {
+          "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+          "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+          "summary": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page statement prepared for his appearance before the Senate Banking Committee also left out his previous comparison between the global race for artificial intelligence infrastructure and the competition.",
+          "published": "2026-12-04T04:49:47+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "Here’s how AI is hijacking the drug industry from the inside",
+          "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+          "published": "2026-12-04T10:00:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
+          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang told Congress that he wants “to get to the bottom” of recent media reports regarding suspected chip smuggling by Megaspeed International Pte.",
+          "published": "2026-12-04T05:07:37+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
+          "link": "https://zdnet.co.kr/view/?no=20261204153156",
+          "summary": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO)가 미국 연방 상원 청문회에서 첨단 인공지능(AI) 칩의 중국 우회 반입과 보안 절차 위반 논란으로 추궁을 받았으나, 국내 AI 반도체 업계와의 협력 기조에는 당장 큰 차질이 없을 것이라는 전망이 나온다.이번 청문회의 핵심 쟁점이 데이터센터용 고성능 AI 칩의 제3국 우회 유출과 최종 사용자 추적에 맞춰져 있는 반면, 국내 팹리스들과의 협력은 온디바이스·피지컬AI 기술 연동과 동맹국 내 투명한 인프라 구축에 초점이 맞춰져 있어 대상의 결이 다르다는 분석이다.다만 대중 수출통제 수위가 높아지면서 엔비디아 본사의 보안·검증 절차는 한층 깐깐해질 수 있으나, 국내 AI 반도체 기업들과의 실무 협력 논의와 일정 자체는 기존 흐름을 이어갈 가능성이 크다는 평가가 우세하다.4일 반도체 업계에 따르면 국내 주요 AI 반도체 기업들의 엔비디아 협력 행보는 청문회 국면과 별개로 이어지고 있다.대표적인 예시가 딥엑스다. 김녹원 딥엑스 대표는 이달 중 ",
+          "published": "2026-12-04T07:38:24+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
@@ -218,28 +176,6 @@
           "score_breakdown": {
             "keyword": 5,
             "source": 1,
-            "recency": 2,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
-          "summary": "Amazon.com Inc.’s Twitch announced its new chief executive officer will be Stephen Gillett, a tech-industry veteran with an interest in video games.",
-          "published": "2026-12-03T20:37:37+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
             "recency": 3,
             "event_bonus": 2,
             "noise_penalty": 0
@@ -247,6 +183,46 @@
           "event_labels": [
             "exec_change"
           ]
+        },
+        {
+          "title": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "summary": "Anthropic PBC is set to join the Nasdaq 100, cementing AI’s grip on global equity markets and setting the stage for billions of dollars in buying from funds tracking one of the world’s most influential stock benchmarks.",
+          "published": "2026-12-04T01:22:48+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+          "link": "https://zdnet.co.kr/view/?no=20261204090751",
+          "summary": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)가 블룸버그의 팟캐스트 '파워온'에 출연해 스마트워치를 비롯해 스마트폰처럼 크고 직사각형 형태의 터치스크린을 갖춘 기기 개발을 검토할 수 있다고 밝혔다고 보도했다.보스워스 CTO는 사용자들이 더 큰 디스플레이를 원하는 이유 중 하나로 미디어 시청을 꼽으며 애플의 폴더블폰 '아이폰 듀오'를 사례로 들었다. 그는 스마트 안경이 메타의 핵심 사업 분야이지만, 휴대용 기기나 손목에 착용하는 제품을 선호하는 사용자들의 수요도 충족시키고 싶다고 설명했다.이 같은 전략은 AI 에이전트 뮤즈가 다양한 하드웨어에서 작동하도록 해 사용자들이 자신에게 적합한 방식으로 접근할 수 있도록 하는 데 초점을 맞추고 있다. 보스워스 CTO는 애플",
+          "published": "2026-12-04T08:02:15+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         }
       ]
     },
@@ -255,52 +231,32 @@
       "count": 5,
       "articles": [
         {
-          "title": "Gold Surges as Bitcoin Selloff Sparks Investor Flight to Safety",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-after-soft-us-jobs-data-eases-downward-pressure",
-          "summary": "Gold surged as a rout in cryptocurrencies spurred a rush to the yellow metal as a haven, even as US Treasuries reversed earlier gains.",
-          "published": "2026-12-03T00:13:25+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Copper Extends Recovery in Choppy Trading as Markets Swing",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
-          "summary": "Copper extended its rebound from last month’s selloff in volatile trading as a rout in Bitcoin and swings in technology stocks reflected investor unease over the outlook for artificial intelligence.",
-          "published": "2026-12-03T04:58:12+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "한때 12만달러였는데 지금은 5만달러…하루만에 11% 급락한 비트코인, 왜 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VS2VQdDFHMG00ZG55N09kME5QZFA3eGVWbjJkS0M2WFpoWmVHbmxtSmxxSTFNa0JGdmVzYl8zejBiN1hOOU5xWHE4YUNZS0t2SFE?oc=5",
-          "summary": "한때 12만달러였는데 지금은 5만달러…하루만에 11% 급락한 비트코인, 왜 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-03T12:52:25+00:00",
+          "title": "비트코인 폭락부른 사이버 보안 위협, 한국도 시간 없다 [사설] - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sc3o4M0pLRWdyTGViZUN2N0tFLUxTNklTczZtQ3dwbUk0SHVLRkdLbmlNZVVGQlJxa2QyRGcwLWJ4cVhQaXNOVFlObFdkME54eWpRS2FoSQ?oc=5",
+          "summary": "비트코인 폭락부른 사이버 보안 위협, 한국도 시간 없다 [사설] &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-04T08:14:53+00:00",
           "source_key": "mk_economy",
           "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUEYwYkVXUkhUQXJnNDUtU1BpOVdjTFZRaTYyV2tBUjBVSlZBdHpMOGhHNHdnT2Z0eGlFZ2dEWm5mZVNvOGVsTzBMdVJVcmotOVNydGdoamxFZ1BRSENBbE9RTHlXS1RBWEZJYVoyZjQ?oc=5",
+          "summary": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-03T23:18:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
@@ -315,40 +271,60 @@
           "event_labels": []
         },
         {
-          "title": "Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares",
-          "summary": "Cybersecurity stocks surged while crypto shares fell following an extraordinary appeal from US intelligence officials and large technology companies for firms to overhaul how encryption works due to rising threats from artificial intelligence.",
-          "published": "2026-12-03T16:57:04+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "시간외 비트코인 폭락 주식시장 연쇄 파장 우려는 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96WllJd2JoQklaQ3pLdmdDd3RNZTV3N252bGY4cmFqRlg2aVFPNDdGWFd3SkNyVVhuUTRNN3BLZDN1NnNZdHhhTWhCcTdHSmRaRXNlS2pkMTZ6Z25qYUFybDNBWENLOUxNTEg5M2NZMFTSAXRBVV95cUxQbDJGTHVobFV4OHZZVXJlSDJyMmVTVExKMm1SdjFBem1tX1ZkRzh3Q3Z0LTVjT0lVVmVWblFDRjZRYWk1dGN2TFYweUQ4TDBvckdRU0U0Vkx3RUNWTTNuNm9iM2psRzY0eG1peUx1NWRzRXE4Uw?oc=5",
+          "summary": "시간외 비트코인 폭락 주식시장 연쇄 파장 우려는 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-03T23:46:47+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
           "score": 9,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 3,
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "Trump’s Big Bets on Crypto and AI Are Colliding on Wall Street",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-big-bets-on-crypto-and-ai-are-colliding-on-wall-street",
-          "summary": "Donald Trump’s ambition to make America the crypto capital of the world is running up against another one of his technological goals: to keep the US the global leader in artificial intelligence.",
-          "published": "2026-12-03T20:08:47+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iTEdtVk5IMFFueXp3aDUyZFRhdExJV0JLVkZyd1U1VjhueW1Tc01PQ1paeUJ6Z2I5R1RTbGcyaHNNRVo0bmNib2UwNGhvUFNKS3VLMmdXRGNxUlhHYkNqQlhFVkF3cWdLbWdCNm5EZVk?oc=5",
+          "summary": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-03T22:43:06+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 9,
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": -2
+          },
+          "event_labels": []
+        },
+        {
+          "title": "AI가 쏘아 올린 암호화폐 '대지진'…보안업계 \"더는 연습 아니다\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPVHFHMkZObzdWRjZhZmVNWW0zX2h5M2NPclBHMDlDM1FLMGZfS2dqS0p3Q1FySy1hY09ZNHpyYXN2c2E1UnN2cXRuWl9qZzFNMm94VE9IWW1aWHB2VUNwYl83ckdUVXdyQUF6d3dGV0Y?oc=5",
+          "summary": "AI가 쏘아 올린 암호화폐 '대지진'…보안업계 \"더는 연습 아니다\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-04T00:08:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 7,
           "score_breakdown": {
             "keyword": 3,
-            "source": 3,
-            "recency": 3,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -358,78 +334,13 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 4,
+      "count": 1,
       "articles": [
         {
-          "title": "카카오 '장보기' 재도전…IT 플랫폼이 신선식품에 꽂힌 이유",
-          "link": "https://zdnet.co.kr/view/?no=20261203172023",
-          "summary": "[지디넷코리아]카카오가 롯데마트·슈퍼와 손잡고 4년 만에 온라인 장보기 시장에 다시 뛰어들었다. 앞서 네이버와 토스도 각각 컬리, 오아시스마켓과 협력해 장보기 서비스를 선보이면서 주요 IT 플랫폼들의 신선식품 시장 공략이 본격화되고 있다.IT 플랫폼들이 신선식품 유통사와 잇따라 손잡는 것은 자체적으로 구축하기 어려운 상품 조달·물류 역량을 확보하는 동시에 반복 구매가 잦은 장보기 수요를 자사 플랫폼으로 끌어들이기 위한 전략으로 풀이된다. 이용자의 방문 빈도를 높이고 다른 서비스 이용까지 유도할 수 있다는 점에서 플랫폼 경쟁력 강화에도 도움이 될 전망이다.3일 IT 플랫폼업계에 따르면 카카오는 전날부터 신선식품과 가공식품, 생활필수품 등 다양한 마트 상품을 카카오톡에서 구매할 수 있는 온라인 장보기 서비스 ‘카카오톡 장보기’를 운영하고 있다.이는 카카오가 지난 2월 롯데마트·슈퍼와 체결한 온라인 경쟁력 강화를 위한 업무협약의 일환이다. 당시 양사는 롯데마트의 온라인 장보기 플랫폼 ‘롯",
-          "published": "2026-12-03T09:20:16+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 1,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "영풍·MBK \"고려아연 펀드 투자 '타이드스퀘어' 사실상 전액 손실\"",
-          "link": "https://zdnet.co.kr/view/?no=20261203194111",
-          "summary": "[지디넷코리아]고려아연 최대 주주인 영풍·MBK파트너스는 최윤범 회장 체제에서 고려아연이 자금을 투입한 원아시아파트너스의 투자처 중 한 곳인 타이드스퀘어의 기업가치가 100분의 1 수준으로 줄어들었다고 3일 주장했다. 기존 주주인 카카오가 장부상 가치를 ‘0원’으로 평가했던 여행업체 타이드스퀘어에 3000억원의 기업가치를 부여해 투자했으나, 4년 만에 사실상 투자금 전액을 잃게 됐다는 분석이다. 일본 도쿄증권거래소 상장사 어드벤처는 지난 1일 타이드스퀘어 발행 주식 전량인 795만4100주를 30억원에 인수하기로 결정했다고 공시했다. 2022년 투자 당시 원아시아파트너스 펀드가 부여했던 기업가치 3000억원의 100분의 1에 불과하다.당시 원아시아파트너스의 탠저린 펀드는 타이드스퀘어에 866억원을 투자했다. 해당 펀드 출자금의 99.4%를 부담한 고려아연은 2023년 12월 타이드스퀘어 주식을 직접 취득했으며, 공시상 취득금액은 905억원이다.매각대금을 고려아연의 보유 지분율 22.",
-          "published": "2026-12-03T10:41:11+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 2,
-            "event_bonus": 5,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "m_and_a",
-            "funding"
-          ]
-        },
-        {
-          "title": "카카오모빌리티 상장 갈등에 TPG 1.5조 중재 청구…적정성 논란",
-          "link": "https://zdnet.co.kr/view/?no=20261203180016",
-          "summary": "[지디넷코리아]카카오모빌리티의 미국 증시 상장을 둘러싸고 카카오와 글로벌 사모펀드(PEF) 운용사 TPG가 국제중재에 돌입한 가운데 1조5000억원에 달하는 청구액의 산정 근거에 관심이 쏠린다. TPG가 카카오모빌리티에 투입한 자금의 두 배가 넘는 규모인 데다 여전히 상당한 경제적 가치를 지닌 지분을 보유하고 있어서다.장기간 투자금 회수가 지연된 재무적투자자(FI)의 입장에서 기회비용과 기대수익을 반영했을 것이라는 해석이 나오는 한편, 실제 발생한 손해와 청구액의 적정성을 따져봐야 한다는 지적도 나온다.3일 IT 플랫폼업계에 따르면 지난 10월 말 TPG는 국제상업회의소(ICC) 국제중재법원에 주주 간 계약 및 관련 합의서에 기한 의무 이행, 위약벌·손해배상 등을 이유로 국제중재를 신청했다.당시 TPG는 카카오가 주주 간 계약 등에 따라 카카오모빌리티의 미국 주식예탁증서(ADR) 상장을 추진할 의무를 위반했다고 주장했다. 그러면서 TPG는 비금전적 청구를 포함한 전체 청구 금액을 1",
-          "published": "2026-12-03T09:45:03+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 2,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "카카오게임즈 '우마무스메 프리티 더비', 4.5주년 기념 캠페인 시작",
-          "link": "https://zdnet.co.kr/view/?no=20261203175948",
-          "summary": "[지디넷코리아]카카오게임즈가 우마무스메 프리티 더비 서비스 4.5주년을 맞아 기념 이벤트를 진행한다. 무료 캐릭터 픽업 기회를 제공하고 육성 지원 혜택도 확대한다.카카오게임즈(공동대표 김태환·이시우)는 사이게임스가 개발한 모바일 게임 '우마무스메 프리티 더비'에서 4.5주년 기념 캠페인 제1탄을 개최한다고 3일 밝혔다.카카오게임즈는 이날 정오부터 4.5주년 기념 특별 홈을 공개하고 카운트다운 로그인 보너스 이벤트를 진행한다. 이용자는 캠페인 기간 매일 게임에 접속하면 쥬얼 150개씩 최대 1500개를 획득할 수 있다.매일 1회 무료 픽업 캠페인도 진행한다. 이용자는 3성 캐릭터 '[Éclat d'été] 비블로스'가 등장하는 픽업 프리티 더비 이벤트에 매일 한 차례 무료로 참여할 수 있다. 캠페인 기간 최대 11회 무료 픽업 기회를 제공한다.내년 1월 19일까지 4.5주년 기념 미션 제1탄도 운영한다. 기간 한정 미션을 완료한 이용자에게는 쥬얼 500개와 육성 우마무스메 픽업 티켓,",
-          "published": "2026-12-03T10:30:02+00:00",
+          "title": "네이버 ‘애드부스트 쇼핑’, 전환 매출 125%↑",
+          "link": "https://zdnet.co.kr/view/?no=20261204171506",
+          "summary": "[지디넷코리아]네이버의 AI 기반 쇼핑 특화 광고 솔루션 '애드부스트 쇼핑'이 집행 초기 광고 전환 매출을 약 125% 높이는 등 쇼핑 사업자의 매출 성장과 비용 효율 개선에 실질적인 효과를 냈다.4일 회사에 따르면, 네이버는 이 같은 분석 결과를 담은 '네이버 애드부스트 쇼핑 효과성 리포트 2026'을 발간했다. 이번 리포트는 연세대학교 이승우 교수·건국대학교 이명구 교수 연구진이 네이버와 공동으로 수행한 연구다. 지난해 2월부터 올해 7월까지 애드부스트 쇼핑을 집행한 스마트스토어 광고주 약 2만7000개 계정의 광고 성과를 분석했다. 애드부스트 쇼핑은 상품 연동과 광고 예산 등 기본 사항만 설정하면 AI가 상품 정보와 이용자의 검색·쇼핑 맥락을 분석해 광고 소재 구성부터 노출 대상 선정, 입찰까지 최적화하는 솔루션이다.연구 결과 애드부스트 쇼핑 집행 광고주는 미집행 광고주 대비 집행 후 4주 평균 ▲광고 전환 매출 약 125% ▲구매 건수 약 29% ▲광고 노출수 약 53% ▲클",
+          "published": "2026-12-04T08:15:06+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
@@ -439,11 +350,13 @@
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": -3
           },
-          "event_labels": []
+          "event_labels": [
+            "earnings"
+          ]
         }
       ]
     },
