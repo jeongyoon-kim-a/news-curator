@@ -1,66 +1,65 @@
 {
-  "generated_at": "2026-12-04T10:33:21.469995+00:00",
-  "total_articles": 16,
+  "generated_at": "2026-12-05T02:48:27.980323+00:00",
+  "total_articles": 15,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 2,
-      "articles": [
-        {
-          "title": "\"테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WTkx2U3BSS3RGemNVakNjNGs4cE5FX09INXJVLW5Wb3FXNmNvd21MRFFfS1BPcjZraURRVklOQlFBZVExRXNVM3dMOUtXN3lDYWlVZFB5Zk1aeG9UX1pZZGcxUVhSVlk3c0JUNU5UUUk?oc=5",
-          "summary": "\"테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-03T21:47:46+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "m_and_a"
-          ]
-        },
-        {
-          "title": "머스크 주목 AI로 만든 한국 게임 ‘슬롯바운드’...출시 전 과정 공개 행사 열린다",
-          "link": "https://zdnet.co.kr/view/?no=20261204162254",
-          "summary": "[지디넷코리아]게임 개발 경력이 전혀 없던 1인 개발자가 AI 도구로 만든 게임이 스팀 출시 일주일 만에 20만 장 넘게 팔렸다. 최근 국내외에서 화제가 된 인디게임 '슬롯바운드(Slotbound)' 이야기다.이 게임을 만든 개발자가 기획부터 개발, 출시까지 전 과정을 직접 풀어놓는 행사가 열린다.데브멘토(대표 이병희)는 오는 15일 스페이스쉐어 삼성역센터에서 'AI로 혼자 게임 만들어 성공하기: 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것' 세미나를 개최한다.이번 세미나는 1인 개발자가 AI를 활용해 게임을 어떻게 개발해야 하는지, AI가 코드를 작성해주는 시대가 됐지만 사람이 무엇을 해야 할 것인지 등에 대해 경험을 공유하는 것에 중점을 뒀다.첫 번째 세션은 김환희 서브레벨게임즈 대표(홍익대 게임학부 겸임교수)가 발표한다. 서브레벨게임즈는 개발자 1명과 아티스트 1명이 일하는 스튜디오로, 지금까지 70개가 넘는 HTML5 게임을 출시했고 2026년 미니게임 메이커스 챌린지에",
-          "published": "2026-12-04T07:22:54+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "bigtech": {
       "display_name": "빅테크",
       "count": 8,
       "articles": [
         {
-          "title": "European Stocks Steady as OpenAI Slowdown Hits Tech Sentiment",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-          "summary": "European stocks were steady after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
-          "published": "2026-12-04T08:11:02+00:00",
+          "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+          "link": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+          "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&amp;A on Tuesday, Dec. 8 at 3 p.m. EST",
+          "published": "2026-12-04T22:04:10+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 16,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+          "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
+          "published": "2026-12-04T21:54:49+00:00",
           "source_key": "bloomberg_markets",
           "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 14,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that the billionaire CEO had an affair with a suspected Chinese spy.",
+          "published": "2026-12-04T22:41:26+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
@@ -73,30 +72,68 @@
             "noise_penalty": 0
           },
           "event_labels": [
-            "earnings"
+            "exec_change"
           ]
         },
         {
-          "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-          "summary": "OpenAI is trailing a revenue goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s payoff may prove disappointing.",
-          "published": "2026-12-04T04:12:01+00:00",
+          "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with a woman suspected of links to Chinese intelligence, but never reported it.",
+          "published": "2026-12-04T20:56:21+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 12,
+          "score": 11,
           "score_breakdown": {
             "keyword": 5,
             "source": 3,
-            "recency": 2,
-            "event_bonus": 2,
+            "recency": 3,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "earnings"
-          ]
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+          "summary": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy.",
+          "published": "2026-12-04T22:25:20+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
+          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
+          "published": "2026-12-05T01:49:45+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         },
         {
           "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
@@ -108,11 +145,11 @@
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 12,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 2,
             "noise_penalty": 0
           },
@@ -130,120 +167,38 @@
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 12,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 2,
             "noise_penalty": 0
           },
           "event_labels": [
             "exec_change"
           ]
-        },
-        {
-          "title": "What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang told Congress that he wants “to get to the bottom” of recent media reports regarding suspected chip smuggling by Megaspeed International Pte.",
-          "published": "2026-12-04T05:07:37+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
-          "link": "https://zdnet.co.kr/view/?no=20261204153156",
-          "summary": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO)가 미국 연방 상원 청문회에서 첨단 인공지능(AI) 칩의 중국 우회 반입과 보안 절차 위반 논란으로 추궁을 받았으나, 국내 AI 반도체 업계와의 협력 기조에는 당장 큰 차질이 없을 것이라는 전망이 나온다.이번 청문회의 핵심 쟁점이 데이터센터용 고성능 AI 칩의 제3국 우회 유출과 최종 사용자 추적에 맞춰져 있는 반면, 국내 팹리스들과의 협력은 온디바이스·피지컬AI 기술 연동과 동맹국 내 투명한 인프라 구축에 초점이 맞춰져 있어 대상의 결이 다르다는 분석이다.다만 대중 수출통제 수위가 높아지면서 엔비디아 본사의 보안·검증 절차는 한층 깐깐해질 수 있으나, 국내 AI 반도체 기업들과의 실무 협력 논의와 일정 자체는 기존 흐름을 이어갈 가능성이 크다는 평가가 우세하다.4일 반도체 업계에 따르면 국내 주요 AI 반도체 기업들의 엔비디아 협력 행보는 청문회 국면과 별개로 이어지고 있다.대표적인 예시가 딥엑스다. 김녹원 딥엑스 대표는 이달 중 ",
-          "published": "2026-12-04T07:38:24+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
-          "summary": "Anthropic PBC is set to join the Nasdaq 100, cementing AI’s grip on global equity markets and setting the stage for billions of dollars in buying from funds tracking one of the world’s most influential stock benchmarks.",
-          "published": "2026-12-04T01:22:48+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
-          "link": "https://zdnet.co.kr/view/?no=20261204090751",
-          "summary": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)가 블룸버그의 팟캐스트 '파워온'에 출연해 스마트워치를 비롯해 스마트폰처럼 크고 직사각형 형태의 터치스크린을 갖춘 기기 개발을 검토할 수 있다고 밝혔다고 보도했다.보스워스 CTO는 사용자들이 더 큰 디스플레이를 원하는 이유 중 하나로 미디어 시청을 꼽으며 애플의 폴더블폰 '아이폰 듀오'를 사례로 들었다. 그는 스마트 안경이 메타의 핵심 사업 분야이지만, 휴대용 기기나 손목에 착용하는 제품을 선호하는 사용자들의 수요도 충족시키고 싶다고 설명했다.이 같은 전략은 AI 에이전트 뮤즈가 다양한 하드웨어에서 작동하도록 해 사용자들이 자신에게 적합한 방식으로 접근할 수 있도록 하는 데 초점을 맞추고 있다. 보스워스 CTO는 애플",
-          "published": "2026-12-04T08:02:15+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
         }
       ]
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 5,
+      "count": 4,
       "articles": [
         {
-          "title": "비트코인 폭락부른 사이버 보안 위협, 한국도 시간 없다 [사설] - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sc3o4M0pLRWdyTGViZUN2N0tFLUxTNklTczZtQ3dwbUk0SHVLRkdLbmlNZVVGQlJxa2QyRGcwLWJ4cVhQaXNOVFlObFdkME54eWpRS2FoSQ?oc=5",
-          "summary": "비트코인 폭락부른 사이버 보안 위협, 한국도 시간 없다 [사설] &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-04T08:14:53+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
+          "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+          "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations.",
+          "published": "2026-12-04T21:53:34+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 10,
+          "score": 11,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
+            "source": 3,
             "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -251,19 +206,19 @@
           "event_labels": []
         },
         {
-          "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUEYwYkVXUkhUQXJnNDUtU1BpOVdjTFZRaTYyV2tBUjBVSlZBdHpMOGhHNHdnT2Z0eGlFZ2dEWm5mZVNvOGVsTzBMdVJVcmotOVNydGdoamxFZ1BRSENBbE9RTHlXS1RBWEZJYVoyZjQ?oc=5",
-          "summary": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-03T23:18:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+          "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+          "published": "2026-12-04T18:03:45+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 9,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
+            "source": 3,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -271,60 +226,40 @@
           "event_labels": []
         },
         {
-          "title": "시간외 비트코인 폭락 주식시장 연쇄 파장 우려는 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96WllJd2JoQklaQ3pLdmdDd3RNZTV3N252bGY4cmFqRlg2aVFPNDdGWFd3SkNyVVhuUTRNN3BLZDN1NnNZdHhhTWhCcTdHSmRaRXNlS2pkMTZ6Z25qYUFybDNBWENLOUxNTEg5M2NZMFTSAXRBVV95cUxQbDJGTHVobFV4OHZZVXJlSDJyMmVTVExKMm1SdjFBem1tX1ZkRzh3Q3Z0LTVjT0lVVmVWblFDRjZRYWk1dGN2TFYweUQ4TDBvckdRU0U0Vkx3RUNWTTNuNm9iM2psRzY0eG1peUx1NWRzRXE4Uw?oc=5",
-          "summary": "시간외 비트코인 폭락 주식시장 연쇄 파장 우려는 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-03T23:46:47+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+          "summary": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances.",
+          "published": "2026-12-04T21:40:39+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "digital_asset",
           "category_display": "디지털 자산",
           "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iTEdtVk5IMFFueXp3aDUyZFRhdExJV0JLVkZyd1U1VjhueW1Tc01PQ1paeUJ6Z2I5R1RTbGcyaHNNRVo0bmNib2UwNGhvUFNKS3VLMmdXRGNxUlhHYkNqQlhFVkF3cWdLbWdCNm5EZVk?oc=5",
-          "summary": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-03T22:43:06+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": -2
-          },
-          "event_labels": []
-        },
-        {
-          "title": "AI가 쏘아 올린 암호화폐 '대지진'…보안업계 \"더는 연습 아니다\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPVHFHMkZObzdWRjZhZmVNWW0zX2h5M2NPclBHMDlDM1FLMGZfS2dqS0p3Q1FySy1hY09ZNHpyYXN2c2E1UnN2cXRuWl9qZzFNMm94VE9IWW1aWHB2VUNwYl83ckdUVXdyQUF6d3dGV0Y?oc=5",
-          "summary": "AI가 쏘아 올린 암호화폐 '대지진'…보안업계 \"더는 연습 아니다\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-04T00:08:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 7,
           "score_breakdown": {
             "keyword": 3,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "\"AI가 가상화폐 암호체계 위협\"… 비트코인 급락 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92Q0ZOQTFXQ0E3M1k0ZkVrLWNsVXZqNHo3bVhuZmlVWHJQbUl4NHNMY21EY040RG1fcl9xcVVlX05VTXcxMkpmbmJXMzZvUQ?oc=5",
+          "summary": "\"AI가 가상화폐 암호체계 위협\"… 비트코인 급락 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-04T08:48:25+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
             "source": 2,
-            "recency": 2,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -334,29 +269,67 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 1,
+      "count": 3,
       "articles": [
         {
-          "title": "네이버 ‘애드부스트 쇼핑’, 전환 매출 125%↑",
-          "link": "https://zdnet.co.kr/view/?no=20261204171506",
-          "summary": "[지디넷코리아]네이버의 AI 기반 쇼핑 특화 광고 솔루션 '애드부스트 쇼핑'이 집행 초기 광고 전환 매출을 약 125% 높이는 등 쇼핑 사업자의 매출 성장과 비용 효율 개선에 실질적인 효과를 냈다.4일 회사에 따르면, 네이버는 이 같은 분석 결과를 담은 '네이버 애드부스트 쇼핑 효과성 리포트 2026'을 발간했다. 이번 리포트는 연세대학교 이승우 교수·건국대학교 이명구 교수 연구진이 네이버와 공동으로 수행한 연구다. 지난해 2월부터 올해 7월까지 애드부스트 쇼핑을 집행한 스마트스토어 광고주 약 2만7000개 계정의 광고 성과를 분석했다. 애드부스트 쇼핑은 상품 연동과 광고 예산 등 기본 사항만 설정하면 AI가 상품 정보와 이용자의 검색·쇼핑 맥락을 분석해 광고 소재 구성부터 노출 대상 선정, 입찰까지 최적화하는 솔루션이다.연구 결과 애드부스트 쇼핑 집행 광고주는 미집행 광고주 대비 집행 후 4주 평균 ▲광고 전환 매출 약 125% ▲구매 건수 약 29% ▲광고 노출수 약 53% ▲클",
-          "published": "2026-12-04T08:15:06+00:00",
+          "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+          "link": "https://zdnet.co.kr/view/?no=20261204142058",
+          "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된다",
+          "published": "2026-12-04T22:57:14+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 6,
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "국산 AI 써도 기업에 종속…국방 AX 해법 '소버린 테크'",
+          "link": "https://zdnet.co.kr/view/?no=20261204225228",
+          "summary": "[지디넷코리아]군이 민간 인공지능(AI) 기술 도입을 확대하면서 공급기업이 바뀌어도 기존 시스템을 유지할 수 있는 기술 기반 마련이 새로운 과제로 떠올랐다.5일 관련 업계에 따르면 국방 AI 분야에서 특정 기업이나 기술에 대한 의존도를 낮추기 위한 논의가 이어지고 있다. 판교 국방 AI 전환(AX) 거점센터는 다양한 기업 기술을 연동할 수 있는 연구개발 환경을 조성하고 있다. 민간 기업에서는 공급기업 변경에도 기존 시스템을 유지할 수 있는 국방 AI 공통 플랫폼 구축을 제안했다.국방 AI 시스템을 운영하려면 AI 모델뿐 아니라 소프트웨어(SW)와 클라우드, 데이터 관리 기술도 필요하다. 시스템을 구축한 기업만 이러한 기술을 관리할 수 있다면 해당 기업이 사업을 중단하거나 기술 지원을 종료했을 때 군도 시스템 운영에 차질을 빚을 수 있다.네이버클라우드는 기술 종속을 방지하기 위한 방안으로 국방 AI 공통 플랫폼 구축을 제안했다. 여러 기업 기술을 하나의 시스템에서 활용하도록 해 군이 ",
+          "published": "2026-12-05T00:24:03+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
             "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": -3
+            "event_bonus": 0,
+            "noise_penalty": 0
           },
-          "event_labels": [
-            "earnings"
-          ]
+          "event_labels": []
+        },
+        {
+          "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBod1RvamZieTdydnZBbFdiQmYyZDJ3Z2N4YTFaZGt3NHZ5YmEzbGJkbVVBY1pZNVNkUDNPYkhwaG8tUFhZMng5Q0c1LXVxakpaR1hLblBMSHRrV2JPUkJPSG96ZGREU0lpUkE?oc=5",
+          "summary": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-04T08:25:37+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         }
       ]
     },
