@@ -1,177 +1,26 @@
 {
-  "generated_at": "2026-12-05T02:48:27.980323+00:00",
-  "total_articles": 15,
+  "generated_at": "2026-12-06T02:09:25.775666+00:00",
+  "total_articles": 13,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 0,
-      "articles": []
-    },
-    "bigtech": {
-      "display_name": "빅테크",
-      "count": 8,
+      "count": 1,
       "articles": [
         {
-          "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
-          "link": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
-          "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&amp;A on Tuesday, Dec. 8 at 3 p.m. EST",
-          "published": "2026-12-04T22:04:10+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 16,
+          "title": "수명 다한 위성 바꾼다...유텔샛, 원웹 교체 위성 첫 발사",
+          "link": "https://zdnet.co.kr/view/?no=20261206080557",
+          "summary": "[지디넷코리아]위성통신 기업 유텔샛이 저궤도 위성통신망 원웹의 위성을 교체하기 위해 새 위성 32기를 쏘아 올린다. 수명이 다한 위성을 차례로 바꾸면서 통신 용량도 늘리는 669기 규모 사업의 첫 발사다.유텔샛이 갱신한 일정에 따르면 위성은 미국 캘리포니아주 밴덴버그 우주군 기지에서 스페이스X의 팰컨9 로켓에 실려 발사된다. 새로 발사하는 32기는 에어버스 디펜스 앤드 스페이스가 프랑스 툴루즈에서 만들었고, 원웹 위성 발사로는 21번째다. 유텔샛은 운용 수명이 끝나는 위성을 새 위성으로 차례로 대체해 교체 기간에도 기존 고객의 통신 서비스가 끊기지 않게 할 계획이다.장프랑수아 팔라셰르 유텔샛 최고경영자(CEO)는 지난 10월 첫 위성 제작을 마쳤다고 알리며 \"위성망을 교체하는 동안에도 고객이 의존하는 통신 서비스를 계속 제공하겠다는 약속을 보여준다\"고 말했다.원웹은 현재 고도 약 1200km의 12개 궤도면에 위성 600기 이상을 운용한다. 기업과 정부기관, 통신사업자에 지연이 적은",
+          "published": "2026-12-05T23:10:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 9,
           "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
+            "keyword": 3,
+            "source": 1,
             "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-          "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
-          "published": "2026-12-04T21:54:49+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 14,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel’s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that the billionaire CEO had an affair with a suspected Chinese spy.",
-          "published": "2026-12-04T22:41:26+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Nvidia Chief Offers New Details of Affair in Closed Hearing",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang acknowledged in closed-door congressional testimony that he had an active security clearance when he was engaged in an affair with a woman suspected of links to Chinese intelligence, but never reported it.",
-          "published": "2026-12-04T20:56:21+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
-          "summary": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy.",
-          "published": "2026-12-04T22:25:20+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-evaluates-50-to-100-investments-per-year-huang-says",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang offered new detail on the chipmaker’s approach to dealmaking, telling lawmakers in a congressional interview that he is often personally involved in the process.",
-          "published": "2026-12-05T01:49:45+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
-          "link": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
-          "summary": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page statement prepared for his appearance before the Senate Banking Committee also left out his previous comparison between the global race for artificial intelligence infrastructure and the competition.",
-          "published": "2026-12-04T04:49:47+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Here’s how AI is hijacking the drug industry from the inside",
-          "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-          "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
-          "published": "2026-12-04T10:00:00+00:00",
-          "source_key": "mit_tech_review",
-          "source_name": "MIT Technology Review",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
             "event_bonus": 2,
             "noise_penalty": 0
           },
@@ -181,43 +30,23 @@
         }
       ]
     },
-    "digital_asset": {
-      "display_name": "디지털 자산",
-      "count": 4,
+    "bigtech": {
+      "display_name": "빅테크",
+      "count": 8,
       "articles": [
         {
-          "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
-          "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations.",
-          "published": "2026-12-04T21:53:34+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
+          "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+          "summary": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027 in response to newly discovered vulnerabilities in current internet security standards.",
+          "published": "2026-12-05T17:38:22+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
           "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 11,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 15,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-          "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
-          "published": "2026-12-04T18:03:45+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
+            "keyword": 10,
             "source": 3,
             "recency": 2,
             "event_bonus": 0,
@@ -226,19 +55,194 @@
           "event_labels": []
         },
         {
-          "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
-          "summary": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances.",
-          "published": "2026-12-04T21:40:39+00:00",
+          "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+          "summary": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that the tech giant plans to use to develop products and train AI models.",
+          "published": "2026-12-05T16:00:00+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 14,
+          "score_breakdown": {
+            "keyword": 9,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\"",
+          "link": "https://zdnet.co.kr/view/?no=20261205114720",
+          "summary": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO)가 연간 최대 100개에 달하는 기업을 대상으로 투자 및 인수합병(M&amp;A) 기회를 검토했고, 이 과정에 본인이 직접 관여하는 빈도가 높다고 밝혔다. 미국 하원 외교위원회 및 미중전략경쟁특별위원회 소속 여야 지도부가 지난 1일(현지시간) 진행한 황 CEO의 비공개 의회 조사 면담록을 인용해 블룸버그가 4일 이처럼 보도했다. 면담록에 따르면 황 CEO는 \"엔비디아는 매년 50개에서 100개가량 기업을 평가한다\"며 \"통상 각 시장 부문을 잘 이해하는 실무진이 초기 기회를 발굴하지만, 나 역시 상당히 빈번하게 직접 관여한다\"고 설명했다. 특히 인텔이나 코닝 같은 핵심 공급망 파트너사와 관련된 투자의 경우 \"상당히 초기 단계부터 개입한다\"고 덧붙였다. 황 CEO는 인공지능(AI) 반도체 스타트업 그록(Groq)의 기술 사용권을 200억 달러(약 26조 3900억 원)에 도입하는 계약을 체결할 당시에도 직접 의견을 제시하며 거래를 주도한",
+          "published": "2026-12-05T03:57:04+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 5,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a",
+            "exec_change"
+          ]
+        },
+        {
+          "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaDdvN0pleDQzRVdYdXJZeEpObTRSQWVmb2p4NnZCOENJN0VBSVcyendRZFVFS1NMVUp5eDFWTWNfRzdGUkdUc3dpNzVvTy1rejE2ZG40TEJlb3FIU01vc0hycnc3aC1sNHc?oc=5",
+          "summary": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-05T06:57:14+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "美 하원 외교위·중국특위, 젠슨 황 증언 녹취록 공개",
+          "link": "https://zdnet.co.kr/view/?no=20261205224230",
+          "summary": "[지디넷코리아]젠슨 황 엔비디아 CEO가 1일(현지시간) 미국 하원 외교위원회·중국공산당 특별위원회에 출석해 11시간동안 증언한 내용이 4일(현지시간) 저녁 공개됐다.두 위원회가 공동으로 공개한 녹취록은 총 253페이지 분량이며 사안과 직접 관련 없는 위원회 관계자 등의 이름만 일부 가려진 상태다.녹취록에 따르면 젠슨 황 CEO는 증언 과정에서 '기억나지 않는다(I do not recall)'고 138차례, '모른다(I don't know)'고 122차례 답했다.녹취록에는 젠슨 황 CEO와 도널드 트럼프 2기 행정부의 의사 소통 과정과 수단, 엔비디아 GPU 중국 수출 허용을 둘러싼 젠슨 황 CEO와 트럼프 대통령의 협상 과정도 일부 드러났다.도널드 트럼프 미국 대통령은 젠슨 황이 엔비디아 CEO 사임 후 복귀하기까지 11일간 여러 메시지를 내놨다. 앨리스 황과 불륜 사실이 드러난 뒤는 물론 두 번의 상·하원 위원회 증언을 마친 뒤에도 \"범죄가 될 만한 사실이 없다\"며 그를 감쌌다.",
+          "published": "2026-12-06T00:21:35+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis",
+          "summary": "Nvidia Corp.’s rough week ended on a particularly painful note Friday, with revelations about its financial reporting, board investigations and unflattering congressional testimony signaling that the company’s crisis is far from over.",
+          "published": "2026-12-05T03:17:33+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
           "score": 9,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Key Takeaways From Jensen Huang’s 11-Hour Hearing Transcript",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript",
+          "summary": "The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang and four US House lawmakers has been publicly released.",
+          "published": "2026-12-05T03:47:11+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+          "summary": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
+          "published": "2026-12-05T07:25:30+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
+    },
+    "digital_asset": {
+      "display_name": "디지털 자산",
+      "count": 3,
+      "articles": [
+        {
+          "title": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning",
+          "link": "https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning",
+          "summary": "Cryptocurrency firms are scrambling to upgrade their systems in what some called one of the sector’s biggest tests to date, as looming AI threats to encryption wiped US$200 billion off digital assets. Industry executives have rushed to allay investor concerns that recent artificial intelligence advancements pose a near-term threat to the security of their crypto assets, but urged “immediate action” to prepare for more sophisticated attacks. Brian Armstrong, CEO of Coinbase, the largest US crypto",
+          "published": "2026-12-05T06:00:13+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "바닥 모르는 비트코인, 4만달러선도 위태…휴면 지갑도 '대피' - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WZG5sTkFBS2stdThybXlxRW1wdThyYnJIa3Y4TkJNZEpWSVZFUHN5d1dGZG9lcE1aTEFic0ttVE5renFUYjRtM2FHQmhCZ3ZVbURUN3VyUkhxTVJpMDk4Nzh3Qi1zSkhRUVlpSmZOVng?oc=5",
+          "summary": "바닥 모르는 비트코인, 4만달러선도 위태…휴면 지갑도 '대피' &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-05T23:24:33+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
             "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -246,19 +250,19 @@
           "event_labels": []
         },
         {
-          "title": "\"AI가 가상화폐 암호체계 위협\"… 비트코인 급락 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92Q0ZOQTFXQ0E3M1k0ZkVrLWNsVXZqNHo3bVhuZmlVWHJQbUl4NHNMY21EY040RG1fcl9xcVVlX05VTXcxMkpmbmJXMzZvUQ?oc=5",
-          "summary": "\"AI가 가상화폐 암호체계 위협\"… 비트코인 급락 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-04T08:48:25+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
+          "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover",
+          "summary": "Five years ago, Bitcoin enthusiasts were putting laser eyes on their social-media profiles and brushing up on monetary history. These days, they’re getting a crash course in cryptography. The very tech that was supposed to make the coin a refuge from the weaknesses of traditional finance has now become a source of risk in its own right.",
+          "published": "2026-12-05T12:30:07+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 8,
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
+            "source": 3,
             "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -269,61 +273,21 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 3,
+      "count": 1,
       "articles": [
         {
-          "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
-          "link": "https://zdnet.co.kr/view/?no=20261204142058",
-          "summary": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와 AI 에이전트 기능과 위험성을 논의하는 간담회를 열었다고 4일 밝혔다.이날 서울 대한상공회의소에서 열린 간담회엔 오픈AI, 구글, 피클 등 AI 에이전트 기업과 네이버, 카카오, 배달의민족, 놀유니버스 등 플랫폼 기업, SK텔레콤, KT, LG유플러스 등 통신사, 정보통신정책연구원(KISDI)과 한국인터넷진흥원(KISA) 관계자가 참석했다.최근 이용자를 대신해 상담, 검색, 예약, 구매 등을 수행하는 AI 에이전트가 등장하면서 서비스 혁신에 대한 기대가 커지고 있다.반면 본인 위임 여부 확인, 시스템 안정성, 개인정보 보호, 책임 소재 등 새로운 과제도 제기되고 있다. AI 에이전트가 다양한 서비스를 연결하는 새로운 플랫폼으로 부상하면서 사업자 간 경쟁구도 변화도 예상된다",
-          "published": "2026-12-04T22:57:14+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "국산 AI 써도 기업에 종속…국방 AX 해법 '소버린 테크'",
-          "link": "https://zdnet.co.kr/view/?no=20261204225228",
-          "summary": "[지디넷코리아]군이 민간 인공지능(AI) 기술 도입을 확대하면서 공급기업이 바뀌어도 기존 시스템을 유지할 수 있는 기술 기반 마련이 새로운 과제로 떠올랐다.5일 관련 업계에 따르면 국방 AI 분야에서 특정 기업이나 기술에 대한 의존도를 낮추기 위한 논의가 이어지고 있다. 판교 국방 AI 전환(AX) 거점센터는 다양한 기업 기술을 연동할 수 있는 연구개발 환경을 조성하고 있다. 민간 기업에서는 공급기업 변경에도 기존 시스템을 유지할 수 있는 국방 AI 공통 플랫폼 구축을 제안했다.국방 AI 시스템을 운영하려면 AI 모델뿐 아니라 소프트웨어(SW)와 클라우드, 데이터 관리 기술도 필요하다. 시스템을 구축한 기업만 이러한 기술을 관리할 수 있다면 해당 기업이 사업을 중단하거나 기술 지원을 종료했을 때 군도 시스템 운영에 차질을 빚을 수 있다.네이버클라우드는 기술 종속을 방지하기 위한 방안으로 국방 AI 공통 플랫폼 구축을 제안했다. 여러 기업 기술을 하나의 시스템에서 활용하도록 해 군이 ",
-          "published": "2026-12-05T00:24:03+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBod1RvamZieTdydnZBbFdiQmYyZDJ3Z2N4YTFaZGt3NHZ5YmEzbGJkbVVBY1pZNVNkUDNPYkhwaG8tUFhZMng5Q0c1LXVxakpaR1hLblBMSHRrV2JPUkJPSG96ZGREU0lpUkE?oc=5",
-          "summary": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-04T08:25:37+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "토스트 얼마나 잘 굽길래…1000만뷰 터진 알바생에 500만원 포상 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jRTY5Rmxtc2d6bGhCMUNNM3JzdWRwRUJ5bHp3LUcyZl9xb1ZkTk53VXVHSkpuVFN5cGZyZG5KRUdJN0U0Y3NYbHRQUTJwNWliZXRzaA?oc=5",
+          "summary": "토스트 얼마나 잘 굽길래…1000만뷰 터진 알바생에 500만원 포상 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-05T06:51:55+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
           "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 6,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
