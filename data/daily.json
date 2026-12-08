@@ -1,21 +1,88 @@
 {
-  "generated_at": "2026-12-07T02:20:23.545340+00:00",
-  "total_articles": 15,
+  "generated_at": "2026-12-08T07:00:42.549915+00:00",
+  "total_articles": 12,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 0,
-      "articles": []
+      "count": 3,
+      "articles": [
+        {
+          "title": "SpaceX and Tesla Call Off Talks Toward a Blockbuster Merger",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+          "summary": "Tesla Inc. and SpaceX ceased merger discussions after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporate combination.",
+          "published": "2026-12-07T11:55:22+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 17,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Eck9lejdJSDVxbmdwOElxNk16UTdZQWUwZGw5d2piRUh2dFk0b0dQY3pzaFVnMFZncWk3THVzTUNPOTIxNjJBTU1OSXBGVkg3VzluYUlQUzlGeXF1QVctSUUxR2pjY0NIN1E?oc=5",
+          "summary": "테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-07T21:45:23+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 17,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "테슬라·스페이스 X 합병 논의 중단(상보) - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wYkptOF9vRGg5M3JXWloyeGhycExsNUxEeGZJYVItRkhXOFdJWTJMMkZwMFMwdEFNLVQwVEhsY24tWkxKVkpNRV9PbmJpU1d3cWktWE52b2VCdGJvbm5VUHc0ZVZXZlR3dkJGUFBmU3Y?oc=5",
+          "summary": "테슬라·스페이스 X 합병 논의 중단(상보) &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-07T12:25:35+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        }
+      ]
     },
     "bigtech": {
       "display_name": "빅테크",
       "count": 8,
       "articles": [
         {
-          "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
-          "summary": "SoftBank Group Corp.’s credit risk has surged to its highest level since 2009 as slowing revenue growth at OpenAI raises fresh concerns about the Japanese technology investor’s ability to recoup its massive bets on artificial intelligence.",
-          "published": "2026-12-07T01:50:16+00:00",
+          "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+          "summary": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+          "published": "2026-12-07T23:44:44+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -25,39 +92,41 @@
           "score_breakdown": {
             "keyword": 5,
             "source": 3,
-            "recency": 3,
+            "recency": 2,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+          "summary": "US Vice-President J.D. Vance said on Monday that the US government told Nvidia CEO ‌Jensen Huang that he was not under investigation. “What we said to Jensen Huang is that he was not under investigation because he’s ⁠not,” Vance told reporters in Washington. “Jensen Huang ‌is not under an investigation and he hasn’t been.” Vance said ‌public hearings into the leading ⁠computer ⁠chipmaker had raised legitimate concerns about ‌advanced semiconductors. “I’d encourage Congress to get very serious...",
+          "published": "2026-12-07T20:12:35+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 2,
             "noise_penalty": 0
           },
           "event_labels": [
-            "earnings"
+            "exec_change"
           ]
         },
         {
-          "title": "NHN클라우드 광주 데이터센터 해킹…개인정보 유출 여부 조사 중",
-          "link": "https://zdnet.co.kr/view/?no=20261207090646",
-          "summary": "[지디넷코리아]NHN클라우드가 운영하는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치에 따른 보안 침해사고가 발생했다.7일 NHN클라우드에 따르면 최초 침입 시도는 지난달 29일 오전 5시 25분께 발생했다. 공격자는 일부 엔비디아 그래픽처리장치(GPU) 드라이버의 취약점을 이용해 광주 리전 내 컨테이너 환경에 침입한 것으로 파악됐다.NHN클라우드는 조사 과정에서 침해 대상 하이퍼바이저에 속한 일부 고객 가상 서버(인스턴스)가 외부와 통신한 흔적을 발견했다. 현재까지 개인정보 유출은 확인되지 않았다.NHN클라우드는 한국인터넷진흥원(KISA)에 침해사고 신고를 완료했으며 피해 고객사를 대상으로 개별 유출 통지를 진행 중이다.추가 피해를 막기 위해 공격에 사용된 외부 서버의 IP 주소를 차단하고 침해가 확인된 운영 관리 도구의 애플리케이션 프로그래밍 인터페이스(API)를 중지했다.공격 경유지로 사용된 노드를 격리하고 유출된 것으로 판단되는 권한도 삭제했다.현재 NHN클라우드는",
-          "published": "2026-12-07T00:07:43+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia’s Huang to Confront More Questions as Scandal Deepens",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has tried to contain the crisis engulfing his company since returning to the helm two weeks ago. Instead, it has only deepened.",
-          "published": "2026-12-06T23:52:29+00:00",
+          "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+          "summary": "A link with Anthropic PBC has helped transform a struggling Swiss laboratory-equipment maker into one of the top-performing stocks in Europe.",
+          "published": "2026-12-08T06:30:00+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -74,100 +143,104 @@
           "event_labels": []
         },
         {
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-          "summary": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
-          "published": "2026-12-07T01:31:08+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "美법무 \"엔비디아·젠슨 황 범죄 저질렀다는 증거 없어\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03QnZpc0FabW1HRndxZ3VlMlhoNnhLd2RrRnZ4bDFBSTU0YVVwZ21UWWM0MlJrbEJueTlYTEswWk1IMGpNVmltdEMzRnY2aHJnR3lOMkVPQVU5TVVYc210U0ZpZlZOWEc3OHhyeVRCcTA?oc=5",
-          "summary": "美법무 \"엔비디아·젠슨 황 범죄 저질렀다는 증거 없어\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-06T14:54:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
+          "title": "US-China AI race won’t be won by whoever creates more dependence",
+          "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
+          "summary": "AI has defined much of this year’s diplomatic calendar. At November’s Asia-Pacific Economic Cooperation summit in Shenzhen, President Xi Jinping presented China as the most stable and predictable leader in a turbulent moment for the global economy. His case was bolstered by the turbulence across the Pacific. While the American artificial intelligence industry has retained its technological dominance, it has been rocked by waves of scandals including unintended hacks, Nvidia CEO Jensen Huang’s...",
+          "published": "2026-12-07T08:30:09+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 9,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
-          "summary": "The company discusses building an App Store for AI agents.",
-          "published": "2026-12-06T15:00:01+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "무료 게임 엔진 '고도', 콘솔 개발 비용도 없앤다",
-          "link": "https://zdnet.co.kr/view/?no=20261207092336",
-          "summary": "[지디넷코리아]오픈소스 게임 엔진 고도(Godot)가 콘솔 게임 개발에 필요한 이식 도구를 무료로 제공한다. 인디게임 개발사들의 개발 비용 부담을 줄이고 멀티플랫폼 진출을 지원하기 위한 조치다.4일(현지시간) 외신 오토마톤에 따르면 고도재단과 W4게임즈는 상용 콘솔 이식 기술인 'W4 콘솔'을 고도재단에 기증한다고 발표했다. 이에 따라 콘솔 제조사로부터 관련 라이선스를 취득한 개발자는 2027년부터 해당 도구를 무료로 이용할 수 있게 된다.고도는 PC와 모바일, 웹 환경에서 구동되는 2D·3D 게임과 애플리케이션을 개발할 수 있는 오픈소스 게임 엔진이다. 별도 이용료가 없어 최근 인디게임 개발사를 중심으로 채택 사례가 늘고 있다. 대표작으로는 '슬레이 더 스파이어 2', '벅샷 룰렛', '브로테이토' 등이 있다.다만 고도는 오픈소스 배포 방식과 콘솔 제조사별 소프트웨어 개발 도구(SDK) 관련 라이선스 문제로 자체적인 콘솔 이식 기능을 제공하지 않았다.W4게임즈는 2024년부터 고도",
-          "published": "2026-12-07T00:34:32+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IQWUzWjROSHdPT3V1N2llaDJ2dTJDcTNfaUYzREhMbGhXeHMtcHVhaEtMSUJwMXhGU243dkRVN3VpQjFhNmFFTUtRQk9jU1dCR3Y2d0h0RXlSZHFPazYtY1FLVUZJSWNUU0E?oc=5",
-          "summary": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-06T07:53:07+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
             "source": 2,
             "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+          "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+          "summary": "A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two US House committees. It reveals behind-the-scenes haggling with US President Donald Trump over a 25 per cent fee on H200 chip sales to China, US$2 billion in sales through Singapore-based cloud firm.",
+          "published": "2026-12-07T14:30:12+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
+          "summary": "OpenAI says the teenager accused of a fatal shooting at a school in Canada may have used other artificial intelligence chatbots — including Grok — in addition to ChatGPT prior to carrying out the attack this year that killed five students and a teacher.",
+          "published": "2026-12-07T22:58:28+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+          "summary": "Nvidia Corp. blocked several sales deals with server-computer provider Super Micro Computer Inc. over concerns about the potential end users of the chipmaker’s technology, according to testimony from its top lawyer.",
+          "published": "2026-12-07T23:23:35+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
+          "summary": "Recent AI breakthroughs capable of exposing cracks in next-generation encryption have reportedly prompted the US to consider research curbs – even as China’s researchers and state media play down the immediate risk. Concerns over artificial intelligence’s growing cryptographic capabilities intensified last week after Anthropic disclosed that its unreleased models had discovered a theoretical method to attack certain forms of post-quantum cryptography – security techniques designed to withstand..",
+          "published": "2026-12-08T02:00:08+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -177,103 +250,23 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 5,
+      "count": 1,
       "articles": [
         {
-          "title": "바이낸스, 양자컴퓨터 위협에 선제 대응…132억원 투입",
-          "link": "https://zdnet.co.kr/view/?no=20261207081538",
-          "summary": "[지디넷코리아]양자컴퓨팅 기술 발전에 따른 가상자산 업계 보안 우려가 커지는 가운데 글로벌 가상자산 거래소 바이낸스가 선제 대응에 나섰다.바이낸스는 5일(현지시간) 공지사항을 통해 블록체인 보안 기술 연구에 최소 1000만 달러(약 132억원)를 지원한다고 밝혔다. 지원 대상은 비트코인 코어와 이더리움 개발 참여자, 암호기술 연구진 등이다. 암호체계 전환에 필요한 공동 기술 도구 개발과 실제 운영 환경에서 보안 기술 실증 등을 지원할 방침이다.이와 함께 바이낸스는 콜드월렛에 보관 중인 가상자산을 기존에 사용한 적 없는 블록체인 지갑 주소로 이전할 계획이다. 온체인상 공개키가 노출된 이력이 없는 주소로 자산을 옮겨 장기적인 보안 위험을 줄이겠다는 취지다.자산 이전 작업을 마친 후에는 준비금증명(PoR) 데이터를 업데이트해 이용자가 거래소 보유 자산 현황을 확인할 수 있도록 할 계획이다.바이낸스는 예치 가상자산을 직접 관리하는 만큼 이용자가 별도 조치를 취할 필요는 없다고 설명했다.이번",
-          "published": "2026-12-07T00:11:05+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 14,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "[크립토하나] 양자컴퓨터 위협, 한숨 돌린 비트코인…다음 고비는 美 연준",
-          "link": "https://zdnet.co.kr/view/?no=20261207091518",
-          "summary": "[지디넷코리아]매주 월요일 오전, 이번주 디지털자산 시장을 미리 읽어드립니다. 국내외 주요 거시경제 일정을 하나씩 짚고, 각 이벤트가 투자심리와 디지털자산 시장에 미칠 영향을 분석합니다. [편집자주]양자컴퓨터 보안 위협에 급락했던 비트코인이 반등하고 있습니다. 인공지능(AI) 기업 오픈AI와 앤트로픽이 최근 제기된 암호체계 무력화 우려에 대해 당장 현실화할 위협은 아니라고 일축하면서 투자심리가 일부 회복된 것으로 풀이됩니다.7일 코인마켓캡에 따르면, 비트코인은 전일 대비 7.8% 오른 4만 6384 달러에 거래되고 있습니다. 이틀 전인 지난 5일, 5만 달러 선에서 4만 달러 선으로 내려 앉은 이후 보인 회복세입니다.시장 관심은 이번주 예정된 미국 연방준비제도(연준)의 올해 마지막 기준금리 결정으로 옮겨가고 있습니다. 추가 금리 인상 가능성에 무게가 실리는 가운데 내년 통화정책 방향이 가상자산 시장 향방을 가를 것으로 전망됩니다.이번주 가상자산 시장 최대 변수는 미국 연준 기준금리 ",
-          "published": "2026-12-07T00:34:48+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 14,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "\"AI발 보안 공포, 비트코인 흔든다…변동성 확대 불가피\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wUHpmV29fUGFTU2J3WkFGV3NlUVh5WU5KZE5uYzRKM0pPNUJucGd1czFHS2gtc3pIZEZQVzBBbnVyaFhoUWtwOTZOSkp5S2VhLUtyRlZMX1JlenMyN2ppNkNNUXc1YnBqY29YakhFeGc?oc=5",
-          "summary": "\"AI발 보안 공포, 비트코인 흔든다…변동성 확대 불가피\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-06T23:25:28+00:00",
+          "title": "비트코인 반등에도 경계감 지속…월가 \"안도 랠리일 뿐\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uTWo3VFpSay11ZGNEWXN0cDZldVNyOHBqQlBFWXJqeE16SExzNVhKa2tUNW0wTmpkVUVsQlhCRlZQWS1QNUtWbm5tVXZlTlFOMnRsaDZCLTFtZzdZNG1fWGZsalZDNTI0cy1xekNLZlI?oc=5",
+          "summary": "비트코인 반등에도 경계감 지속…월가 \"안도 랠리일 뿐\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-08T00:06:18+00:00",
           "source_key": "einfomax",
           "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "특징주, 아톤-스테이블코인 테마 상승세에 17.99% ↑ - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUT0ZVNWZwRXlxQ1VHTkZaR200dVVWcWlmUDhDdTVrUmhmaUxPN0FkMTlicXFrUzRzYlh6TjJVZ05yLUN4VWZMbEN6SnpUaUtjS2c?oc=5",
-          "summary": "특징주, 아톤-스테이블코인 테마 상승세에 17.99% ↑ &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-07T00:26:58+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "수호아이오·머니박스, 블록체인 기반 환전·해외송금 서비스 협력",
-          "link": "https://zdnet.co.kr/view/?no=20261207095400",
-          "summary": "[지디넷코리아]블록체인 금융 인프라 기업 수호아이오와 환전 서비스 기업 머니박스가 온라인 환전·해외 고객 서비스망 구축 협력에 나섰다.수호아이오와 머니박스는 지난 4일 서울 강남구 수호아이오 사옥에서 협약 기념행사를 진행했다고 7일 밝혔다.머니박스는 온·오프라인 환전 서비스와 무인환전기 서비스를 운영하고 있다. 두 회사는 해외 고객을 위한 예약 편의 개선과 여행 관련 제휴 서비스 확대 방안을 모색한다. 이 과정에서 수호아이오는 예약·제휴 서비스 시스템 연동에 필요한 기술을 제공한다.해외송금 분야에서는 머니박스레빗이 운영하는 소액해외송금 서비스 지원 통화와 지역 확대 방안을 논의한다. 수호아이오는 블록체인과 스테이블코인을 기반으로 한 송금 기술 자문과 개발을 맡고, 머니박스는 해외 제휴처 발굴 등을 협력한다.박지수 수호아이오 대표는 “수호아이오의 해외송금·결제 기술에 머니박스의 서비스 운영 경험을 더해, 실제 이용 환경에서 작동하는 모델을 구체화하겠다”고 말했다.",
-          "published": "2026-12-07T00:54:00+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
           "score": 9,
           "score_breakdown": {
             "keyword": 5,
-            "source": 1,
-            "recency": 3,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -283,51 +276,8 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 2,
-      "articles": [
-        {
-          "title": "샌디스크, 영상보안용 저장장치 '가디언 시리즈' 공개",
-          "link": "https://zdnet.co.kr/view/?no=20261207100113",
-          "summary": "[지디넷코리아]샌디스크가 영상보안용 메모리카드 브랜드 '가디언 시리즈'를 공개하고 관련 제품 국내 공급에 나섰다.가디언 시리즈는 24시간 기록이 필요한 감시 카메라, 차량용 블랙박스 등을 고려해 내구도를 높였다.작동 온도는 영하 25도에서 85도로 야외 노출 환경, 여름철 70도 가까이 온도가 오르는 자동차 속 환경을 고려했다.풀HD(1920×1080 화소) 해상도 영상 기록시 32GB 제품은 2500시간, 512GB 제품은 최대 4만 시간 연속 기록이 가능하다.자동차 내 블랙박스용 '대시캠 카드', IP 카메라 연속 기록을 보조하는 '시큐리티 캠 카드' 등 두 종류로 출시된다.수잔 박 샌디스크 소비자 제품 부문 부사장은 \"기존 제품은 까다로운 환경에서 연속 녹화를 위한 요구사항을 충족하지 못한다\"며 \"가디언 시리즈는 높은 내구성과 신뢰할 수 있는 영상 기록을 위해 설계됐다\"고 밝혔다.무상보증기간은 구입 후 2년간이며 가격은 32GB 제품 기준 3만 7000원부터(네이버 브랜드스토어",
-          "published": "2026-12-07T01:01:32+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "카카오·카이스트 공동 연구 MTM 논문…'뉴립스 2026' 채택",
-          "link": "https://zdnet.co.kr/view/?no=20261207095336",
-          "summary": "[지디넷코리아]카카오는 카이스트와 공동 연구한 MTM 관련 논문이 세계적인 인공지능(AI) 학회 '뉴립스 2026'에 채택됐다고 7일 밝혔다.논문 제목은 'Mixture-Trained Merging for Unified Multi-Objective Models'다. 카카오는 지난 6일부터 오는 12일까지 호주 시드니에서 진행되는 뉴립스의 포스터 세션에 8일 참가해 해당 기술을 소개한다. 올해로 40번째인 이 행사는 ICML 및 ICLR과 더불어 세계 3대 AI 학술대회로 꼽힌다.연구진은 공개 모델을 활용해 다섯 가지 벤치마크로 MTM-Multi를 검증했다. 실험에서 해당 방식의 평균 평가 점수는 종전의 다섯 가지 모델 병합 방식보다 높았다. 모든 평가 영역에서 개별 전문 모델 수준에 가까운 결과를 낸 방식은 비교 대상 중 MTM-Multi뿐이었다.최근에는 복수의 분야에 대응하면서 심층적인 추론과 신속한 답변을 모두 제공하는 언어모델이 개발되고 있다. 분야별로 특화된 모델들을 그대로 ",
-          "published": "2026-12-07T01:27:31+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
