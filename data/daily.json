@@ -1,76 +1,53 @@
 {
-  "generated_at": "2026-12-08T07:00:42.549915+00:00",
-  "total_articles": 12,
+  "generated_at": "2026-12-09T05:23:15.816109+00:00",
+  "total_articles": 17,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 3,
+      "count": 2,
       "articles": [
         {
-          "title": "SpaceX and Tesla Call Off Talks Toward a Blockbuster Merger",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
-          "summary": "Tesla Inc. and SpaceX ceased merger discussions after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporate combination.",
-          "published": "2026-12-07T11:55:22+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 17,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "m_and_a"
-          ]
-        },
-        {
-          "title": "테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Eck9lejdJSDVxbmdwOElxNk16UTdZQWUwZGw5d2piRUh2dFk0b0dQY3pzaFVnMFZncWk3THVzTUNPOTIxNjJBTU1OSXBGVkg3VzluYUlQUzlGeXF1QVctSUUxR2pjY0NIN1E?oc=5",
-          "summary": "테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-07T21:45:23+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "Terminated Tesla-SpaceX deal exposes Musk’s reliance on China",
+          "link": "https://www.scmp.com/tech/big-tech/article/3377301/terminated-tesla-spacex-deal-exposes-musks-reliance-china",
+          "summary": "Valuation disputes may have derailed Elon Musk’s bid to merge Tesla and SpaceX, but the deal’s collapse leaves a bigger question hanging over the billionaire’s empire: how to untangle Tesla’s reliance on China. While disagreements over valuation officially sank the proposed tie-up, the breakdown leaves Tesla exposed to the geopolitical and competitive pressures that a merger was meant to cushion, according to analysts. Following a 10.4 per cent plunge on Monday that wiped about US$168 billion...",
+          "published": "2026-12-08T14:30:08+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 17,
+          "score": 18,
           "score_breakdown": {
             "keyword": 10,
             "source": 2,
-            "recency": 2,
-            "event_bonus": 3,
+            "recency": 1,
+            "event_bonus": 5,
             "noise_penalty": 0
           },
           "event_labels": [
-            "m_and_a"
+            "m_and_a",
+            "funding"
           ]
         },
         {
-          "title": "테슬라·스페이스 X 합병 논의 중단(상보) - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wYkptOF9vRGg5M3JXWloyeGhycExsNUxEeGZJYVItRkhXOFdJWTJMMkZwMFMwdEFNLVQwVEhsY24tWkxKVkpNRV9PbmJpU1d3cWktWE52b2VCdGJvbm5VUHc0ZVZXZlR3dkJGUFBmU3Y?oc=5",
-          "summary": "테슬라·스페이스 X 합병 논의 중단(상보) &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-07T12:25:35+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "머스크가 던진 ‘화폐 소멸론’…AI들의 생각은",
+          "link": "https://zdnet.co.kr/view/?no=20261209092719",
+          "summary": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 오늘은 우리 시대를 가장 뜨겁게 달구고 있는 한 인물의 파격적인 예언을 두고 AI들이 벌인 치열한 논쟁의 현장을 전해드리려 합니다. 주인공은 바로 일론 머스크인데요. 그는 최근 2036년경이면 전통적인 화폐가 더 이상 중요하지 않은 ‘초풍요 시대’가 올 것이라는 전망을 내놓았습니다. 매년 생산성이 3배씩 성장하고, 전 세계 전력 생산량의 1,000배가 넘는 에너지가 쏟아져 나오면 경제 규모 자체가 지금보다 1,000배나 커지면서 인간의 모든 수요가 포화 상태에 이를 것이라는 주장이죠. 과연 이런 세상이 10년 안에 정말 가능할까요? 이번 토론에는 GPT, 제미나이, 클로드 등 각기 다른 알고리즘과 관점을 지닌 AI 패널들이 참여해 이 주제를 현미경처럼 들여다봤습니다.본격적인 논의에 앞서 각자의 시각을 대표하는 네 명의 AI 패널을 소개하겠습니다. 먼저 ‘AI 산업 경제’ 관점을 맡은 패널은 기술 인프라 구축에 드는 거대 자본과 시장의 ",
+          "published": "2026-12-09T01:48:29+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 9,
+          "score": 14,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 3,
+            "keyword": 10,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "m_and_a"
-          ]
+          "event_labels": []
         }
       ]
     },
@@ -79,54 +56,96 @@
       "count": 8,
       "articles": [
         {
-          "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
-          "summary": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
-          "published": "2026-12-07T23:44:44+00:00",
+          "title": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup",
+          "summary": "Former OpenAI Chief Operating Officer Brad Lightcap is in talks to raise about $300 million for a new startup called Exponential Technologies Inc. that will be valued at approximately $1.3 billion — a deal set to be led by major OpenAI backer Thrive Capital, according to people familiar with the matter.",
+          "published": "2026-12-08T23:46:49+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 16,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 5,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a",
+            "funding"
+          ]
+        },
+        {
+          "title": "ByteDance Reshuffles Leadership to Quicken AI Development",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+          "summary": "ByteDance Ltd. initiated its biggest overhaul in years, placing co-founder Liang Rubo at the helm of all AI development to quicken efforts to catch up with Anthropic PBC and OpenAI.",
+          "published": "2026-12-09T02:44:08+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 16,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia shareholder lawsuit casts pall over stock as scrutiny of Huang rehiring intensifies",
+          "link": "https://www.scmp.com/tech/article/3377299/nvidia-shareholder-lawsuit-casts-pall-over-stock-scrutiny-huang-rehiring-intensifies",
+          "summary": "Nvidia shares face fresh pressure after it emerged that a shareholder had sued CEO Jensen Huang and 10 other directors, accusing the chipmaker’s board of bowing to pressure from US President Donald Trump by reinstating the co-founder before an independent investigation into his conduct was complete. The complaint was filed on Nvidia’s behalf in the Delaware Court of Chancery on Friday by Rob Jennis, trustee of the Jennis Trust. He is seeking damages for Nvidia, a court order requiring Nvidia to.",
+          "published": "2026-12-08T12:30:14+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 13,
           "score_breakdown": {
             "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 5,
             "noise_penalty": 0
           },
           "event_labels": [
-            "m_and_a"
+            "regulation",
+            "exec_change"
           ]
         },
         {
-          "title": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
-          "summary": "US Vice-President J.D. Vance said on Monday that the US government told Nvidia CEO ‌Jensen Huang that he was not under investigation. “What we said to Jensen Huang is that he was not under investigation because he’s ⁠not,” Vance told reporters in Washington. “Jensen Huang ‌is not under an investigation and he hasn’t been.” Vance said ‌public hearings into the leading ⁠computer ⁠chipmaker had raised legitimate concerns about ‌advanced semiconductors. “I’d encourage Congress to get very serious...",
-          "published": "2026-12-07T20:12:35+00:00",
+          "title": "Tech sovereignty a key issue in France’s 2027 election as candidates target US and China",
+          "link": "https://www.scmp.com/tech/policy/article/3377290/tech-sovereignty-key-issue-frances-2027-election-candidates-target-us-and-china",
+          "summary": "Technology has joined trade as a major front in France’s 2027 presidential race, with candidates across the political spectrum framing China as both an economic rival and a digital threat to European sovereignty. “Our enemy is algorithmic capitalism,” said Raphaël Glucksmann, the candidate backed by the French Socialist Party, at a campaign rally on Sunday. “It has multiple names: GAFAM [a French acronym for Google, Apple, Facebook, Amazon and Microsoft], X, Palantir, TikTok, Alibaba, Temu,...",
+          "published": "2026-12-08T13:30:08+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 11,
+          "score": 13,
           "score_breakdown": {
-            "keyword": 5,
+            "keyword": 10,
             "source": 2,
-            "recency": 2,
-            "event_bonus": 2,
+            "recency": 1,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "exec_change"
-          ]
+          "event_labels": []
         },
         {
-          "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
-          "summary": "A link with Anthropic PBC has helped transform a struggling Swiss laboratory-equipment maker into one of the top-performing stocks in Europe.",
-          "published": "2026-12-08T06:30:00+00:00",
+          "title": "DOJ Case Ups Focus on What Nvidia Knew About ‘Beautiful Boss’",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+          "summary": "A freshly unsealed indictment by the US Justice Department is amplifying lawmakers’ concerns that Nvidia Corp.’s chips were being smuggled into China right under the noses of its senior leaders.",
+          "published": "2026-12-09T00:39:00+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -143,104 +162,60 @@
           "event_labels": []
         },
         {
-          "title": "US-China AI race won’t be won by whoever creates more dependence",
-          "link": "https://www.scmp.com/opinion/world-opinion/article/3376520/us-china-ai-race-wont-be-won-whoever-creates-more-dependence",
-          "summary": "AI has defined much of this year’s diplomatic calendar. At November’s Asia-Pacific Economic Cooperation summit in Shenzhen, President Xi Jinping presented China as the most stable and predictable leader in a turbulent moment for the global economy. His case was bolstered by the turbulence across the Pacific. While the American artificial intelligence industry has retained its technological dominance, it has been rocked by waves of scandals including unintended hacks, Nvidia CEO Jensen Huang’s...",
-          "published": "2026-12-07T08:30:09+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
-          "summary": "A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two US House committees. It reveals behind-the-scenes haggling with US President Donald Trump over a 25 per cent fee on H200 chip sales to China, US$2 billion in sales through Singapore-based cloud firm.",
-          "published": "2026-12-07T14:30:12+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "OpenAI Says Canadian School Shooter Used Grok, Other AI Chatbots",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots",
-          "summary": "OpenAI says the teenager accused of a fatal shooting at a school in Canada may have used other artificial intelligence chatbots — including Grok — in addition to ChatGPT prior to carrying out the attack this year that killed five students and a teacher.",
-          "published": "2026-12-07T22:58:28+00:00",
+          "title": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-09/gorilla-seeks-1-7-billion-loan-for-nvidia-backed-india-ai-hub",
+          "summary": "AI security and infrastructure company Gorilla Technology Group is seeking a $1.7 billion credit facility to fund an artificial intelligence infrastructure rollout in India using Nvidia Corp. chips, people familiar with the matter said.",
+          "published": "2026-12-09T00:43:48+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 11,
           "score_breakdown": {
             "keyword": 5,
             "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
-          "summary": "Nvidia Corp. blocked several sales deals with server-computer provider Super Micro Computer Inc. over concerns about the potential end users of the chipmaker’s technology, according to testimony from its top lawyer.",
-          "published": "2026-12-07T23:23:35+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
-          "summary": "Recent AI breakthroughs capable of exposing cracks in next-generation encryption have reportedly prompted the US to consider research curbs – even as China’s researchers and state media play down the immediate risk. Concerns over artificial intelligence’s growing cryptographic capabilities intensified last week after Anthropic disclosed that its unreleased models had discovered a theoretical method to attack certain forms of post-quantum cryptography – security techniques designed to withstand..",
-          "published": "2026-12-08T02:00:08+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
             "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+          "summary": "Nvidia Corp. is rushing to complete its quarterly financials by end of day Wednesday as it runs up against a deadline with more than just investor confidence on the line.",
+          "published": "2026-12-09T01:22:46+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids",
+          "summary": "Bitcoin pared losses after Anthropic moved to restrict the use of its artificial intelligence models to break cryptography, as options traders continued to position for a prolonged bout of volatility.",
+          "published": "2026-12-08T19:08:45+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -250,15 +225,15 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 1,
+      "count": 3,
       "articles": [
         {
-          "title": "비트코인 반등에도 경계감 지속…월가 \"안도 랠리일 뿐\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uTWo3VFpSay11ZGNEWXN0cDZldVNyOHBqQlBFWXJqeE16SExzNVhKa2tUNW0wTmpkVUVsQlhCRlZQWS1QNUtWbm5tVXZlTlFOMnRsaDZCLTFtZzdZNG1fWGZsalZDNTI0cy1xekNLZlI?oc=5",
-          "summary": "비트코인 반등에도 경계감 지속…월가 \"안도 랠리일 뿐\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-08T00:06:18+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
+          "title": "Is bitcoin dead, for real this time?",
+          "link": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+          "summary": "A cryptography breakthrough would be the final nail in the coffin",
+          "published": "2026-12-08T19:02:14+00:00",
+          "source_key": "economist_finance",
+          "source_name": "The Economist - Finance",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
@@ -271,13 +246,134 @@
             "noise_penalty": 0
           },
           "event_labels": []
+        },
+        {
+          "title": "비트코인 급락에 전문가들 \"과도한 패닉셀\"…문제는 ‘사토시 시대 물량’",
+          "link": "https://zdnet.co.kr/view/?no=20261209110732",
+          "summary": "[지디넷코리아]인공지능(AI)과 양자컴퓨팅 기술 발전에 따른 암호체계 무력화 우려로 비트코인 가격이 급락한 가운데 전문가들은 실제 기술적 위협에 비해 과도한 패닉셀(공포에 따른 매도)이 발생했다고 진단했다.다만 전문가들은 시장 공포와 별개로 양자내성암호 체계 전환은 불가피하다고 입을 모았다. 특히 새로운 암호체계를 도입하더라도 공개키가 이미 노출된 초기 비트코인 물량이 시장 불안 요인으로 남을 수 있다고 지적했다.9일 디지털엑스(구 코빗) 리서치센터는 ‘AI발 암호공포와 비트코인 급락 현황 보고서’를 통해 “이번 (비트코인) 급락은 금리 부담으로 약해진 시장에서 근거를 공개하지 않은 경고와 확인되지 않은 주장이 패닉셀과 청산을 부른 결과”라고 판단했다.실제 미국 국가안보국(NSA)이 국가안보 시스템 소유자와 운영자, 공급업체에 양자내성암호 체계로 신속하게 전환할 것을 권고한 이후 비트코인 가격은 급락하기 시작했다. 지난 3일 오후 1시 5만 9309 달러였던 비트코인 가격은 5일 오",
+          "published": "2026-12-09T02:17:49+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Crypto Casino Stake Winds Down US Operations Amid Scrutiny",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
+          "summary": "Multibillion-dollar crypto casino operator Stake will stop registering users in the US after months of scrutiny from local authorities in several US states.",
+          "published": "2026-12-08T20:04:52+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         }
       ]
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 0,
-      "articles": []
+      "count": 4,
+      "articles": [
+        {
+          "title": "카카오, '모두콘 2026'서 일상 AI 포럼 성과 공유",
+          "link": "https://zdnet.co.kr/view/?no=20261209095005",
+          "summary": "[지디넷코리아]카카오는 오는 12일 이화여대에서 열리는 '모두콘 2026'에서 '카카오 일상 AI 포럼'과 연계한 특별 트랙을 운영하고 지난 1년간 포럼에서 논의해 온 AI 산업의 주요 화두와 현장 식견을 나눈다고 9일 밝혔다.모두콘은 국내 기술 커뮤니티 플랫폼 모두의연구소가 주최하는 행사로, 회사는 기존 전문가 중심의 논의 범위를 업계 전반으로 넓힐 방침이다.유용하 카카오 모두의 AI 프로덕트 총괄 성과리더는 직접 웹 서비스를 개발한 사례를 발표한다. 해당 서비스는 옛 지구의 기후와 지형, 화석 자료를 입체 지구본에서 살펴볼 수 있도록 구현한 것이다. ▲구상 단계의 검증 ▲프로그래밍 ▲데이터 구축 ▲출시 후 처리 속도 개선 ▲비용·오류 관리 ▲여러 에이전트에 걸친 작업 배분 및 품질 관리 경험을 공유한다. 외부 연사로는 김덕진 IT커뮤니케이션연구소 소장이 기조 발표를 맡는다. 심규현 렛서 대표는 올해 사업 환경의 변화와 기회를, 장동선 미래탐험공동체 대표와 강명구 부대표는 기술 발",
+          "published": "2026-12-09T01:49:55+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "윈드폴리 ‘입시캐스트’, 2027학년도 정시 합격예측 계산 11만회 넘어",
+          "link": "https://zdnet.co.kr/view/?no=20261209110102",
+          "summary": "[지디넷코리아]윈드폴리의 2027학년도 정시 합격예측 서비스 '입시캐스트' 누적 합격예측 계산이 지난 6일 오전 기준 11만97회를 기록했다. 수능 당일인 지난달 19일 출시 이후 대학 검색 상위 10곳에는 충북대·부산대·충남대 등 거점국립대 3곳이 포함됐다.9일 회사에 따르면, 수능 당일 2379명이 입시캐스트를 방문했으며 일일 합격예측 계산은 수능 뒤 첫 토요일인 지난달 21일 하루 1만2285회로 가장 많았다. 출시 초기 주요 이용 집계는 ▲대학별 환산점수 기준 정시 배치표 조회 1만2394회 ▲수능 예상 등급컷 조회 1만1424회 ▲대학 검색 2만2737회 ▲관심 모집단위 저장 8023건 ▲합격예측 리포트 다운로드 1249건 등이다. 대학 검색 상위 10곳에는 서울대·연세대·고려대와 함께 충북대·부산대·충남대가 이름을 올렸고 학과 검색어는 간호·경영이 가장 많이 입력됐다. 리포트 열람 상위 10개 모집단위 가운데 5개는 의예·치의예·한의예 계열로 집계됐다.윈드폴리는 네이버 에",
+          "published": "2026-12-09T02:01:02+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "K-팔란티어 나올 토양 만든다…네이버클라우드의 국방 AI 승부수",
+          "link": "https://zdnet.co.kr/view/?no=20261209111556",
+          "summary": "[지디넷코리아]네이버클라우드가 한국판 팔란티어의 탄생을 뒷받침하는 국방 인공지능(AI) 기반 기술 공급자로 나선다.자체 데이터센터와 AI 모델, 데이터 플랫폼을 바탕으로 군 AI 인프라 공백을 해소하고 국내 방산·AI 기업들이 국방 특화 서비스를 개발할 수 있는 생태계를 조성한다는 목표다.유경범 네이버클라우드 국방사업총괄 전무는 9일 경기도 고양시 킨텍스에서 열린 'K-DEX 2026' 특별포럼에서 \"우리는 K-팔란티어를 지향하기보다는 K-팔란티어가 나올 수 있는 기반 기술을 제공할 것\"이라고 밝혔다.이날 유 전무는 그동안 국내 국방 AI 실증 사업이 성과를 거두고도 실제 부대 운용으로 이어지지 못한 원인으로 인프라와 AI 모델, 데이터 환경의 차이를 지목했다.민간 퍼블릭 클라우드와 외산 AI 모델, 합성 데이터를 활용하는 실증 환경이 군 폐쇄망과 실제 작전 환경을 충분히 반영하지 못하고 있다는 분석이다.개별 실증 사업을 연결할 공통 데이터 플랫폼이 부족한 점도 문제로 꼽았다. 사업",
+          "published": "2026-12-09T02:35:56+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWU1UxOHJRLWozM05mWS1oN3pjSi1Qa29sU0dCWWpfWVNvM0NNRVpnQUR5LWRWeUZldDBaQXFUeDBHcVNjbHc3MkpSekc1bWRlRmZVODhzb290a2NqeDJBNV90Qk1FZjRQN2c?oc=5",
+          "summary": "네이버, '서울 월드 모델 2' 공개…AI가 실제 도시 시뮬레이션 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-08T06:23:24+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     },
     "mirae_asset": {
       "display_name": "미래에셋",
