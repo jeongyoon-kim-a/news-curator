@@ -1,48 +1,26 @@
 {
-  "generated_at": "2026-12-10T09:15:37.385613+00:00",
-  "total_articles": 16,
+  "generated_at": "2026-12-11T10:48:30.251157+00:00",
+  "total_articles": 15,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 2,
+      "count": 1,
       "articles": [
         {
-          "title": "SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push",
-          "link": "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push",
-          "summary": "Chinese commercial space unicorn GalaxySpace is moving closer to a stock market debut, as Beijing steps up efforts to boost the industry amid intensifying competition with the United States. The Beijing-based satellite internet developer has completed its pre-initial public offering (IPO) tutoring process, according to a filing published on the website of the China Securities Regulatory Commission, marking a key step towards a domestic listing. “During the tutoring period, the sponsor agency...",
-          "published": "2026-12-10T06:30:09+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
+          "title": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓ - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1N2FkcF96VzhTMWJzY08zeEF4M1VSQzNHT28xODMtQlgzM014RW5ZZTBRZVhYMjBnU29Cek9MYVJaM3VLRl9QcDlMVWhXc3dCM1l2X3NWUFRLbFNIdTVDLTg2UlQ1UTdrcG9PN25SaXk?oc=5",
+          "summary": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓ &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-10T16:06:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 10,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 2,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
-          "summary": "SpaceX cleared a key hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land during a highly contentious public hearing.",
-          "published": "2026-12-10T07:28:23+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -55,30 +33,10 @@
       "count": 8,
       "articles": [
         {
-          "title": "Why AI Investment Case Still Looks Fragile Despite OpenAI, Anthropic Valuations",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-          "summary": "While the capabilities of artificial intelligence are clearly advancing, it's far from clear that the vast sums of money being poured into the technology will pay off",
-          "published": "2026-12-10T05:30:29+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 16,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia cuts Jensen Huang’s salary to US$1, warns of penalties linked to Taiwan shipments",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377532/nvidia-cuts-jensen-huangs-salary-us1-warns-penalties-linked-taiwan-shipments",
-          "summary": "Nvidia is facing potential US penalties over shipments of restricted chips in Taiwan and a federal grand jury subpoena tied to Singaporean customer Megaspeed, the chipmaker has warned, as it filed a delayed quarterly report and slashed CEO Jensen Huang’s salary. The regulatory filings add to mounting legal and governance scrutiny surrounding the artificial intelligence chip giant, as Huang is scheduled to testify at a classified hearing before the US House Intelligence Committee on Thursday. In.",
-          "published": "2026-12-10T05:17:43+00:00",
+          "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
+          "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+          "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on Thursday. “A cloud provider cannot resell systems it does not own,” Huang said in the text, which the South China Morning Post received from Nvidia ahead of his afternoon appearance before the US...",
+          "published": "2026-12-11T05:10:11+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
@@ -97,63 +55,101 @@
           ]
         },
         {
-          "title": "Meta Loses Top Court Spat Over EU’s Antitrust Document Demands",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/meta-loses-top-court-spat-over-eu-s-antitrust-document-demands",
-          "summary": "Meta Platforms Inc. lost a challenge to demands by European Union watchdogs for internal documents during antitrust investigations, including one that ultimately led to a nearly €800 million ($868 million) fine.",
-          "published": "2026-12-10T08:48:45+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+          "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intelligence in a classified, closed-door session. Huang arrived at the Capitol at about 1.30pm, flanked by..",
+          "published": "2026-12-10T16:42:26+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 12,
+          "score": 10,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 3,
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 2,
             "noise_penalty": 0
           },
           "event_labels": [
-            "regulation"
+            "exec_change"
           ]
         },
         {
-          "title": "More Australian Kids on Instagram, TikTok Even After Age Ban",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
-          "summary": "More Australian children are using TikTok and Meta Platforms Inc.-owned Instagram and Facebook than before the country’s social media ban for under-16s was introduced, underscoring growing concerns about Big Tech’s compliance with the legislation and the law’s effectiveness.",
-          "published": "2026-12-10T00:23:05+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\" - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFT3ZPUENPU0dSenNNaGl2S2RwMVhzMm8xYnM4M1FnbTNXNjF5VElxRU5ueHUweU5LLVVRUWEyckowWFd4WWt3MVFhcGZ3UDN3R1hSWFhtVWNST0tLNjAwaXdPV3JOdWE5Q1E?oc=5",
+          "summary": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\" &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-11T03:06:10+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
-          "summary": "US stock futures tumbled on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
-          "published": "2026-12-10T08:06:57+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
-            "source": 3,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bc0VYcTRtM1dPbEZYNVlVREVPNVVzaUFpTkg0LXFtOGM3NXpPYkdZRnlraVlPQjV4azRzdlFGaVVXQXpyU2lWdzFVbWF1Q2hobnpiRmdnYm5LemtLV1lHUzkwZEFJQzFoU3JVVjQzSTM?oc=5",
+          "summary": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-11T04:02:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOW55VnpVVkNMOEQxeFFiSTJuN1loNjNhWmluY2lNa1B2cmExWVJRcG5YcEYzREJfMTFiM2lCbl9vYWdPWXVweU1rYVlTN1dJWmNyTHRIcUh0WmwtejRRbVhqN1d3RXJIa2c?oc=5",
+          "summary": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-10T19:29:34+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42Yi15S2NVZkFzWFZSODJvV0tLYUJ1OXctSUpzVWpqOHZDZ2ZKWTEtRHlSTUZ5ckdXTlFBWkVwTmViNC0ySDN3SkVzb1BkbEdBZFJFc0dmYXRSZjh4V2FuZV93ZEM5V3lsWWc?oc=5",
+          "summary": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-11T05:17:27+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
             "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -161,19 +157,19 @@
           "event_labels": []
         },
         {
-          "title": "Nvidia Warns of ‘Material’ Fines Tied to Taiwan Chip Flows",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-          "summary": "Nvidia Corp. warned in a delayed regulatory filing that it’s facing the prospect of “material” fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US government export controls.",
-          "published": "2026-12-09T21:44:32+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObldRNTQyYUZCOEMtUkdVaEl2ME96RFZBeU5FTFNWcnpjT1lxeEx4MHUtUF9CSUlQN0E2NDRnMmxGZW9fVkFPMVUwLUJGTEtPeTZ6ZU9WOGN3dW1BSzlWMDZIMGZmaHdpSVE?oc=5",
+          "summary": "구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-11T03:57:21+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 7,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
+            "keyword": 3,
+            "source": 2,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -181,39 +177,19 @@
           "event_labels": []
         },
         {
-          "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-          "summary": "Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC, drawing attention to a deepening cash crunch at the once high-flying AI infrastructure provider.",
-          "published": "2026-12-09T23:29:02+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rUUkxR1lkS2ZkVmF0cmFsTUlGaUFYbzZ4WElNeFNBNXhZOXB0RW5VYkU4T0R3Q3JYU3hodkNxN3p5VDA3TzU5eXNJWGM0ejNfZlJBOW5CMDR6aGhidVY1UDRhZmpuYmRpbEE?oc=5",
+          "summary": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-11T04:21:28+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 7,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "China Exec Charged by US Sold Underwear Before Nvidia Chips",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
-          "summary": "The executive accused by the US on Tuesday of smuggling Nvidia Corp. chips into China sold underwear before pivoting his family business to artificial intelligence.",
-          "published": "2026-12-10T00:44:13+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
+            "keyword": 3,
+            "source": 2,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -224,35 +200,15 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 3,
+      "count": 4,
       "articles": [
         {
-          "title": "What is safe to invest in as AI threatens online encryption?",
-          "link": "https://www.scmp.com/opinion/world-opinion/article/3377524/what-safe-invest-ai-threatens-online-encryption",
-          "summary": "Dramatic rises in the price of bitcoin, the most widely traded digital currency, are matched only by spectacular falls. The boom-bust cycles have been the most conspicuous feature of an asset driven more by speculation than clear fundamentals. While cryptocurrency is taken more seriously by mainstream financial investors and technology companies – the launch of crypto exchange traded funds (ETFs) in the US in 2024 and President Donald Trump’s enthusiasm for digital coins gave the industry a...",
-          "published": "2026-12-10T08:30:07+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWVphX2dKR0VsSEpya0JBLVdTV2FyY0tTMHlpYmR1cFlBTTNVQlNmQm9YOTFSM0UwTGxQakE2VFhfdmZIRGJHdHR5eXJEbEJrNDFWaFQ4WFZOaXU1N3l5d0pBTHphRjZfMUE?oc=5",
-          "summary": "구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-10T04:02:59+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "비트코인 가격 폭락…이번엔 다르다는데 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVWgzWEJoeXRWcmVWQnlqVDRzTUV2SW1mSFNvanZQN0FZRFlVeldwZlU0d0dMT0loZzJjQzNqMjIzZWpJUW0xLVB2aXJlQjdzRjZabA?oc=5",
+          "summary": "비트코인 가격 폭락…이번엔 다르다는데 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-11T06:02:23+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
@@ -267,12 +223,12 @@
           "event_labels": []
         },
         {
-          "title": "America needs more Buffett, less bitcoin",
-          "link": "https://www.economist.com/business/2026/12/09/america-needs-more-buffett-less-bitcoin",
-          "summary": "The case for financial paternalism",
-          "published": "2026-12-09T21:21:12+00:00",
-          "source_key": "economist_business",
-          "source_name": "The Economist - Business",
+          "title": "\"비트코인 양자 해킹 대응 본격화…사토시 보유분이 변수\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMZEdzVkZpUVd2TC10d1YzN2k2a01Ucl9HTUdxYlg5UDNaV0NmRG1QdlpWNFBhcXpEXzBQMkpXaUg4bkdYTE9xVV8zb2lUV3JsZDJzTERtRTVfY0todGZLMVNzVG1IOWZLZlFGVE8zYXY?oc=5",
+          "summary": "\"비트코인 양자 해킹 대응 본격화…사토시 보유분이 변수\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-10T23:15:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
@@ -285,43 +241,37 @@
             "noise_penalty": 0
           },
           "event_labels": []
-        }
-      ]
-    },
-    "korea_fintech": {
-      "display_name": "한국 핀테크",
-      "count": 3,
-      "articles": [
+        },
         {
-          "title": "“토스트 뒤집고 2700만뷰?”…‘30년 장수’ 이삭이 다시 핫해진 이유 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PcjEwQTVpeDcwc2lXLVNuZjUyaDk3LXRFUDk1V283RENwNU9mYnhJNGJlcGc4cHY5dWd3bFR6S0dWOEd1TnNLeTJ3ckNVXzlFYTVrOHlB?oc=5",
-          "summary": "“토스트 뒤집고 2700만뷰?”…‘30년 장수’ 이삭이 다시 핫해진 이유 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-10T06:25:41+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
+          "title": "비트코인, 추가 긴축 우려에 48,000달러 하회 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82a3AtY1U3Y3RUV2NrM0xpdHZGbVVYa0lmZTZZRVpNN2ZqWVpIMVZuQ2ZnYU0wYVVMRGt4R0hsYVZCUWNFYXZxMUM4UjU0X3UzUVRDd1JvVDFNc0E5eTVrbFdOMG1rX3JDRXJ3d1ozMUo?oc=5",
+          "summary": "비트코인, 추가 긴축 우려에 48,000달러 하회 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-10T23:41:50+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
           "source_weight": 2,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 10,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
-            "recency": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "김범준 \"배송 때문에 네이버 쇼핑 선택하도록\"…1조원 승부수 들여다보니",
-          "link": "https://zdnet.co.kr/view/?no=20261210105326",
-          "summary": "[지디넷코리아]그동안 적립과 상품 다양성을 앞세워 쇼핑 시장에서 성장해 온 네이버가 배송을 새로운 경쟁력으로 키운다. 배송이 소비자들이 네이버 쇼핑 이용을 망설이게 하는 요소였다면, 앞으로는 오히려 배송 때문에 네이버 쇼핑을 선택하도록 만들겠다는 전략이다.이를 위해 네이버는 물류 자회사 네이버로직스를 중심으로 2030년까지 1조원을 투자한다. 인공지능(AI)을 활용한 수요 예측부터 물류 거점 선정, 재고 배치, 물류센터 자동화까지 직접 관여하며 배송 서비스 전반의 경쟁력을 끌어올린다는 계획이다.김범준 네이버 최고운영책임자(COO) 겸 네이버로직스 대표는 10일 경기도 성남시 네이버 1784에서 열린 기자간담회에서 \"기존에는 배송이 네이버 쇼핑 선택을 망설이게 하는 부분이었다면 이제는 오히려 그것 때문에 믿고 선택할 수 있도록 하는 것이 목표\"라고 밝혔다.김 대표는 특히 AI 시대일수록 오프라인에서의 사용자 경험이 중요해질 것으로 내다봤다. AI를 통해 상품을 탐색하고 구매하는 과정이",
-          "published": "2026-12-10T06:47:32+00:00",
+          "title": "신현송 \"토큰화·AI시대에도 중앙은행 신뢰는 '상수'\"",
+          "link": "https://zdnet.co.kr/view/?no=20261211152605",
+          "summary": "[지디넷코리아]신현송 한국은행 총재가 인공지능(AI)과 반도체가 한국 경제의 성장을 강하게 견인하고 있지만, 이러한 기술 확산이 실질적인 생산성 도약으로 이어지려면 기업과 국가 차원의 ‘거버넌스 혁신’이 뒷받침돼야 한다고 진단했다. 아울러 AI와 토큰화가 촉발할 금융 시스템 변화 속에서도 중앙은행은 신뢰의 중심축을 지키는 변하지 않는 ‘상수’ 역할을 수행하겠다고 강조했다. 신현송 한은 총재는 11일 서울 중구 한은에서 열린 ‘제5회 한국은행-대한상공회의소 세미나’ 특별대담에서 최태원 대한상의 회장과 AI·반도체로부터 오는 거시경제 흐름과 금융 혁신의 방향을 놓고 대담을 나눴다. 신 총재는 현재 한국 경제를 지탱하는 핵심 동력으로 반도체 산업을 꼽았다. 그는 “올해 국민소득의 5분의 1 이상이 반도체 기업의 영업이익으로 이루어질 만큼 비중이 크다”며 “세금과 성과급, 배당·투자 등을 거쳐 시차를 두고 국민경제로 환원되면서 내년 민간소비 역시 2%대 중반 수준으로 긍정적으로 전망하고 있",
+          "published": "2026-12-11T08:32:25+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
           "score": 7,
           "score_breakdown": {
             "keyword": 3,
@@ -331,20 +281,26 @@
             "noise_penalty": 0
           },
           "event_labels": []
-        },
+        }
+      ]
+    },
+    "korea_fintech": {
+      "display_name": "한국 핀테크",
+      "count": 1,
+      "articles": [
         {
-          "title": "물류에 1조원 쏟는 네이버…쿠팡과 뭐가 다를까",
-          "link": "https://zdnet.co.kr/view/?no=20261210161224",
-          "summary": "[지디넷코리아]네이버가 물류 자회사 네이버로직스를 설립하고 2030년까지 1조원을 투자하기로 하면서 내년부터 쿠팡과의 배송 경쟁이 본격화될 전망이다. 그렇다면 네이버가 택한 물류 사업 방식은 쿠팡과 어떻게 다를까. 쿠팡이 자체 물류망을 중심으로 성장해 왔다면 네이버는 전문 물류사와의 협력을 기반으로 인프라와 기술 경쟁력을 높이는 데 집중한다. 직매입은 고려하지 않고 있다. 검색·지도·쇼핑 등 다양한 서비스에서 확보한 데이터를 물류에 접목하고, 장기적으로는 자사 플랫폼 밖에서도 이용할 수 있는 물류 생태계를 구축한다는 구상이다.10일 네이버로직스 기자간담회에서 공개된 물류 전략을 살펴보면 쿠팡과의 가장 큰 차이는 물류센터 운영 방식과 상품 직매입 여부다.쿠팡은 상품을 직접 매입해 판매하는 로켓배송을 중심으로 성장해 왔다. 물류 자회사 쿠팡풀필먼트서비스(CFS)와 배송 자회사 쿠팡로지스틱스서비스(CLS)를 통해 상품 보관부터 포장, 배송까지 이어지는 물류망을 구축했다. 입점 판매자에게도",
-          "published": "2026-12-10T07:30:15+00:00",
+          "title": "장애인에 콘텐츠 접근성 확대…카카오엔터, '서울시장 표창' 등 수상",
+          "link": "https://zdnet.co.kr/view/?no=20261211143159",
+          "summary": "[지디넷코리아]카카오엔터테인먼트는 배리어프리 웹툰 제작 협력과 농인 문화 예술 활동 후원을 포함한 장애인의 콘텐츠 활용 고취 노력으로 '서울특별시장 표창'과 '국립장애인도서관장 표창'을 수상했다고 11일 밝혔다.회사는 카카오페이지와 멜론에서 장애 여부에 관계없이 콘텐츠를 감상할 수 있도록 기능을 개선해 왔다.카카오페이지는 2022년부터 웹소설을 음성으로 들려주는 듣기 모드(TTS)를 운영 중이다. 올해 재생 방식과 음성 속도 조절 기능 등을 손본 결과 해당 모드의 사용 비중이 종전의 약 2배로 확대됐다. 한 사람이 감상하는 작품 수도 약 2.6배로 늘었다.서비스를 설계하고 개발하는 과정에는 장애인과 외부 전문가의 의견을 반영했다. 앞을 전혀 볼 수 없는 시각장애인이 서비스를 성공적으로 이용하는 비율은 2023년의 약 3.9배에 달했다. 멜론은 모바일 앱에서 화면을 음성으로 읽어주는 기능과 고대비 모드를 제공한다. 접근성 관련 기능을 ▲PC 웹 ▲멜론 플레이어 ▲착용형 기기로도 확대하",
+          "published": "2026-12-11T08:45:10+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 7,
+          "score": 12,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 8,
             "source": 1,
             "recency": 3,
             "event_bonus": 0,
@@ -356,8 +312,29 @@
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "ETF 괴리율 초과에도 호가미제출…금감원, 미래에셋·메리츠 LP 개선요구 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12R3QwbDJyNkdOTmxSRVAtVW9iNy1uNG9VZTFNZVNaSXp3RTJJWktWZk1uRFkxN1dyLWxGd21IdEZrQTFHN0FXMXFlSHpoOGtPbTZ3VXRLT2kwaVZXSTNDOEZFbDFXeWFrNnMyU0FFR2Y?oc=5",
+          "summary": "ETF 괴리율 초과에도 호가미제출…금감원, 미래에셋·메리츠 LP 개선요구 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-10T22:38:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "mirae_asset",
+          "category_display": "미래에셋",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     }
   }
 }
