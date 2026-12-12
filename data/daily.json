@@ -1,26 +1,46 @@
 {
-  "generated_at": "2026-12-11T10:48:30.251157+00:00",
-  "total_articles": 15,
+  "generated_at": "2026-12-12T10:54:14.349579+00:00",
+  "total_articles": 13,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
+      "count": 2,
       "articles": [
         {
-          "title": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓ - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1N2FkcF96VzhTMWJzY08zeEF4M1VSQzNHT28xODMtQlgzM014RW5ZZTBRZVhYMjBnU29Cek9MYVJaM3VLRl9QcDlMVWhXc3dCM1l2X3NWUFRLbFNIdTVDLTg2UlQ1UTdrcG9PN25SaXk?oc=5",
-          "summary": "머스크 \"AI 부채 위기 이미 와\"…필리지수 1.8%↓ &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-10T16:06:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
+          "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TRktKUWRjM2ZqZHFYTHBxd3I0dkJGbDBmcVJNeVVRa1VWUFRxZlVuNm9majl2YldxVGJkNDNKMXcxVWg3SkQ3b3ZhMkprMHRjV3NiVEU1MUt2QkdkdlZHSnhLTld0RjBSdFE?oc=5",
+          "summary": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-12T06:10:05+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 8,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
-            "recency": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "만리장성도 울고 갈 19ｍ…스페이스X, 방음벽 쌓는 이유가 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ma1FMMXdUcHhhYmRZRnI1N0liOW9VaXFITUV3V1MyU0xuMTljTHlqSTdKNDlma2VRcURObHljS1JDclV0dWNiRUU2c2V1MjNrMkE?oc=5",
+          "summary": "만리장성도 울고 갈 19ｍ…스페이스X, 방음벽 쌓는 이유가 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-12T04:41:00+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -33,63 +53,41 @@
       "count": 8,
       "articles": [
         {
-          "title": "Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China",
-          "link": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-          "summary": "Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on Thursday. “A cloud provider cannot resell systems it does not own,” Huang said in the text, which the South China Morning Post received from Nvidia ahead of his afternoon appearance before the US...",
-          "published": "2026-12-11T05:10:11+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
+          "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+          "summary": "OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.",
+          "published": "2026-12-11T23:53:57+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 12,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
-            "recency": 3,
+            "source": 3,
+            "recency": 2,
             "event_bonus": 2,
             "noise_penalty": 0
           },
           "event_labels": [
-            "exec_change"
+            "earnings"
           ]
         },
         {
-          "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
-          "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intelligence in a classified, closed-door session. Huang arrived at the Capitol at about 1.30pm, flanked by..",
-          "published": "2026-12-10T16:42:26+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
+          "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+          "summary": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
+          "published": "2026-12-12T01:43:33+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\" - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFT3ZPUENPU0dSenNNaGl2S2RwMVhzMm8xYnM4M1FnbTNXNjF5VElxRU5ueHUweU5LLVVRUWEyckowWFd4WWt3MVFhcGZ3UDN3R1hSWFhtVWNST0tLNjAwaXdPV3JOdWE5Q1E?oc=5",
-          "summary": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\" &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-11T03:06:10+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
+            "source": 3,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -97,32 +95,32 @@
           "event_labels": []
         },
         {
-          "title": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Bc0VYcTRtM1dPbEZYNVlVREVPNVVzaUFpTkg0LXFtOGM3NXpPYkdZRnlraVlPQjV4azRzdlFGaVVXQXpyU2lWdzFVbWF1Q2hobnpiRmdnYm5LemtLV1lHUzkwZEFJQzFoU3JVVjQzSTM?oc=5",
-          "summary": "엔비디아, AI 반도체 판매 대신 임대 추진…네오클라우드 자금난 완화하나 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-11T04:02:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+          "link": "https://zdnet.co.kr/view/?no=20261212141355",
+          "summary": "[지디넷코리아]이재용 삼성전자 회장 장녀 이원주 씨가 구글 본사에 입사했다.12일 뉴스1 등에 따르면 이원주 씨는 이번 주부터 미국 캘리포니아주 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무한 것으로 알려졌다. 이 씨는 2004년 미국 뉴욕 맨해튼에서 태어났다. 서울 용산국제학교와 미국 사립학교 초트 로즈메리 홀을 거쳐 시카고대학교에서 데이터 사이언스를 전공했다. 대학 재학 중에는 퀄컴 등에서 인턴으로 일하며 데이터 사이언스 프로젝트에 참여했다. 이 씨는 올해 시카고대를 졸업했다. 삼성전자는 최근 수년간 구글, 퀄컴 등과 협력을 확대했다. 지난 7월 영국 런던에서 열린 '갤럭시 언팩 2026'에서도 삼성전자는 구글과 퀄컴 협력을 부각했다. '개방성'을 강조하며 폐쇄적 생태계를 구축한 애플도 겨냥했다. 올해 삼성전자 폴더블폰 신제품 3종은 갤럭시 인공지능(AI)과 구글 제미나이 인텔리전스를 기반으로 사용자 상황을 이해하고 필요한 작업을 연결하는 에이전트형 AI 경험을 지",
+          "published": "2026-12-12T05:13:55+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 9,
+          "score": 10,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SOW55VnpVVkNMOEQxeFFiSTJuN1loNjNhWmluY2lNa1B2cmExWVJRcG5YcEYzREJfMTFiM2lCbl9vYWdPWXVweU1rYVlTN1dJWmNyTHRIcUh0WmwtejRRbVhqN1d3RXJIa2c?oc=5",
-          "summary": "엔비디아, 지연된 분기보고서 제출…젠슨 황 기본급 1달러로 삭감 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-10T19:29:34+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+          "summary": "OpenAI has established its first subsidiary in mainland China, with a focus on supply chain management and hardware-related operations. The move marks a significant development for the American AI giant, which does not officially offer its services in mainland China. The subsidiary, named Aolian (Shanghai) Supply Chain Management, was established on October 12 with registered capital of 500,000 yuan (US$74,864), according to corporate registration information from Chinese business data provider.",
+          "published": "2026-12-11T11:30:09+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
@@ -137,10 +135,30 @@
           "event_labels": []
         },
         {
-          "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42Yi15S2NVZkFzWFZSODJvV0tLYUJ1OXctSUpzVWpqOHZDZ2ZKWTEtRHlSTUZ5ckdXTlFBWkVwTmViNC0ySDN3SkVzb1BkbEdBZFJFc0dmYXRSZjh4V2FuZV93ZEM5V3lsWWc?oc=5",
-          "summary": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-11T05:17:27+00:00",
+          "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+          "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.&#160; That’s the hope of&#8230;",
+          "published": "2026-12-11T13:10:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UXNuTzV6eWc2blF3Z0E3Mlp5czlBTU1BdndtTDNTWWRhQUtRQ3FrcTdFNmtLenBoWDdqMVZpdHZPV2RxWjBjSlBDVV9nRXBBUHpnQ1piZzJaajZkTFJidVE3Y0ZNeXd1c1E?oc=5",
+          "summary": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-12T07:14:35+00:00",
           "source_key": "aitimes",
           "source_name": "AI타임스",
           "source_weight": 2,
@@ -157,12 +175,12 @@
           "event_labels": []
         },
         {
-          "title": "구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObldRNTQyYUZCOEMtUkdVaEl2ME96RFZBeU5FTFNWcnpjT1lxeEx4MHUtUF9CSUlQN0E2NDRnMmxGZW9fVkFPMVUwLUJGTEtPeTZ6ZU9WOGN3dW1BSzlWMDZIMGZmaHdpSVE?oc=5",
-          "summary": "구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-11T03:57:21+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1faHhpWC1fb29UYkNvLWhhS0lPNGN5NTRPWXhYR3VET0ZGQ0h6d1pqcDBndVBzYkJWZGtUZWJKWk1mM0RfMjVXWlBIeE9HR3Rwc1c4UlpB?oc=5",
+          "summary": "[단독] 이재용 회장 장녀 이원주씨 실리콘밸리 구글 본사 입사 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-12T00:09:27+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
@@ -177,19 +195,19 @@
           "event_labels": []
         },
         {
-          "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rUUkxR1lkS2ZkVmF0cmFsTUlGaUFYbzZ4WElNeFNBNXhZOXB0RW5VYkU4T0R3Q3JYU3hodkNxN3p5VDA3TzU5eXNJWGM0ejNfZlJBOW5CMDR6aGhidVY1UDRhZmpuYmRpbEE?oc=5",
-          "summary": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-11T04:21:28+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위",
+          "link": "https://zdnet.co.kr/view/?no=20261212095645",
+          "summary": "[지디넷코리아]오픈AI가 한 번 지시하면 하루 이상 스스로 문제 해결에 매달리는 신형 인공지능(AI) 모델을 선보였다. 소프트웨어(SW) 개발과 하드웨어(HW) 설계 역량을 높이고 영상 속 소리와 움직임을 함께 분석하는 기능도 추가했다.오픈AI는 AI 모델 'GPT-6.3 아스트라'를 공개하고 챗GPT와 코덱스, 애플리케이션 프로그래밍 인터페이스(API)를 통해 제공한다고 12일 밝혔다.이번 모델에서 눈에 띄는 변화는 장시간 작업을 수행하는 '퍼시스턴트 모드'다. 코덱스와 리스폰스 API에 적용되는 이 기능은 이용자가 한 번 요청하면 AI가 여러 해결책을 시도하고 기존 가정을 재검토하며 결과물을 개선하는 방식으로 작동한다. 과제에 따라 작업 시간이 하루를 넘길 수도 있다.게임 개발에선 AI가 수천 차례 플레이를 시뮬레이션해 난도가 급격히 높아지는 구간을 찾아 수정할 수 있다. 애니메이션 제작에선 장면 구현에 필요한 전용 렌더링 도구를 직접 개발하고 조명을 반복 조정하는 작업까지 맡는",
+          "published": "2026-12-12T00:56:53+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 7,
+          "score": 6,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
+            "source": 1,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -200,21 +218,41 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 4,
+      "count": 3,
       "articles": [
         {
-          "title": "비트코인 가격 폭락…이번엔 다르다는데 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVWgzWEJoeXRWcmVWQnlqVDRzTUV2SW1mSFNvanZQN0FZRFlVeldwZlU0d0dMT0loZzJjQzNqMjIzZWpJUW0xLVB2aXJlQjdzRjZabA?oc=5",
-          "summary": "비트코인 가격 폭락…이번엔 다르다는데 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-11T06:02:23+00:00",
+          "title": "‘반토막’ 비트코인, 더 떨어진다고?…“3만달러 초반까지 밀린다” 전망, 이유가 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yT1lwa05nRnM3OGVMMGx3YTNISGxOOXV0M3dib1VIejJsaTNMLXlMNndmYjc4VzNyVXpUek1Id0dya2ZqQ0g5WVRocU1vbndyQnc?oc=5",
+          "summary": "‘반토막’ 비트코인, 더 떨어진다고?…“3만달러 초반까지 밀린다” 전망, 이유가 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-12T02:07:43+00:00",
           "source_key": "mk_economy",
           "source_name": "매일경제",
           "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 10,
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "한준호 가상자산 논란에…혁신처 “전산 표출 방식 탓” 해명 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02dk9waE8zWGE5Z1BIRVM3dGJpbEZrajFoMVdVbWgwX0JoaWNDTk1sXzFhOUFJOThFYU5xWVd1WG5jQkIySTNNV00tRTVhR1R6TWpRMG1R?oc=5",
+          "summary": "한준호 가상자산 논란에…혁신처 “전산 표출 방식 탓” 해명 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-12T07:11:40+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
             "source": 2,
             "recency": 3,
             "event_bonus": 0,
@@ -223,62 +261,22 @@
           "event_labels": []
         },
         {
-          "title": "\"비트코인 양자 해킹 대응 본격화…사토시 보유분이 변수\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMZEdzVkZpUVd2TC10d1YzN2k2a01Ucl9HTUdxYlg5UDNaV0NmRG1QdlpWNFBhcXpEXzBQMkpXaUg4bkdYTE9xVV8zb2lUV3JsZDJzTERtRTVfY0todGZLMVNzVG1IOWZLZlFGVE8zYXY?oc=5",
-          "summary": "\"비트코인 양자 해킹 대응 본격화…사토시 보유분이 변수\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-10T23:15:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "비트코인, 추가 긴축 우려에 48,000달러 하회 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82a3AtY1U3Y3RUV2NrM0xpdHZGbVVYa0lmZTZZRVpNN2ZqWVpIMVZuQ2ZnYU0wYVVMRGt4R0hsYVZCUWNFYXZxMUM4UjU0X3UzUVRDd1JvVDFNc0E5eTVrbFdOMG1rX3JDRXJ3d1ozMUo?oc=5",
-          "summary": "비트코인, 추가 긴축 우려에 48,000달러 하회 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-10T23:41:50+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "신현송 \"토큰화·AI시대에도 중앙은행 신뢰는 '상수'\"",
-          "link": "https://zdnet.co.kr/view/?no=20261211152605",
-          "summary": "[지디넷코리아]신현송 한국은행 총재가 인공지능(AI)과 반도체가 한국 경제의 성장을 강하게 견인하고 있지만, 이러한 기술 확산이 실질적인 생산성 도약으로 이어지려면 기업과 국가 차원의 ‘거버넌스 혁신’이 뒷받침돼야 한다고 진단했다. 아울러 AI와 토큰화가 촉발할 금융 시스템 변화 속에서도 중앙은행은 신뢰의 중심축을 지키는 변하지 않는 ‘상수’ 역할을 수행하겠다고 강조했다. 신현송 한은 총재는 11일 서울 중구 한은에서 열린 ‘제5회 한국은행-대한상공회의소 세미나’ 특별대담에서 최태원 대한상의 회장과 AI·반도체로부터 오는 거시경제 흐름과 금융 혁신의 방향을 놓고 대담을 나눴다. 신 총재는 현재 한국 경제를 지탱하는 핵심 동력으로 반도체 산업을 꼽았다. 그는 “올해 국민소득의 5분의 1 이상이 반도체 기업의 영업이익으로 이루어질 만큼 비중이 크다”며 “세금과 성과급, 배당·투자 등을 거쳐 시차를 두고 국민경제로 환원되면서 내년 민간소비 역시 2%대 중반 수준으로 긍정적으로 전망하고 있",
-          "published": "2026-12-11T08:32:25+00:00",
+          "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
+          "link": "https://zdnet.co.kr/view/?no=20261212084031",
+          "summary": "[지디넷코리아]비트코인 가격이 9주 연속 하락하며 주간 연속 기준으로 역대 최장 하락을 눈앞에 두고 있다. 양자컴퓨팅 기술 발전에 따른 보안 우려가 해소되지 않은 가운데 투자심리가 위축된 것으로 분석된다.12일 코인마캣켑에 따르면 비트코인은 전일 대비 0.55% 하락한 4만 6877달러에 거래 중이다.비트코인 가격은 지난 9주간 약 46% 하락했다. 특히 지난주에는 22% 떨어지며 해당 기간 중 가장 큰 주간 낙폭을 기록했다.이번주 비트코인 가격이 4만 6492달러를 밑돌며 거래를 마감할 경우 사상 처음으로 10주 연속 하락하게 된다.앞서 비트코인은 지난 2022년 5월 9주 연속 하락하며 역대 최장 주간 연속 하락 기록을 세운 바 있다. 당시 누적 하락률은 약 37%로, 이번 하락장보다 낙폭이 작았다.최근 비트코인 가격 하락에는 양자컴퓨팅 기술 발전에 따른 보안 우려와 미국 기술주 하락세 등이 복합적으로 작용하고 있다.앞서 미국 국가안보국(NSA)이 양자내성암호(PQC) 체계로 전",
+          "published": "2026-12-12T00:01:32+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 7,
+          "score": 6,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 1,
-            "recency": 3,
+            "recency": 2,
             "event_bonus": 0,
-            "noise_penalty": 0
+            "noise_penalty": -2
           },
           "event_labels": []
         }
@@ -286,55 +284,13 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 1,
-      "articles": [
-        {
-          "title": "장애인에 콘텐츠 접근성 확대…카카오엔터, '서울시장 표창' 등 수상",
-          "link": "https://zdnet.co.kr/view/?no=20261211143159",
-          "summary": "[지디넷코리아]카카오엔터테인먼트는 배리어프리 웹툰 제작 협력과 농인 문화 예술 활동 후원을 포함한 장애인의 콘텐츠 활용 고취 노력으로 '서울특별시장 표창'과 '국립장애인도서관장 표창'을 수상했다고 11일 밝혔다.회사는 카카오페이지와 멜론에서 장애 여부에 관계없이 콘텐츠를 감상할 수 있도록 기능을 개선해 왔다.카카오페이지는 2022년부터 웹소설을 음성으로 들려주는 듣기 모드(TTS)를 운영 중이다. 올해 재생 방식과 음성 속도 조절 기능 등을 손본 결과 해당 모드의 사용 비중이 종전의 약 2배로 확대됐다. 한 사람이 감상하는 작품 수도 약 2.6배로 늘었다.서비스를 설계하고 개발하는 과정에는 장애인과 외부 전문가의 의견을 반영했다. 앞을 전혀 볼 수 없는 시각장애인이 서비스를 성공적으로 이용하는 비율은 2023년의 약 3.9배에 달했다. 멜론은 모바일 앱에서 화면을 음성으로 읽어주는 기능과 고대비 모드를 제공한다. 접근성 관련 기능을 ▲PC 웹 ▲멜론 플레이어 ▲착용형 기기로도 확대하",
-          "published": "2026-12-11T08:45:10+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 1,
-      "articles": [
-        {
-          "title": "ETF 괴리율 초과에도 호가미제출…금감원, 미래에셋·메리츠 LP 개선요구 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12R3QwbDJyNkdOTmxSRVAtVW9iNy1uNG9VZTFNZVNaSXp3RTJJWktWZk1uRFkxN1dyLWxGd21IdEZrQTFHN0FXMXFlSHpoOGtPbTZ3VXRLT2kwaVZXSTNDOEZFbDFXeWFrNnMyU0FFR2Y?oc=5",
-          "summary": "ETF 괴리율 초과에도 호가미제출…금감원, 미래에셋·메리츠 LP 개선요구 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-10T22:38:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "mirae_asset",
-          "category_display": "미래에셋",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     }
   }
 }
