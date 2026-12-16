@@ -1,64 +1,44 @@
 {
-  "generated_at": "2026-12-15T15:18:23.347459+00:00",
-  "total_articles": 17,
+  "generated_at": "2026-12-16T09:27:36.597508+00:00",
+  "total_articles": 11,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
-      "articles": [
-        {
-          "title": "머스크·올트먼은 가는데…젠슨 황, 트럼프 초청 G20 정 상 만찬 불참 왜 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95TXNfLWpfQXJsMDhoNGxyS1ZEQmFEcnBqaUNQeGt6T3k4QUJkZXVCQnJiLWgwQkIyY1l6anBZSGRRRndkLW1Cam51T00wQWVQTGc?oc=5",
-          "summary": "머스크·올트먼은 가는데…젠슨 황, 트럼프 초청 G20 정 상 만찬 불참 왜 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-14T23:27:09+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "bigtech": {
       "display_name": "빅테크",
-      "count": 8,
+      "count": 7,
       "articles": [
         {
-          "title": "Startup Investors Target Robotics, AI Agents for Next Breakout Hits",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/startup-investors-target-robotics-ai-agents-for-next-breakout-hits",
-          "summary": "After Anthropic’s IPO, venture capital investors seek the next AI success stories",
-          "published": "2026-12-15T12:02:01+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "Investors reassess Nvidia valuation after shares tumble 50% from all-time high",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3378294/investors-reassess-nvidia-valuation-after-shares-tumble-50-all-time-high",
+          "summary": "Investors are aggressively reassessing Nvidia’s valuation as a 50 per cent plunge in the artificial intelligence chipmaker’s share price wipes out about US$2.9 trillion in market value amid congressional scrutiny of CEO Jensen Huang and mounting export barriers in Asia. The stock fell 3.6 per cent to US$119.22 on Tuesday, down 50.2 per cent from its record close of US$239.24 on October 6. Nvidia has lost 36 per cent this year, while the PHLX Semiconductor Index has gained about 25 per cent. At..",
+          "published": "2026-12-16T07:53:42+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 13,
+          "score": 14,
           "score_breakdown": {
             "keyword": 5,
-            "source": 3,
+            "source": 2,
             "recency": 3,
-            "event_bonus": 2,
+            "event_bonus": 4,
             "noise_penalty": 0
           },
           "event_labels": [
+            "exec_change",
             "funding"
           ]
         },
         {
-          "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
-          "summary": "The drama surrounding Nvidia Corp. is making its stock historically volatile, and there’s no end in sight as the intense public scrutiny of Chief Executive Officer Jensen Huang refuses to die down.",
-          "published": "2026-12-15T11:01:57+00:00",
+          "title": "Nvidia Chip Smuggling Into China: How It Works",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works",
+          "summary": "Finally, the evidence that Chinese companies had gotten their hands on Nvidia Corp.’s cutting-edge semiconductors despite US export controls was too much for Chief Executive Officer Jensen Huang to deny. After claiming for years that chip smuggling didn’t exist and then downplaying its importance, Huang conceded that it’s a “complex problem,” according to an official account of his appearance on Dec. 1 before legislators in Washington.",
+          "published": "2026-12-16T05:01:00+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -75,62 +55,62 @@
           "event_labels": []
         },
         {
-          "title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
-          "link": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny",
-          "summary": "Nvidia CEO Jensen Huang is skipping a Group of 20 (G20) dinner hosted by US President Donald Trump in Florida, opting to remain in California as the chipmaker faces intensifying congressional scrutiny over export controls to China. Huang was invited but “regretfully could not attend”, a source familiar with the matter told the South China Morning Post. The Nvidia chief was working at the company’s office in California, “focused on the business”, the source added. The Monday evening gathering at.",
-          "published": "2026-12-15T02:39:52+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Alibaba Exec’s Firm Was a Client of Alleged Nvidia Smuggler",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
-          "summary": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei “Sam” Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
-          "published": "2026-12-15T06:36:00+00:00",
+          "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+          "summary": "Artificial intelligence stocks rose in US overnight trading as speculation over Anthropic PBC’s next AI model and upbeat analyst commentary on chip demand lifted sentiment.",
+          "published": "2026-12-16T05:04:53+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 11,
           "score_breakdown": {
             "keyword": 5,
             "source": 3,
-            "recency": 2,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
-          "summary": "A Chinese businessman accused of smuggling Nvidia Corp. chips into the country has stepped down as chairman of his electronics company just days after the US named him in an indictment.",
-          "published": "2026-12-15T08:48:01+00:00",
+          "title": "“너, 부모랑 연 끊어” 10대 부추긴 구글 AI…미국서 소송 제기 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vRzI3WU1nNzF5MlpBZGg2c0FPRTl1STk2ZHlUQnBMWjlFX2EwYTNPQkJyTGxwdFNUTk5DQWhSUDFpenNQeW9icGIzaGxEQQ?oc=5",
+          "summary": "“너, 부모랑 연 끊어” 10대 부추긴 구글 AI…미국서 소송 제기 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-16T07:22:38+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+          "summary": "The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang.",
+          "published": "2026-12-15T11:01:57+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
             "source": 3,
-            "recency": 2,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -146,112 +126,6 @@
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Is Oracle betting the house on OpenAI?",
-          "link": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
-          "summary": "Investors worry about Larry Ellison’s expensive push into cloud computing",
-          "published": "2026-12-15T04:23:32+00:00",
-          "source_key": "economist_business",
-          "source_name": "The Economist - Business",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-          "link": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-          "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China’s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture and engineered to handle both the training and running of large language models, as well as complex tasks involving multiple AI agents. Speaking at a launch event in...",
-          "published": "2026-12-15T08:09:24+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
-    },
-    "digital_asset": {
-      "display_name": "디지털 자산",
-      "count": 4,
-      "articles": [
-        {
-          "title": "Tether’s $27 Billion Gold and Bitcoin (BTC) Bets in Focus After Rout",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-15/tether-s-27-billion-gold-and-bitcoin-btc-bets-in-focus-after-rout",
-          "summary": "Bitcoin’s downturn has exposed financial pressure points across an industry that spent much of the boom finding new ways to put the cryptocurrency to work, from corporate borrowing to the reserves underpinning the world’s largest stablecoin.",
-          "published": "2026-12-15T11:17:31+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 16,
-          "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "US Cargo Theft Surges as Crime Rings Target AI Chips and Crypto Gear",
-          "link": "https://www.bloomberg.com/news/features/2026-12-15/us-cargo-theft-surges-as-crime-rings-target-ai-chips-and-crypto-gear",
-          "summary": "Thieves are impersonating truckers and using sham brokers to fill black-market orders for overseas buyers.",
-          "published": "2026-12-15T12:30:08+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "[시사금융용어] 디지털자산 트레저리(DAT) - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rdEJSMXJVMHozQ25BOHlTaUdUVWpqQ3ZEcS03dTNIQm03WFpjRDRSQm4yU0Y1ZVFCdEQzTFF2VkxJWTU4WEFFdzF5TEMydC02UWw4V3NnNW8xSU5URVBRY2dpYkk2Qm1CNlpHUktxaFnSAXRBVV95cUxOMG10ODlQRDZsVWxEaHM5ZVRLOU1IUHNHNC1rTGhkTFdjTzdvZnF4SWNvZVI4b0dhLVRJVzhoUnlOVjJsN29ELU41cWJzbEQwSDd4S01GckNYRGNXLWgtM2p6WEY1elZxODRVaC1mWTJOaUxnWg?oc=5",
-          "summary": "[시사금융용어] 디지털자산 트레저리(DAT) &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-14T22:30:18+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
           "score": 8,
           "score_breakdown": {
             "keyword": 5,
@@ -263,20 +137,20 @@
           "event_labels": []
         },
         {
-          "title": "트럼프 차남, 암호화폐 부진에 재산 80% 증발…10억달러 손실 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NS0JCOTFqTmZoTDQ1ZUtjWGpzeU9SR3FsTnRhWHNjcVV6MjZBQXRrRTh1NGVRYWZPRFRoUmtTMjdnOG1iM0NSS0ZpSXhPU1RuMVJyY0ZCZTlhMk9OWUJyVHNNcGkzbDBGcFF1WHhmQ20?oc=5",
-          "summary": "트럼프 차남, 암호화폐 부진에 재산 80% 증발…10억달러 손실 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-15T01:32:57+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 6,
+          "title": "AI 모델 골라 쓰니 운영비 최대 76% 절감…MS \"업무별 조합 중요\"",
+          "link": "https://zdnet.co.kr/view/?no=20261216164604",
+          "summary": "[지디넷코리아]마이크로소프트가 기업의 인공지능(AI) 운영 비용을 줄이기 위해 업무 난이도에 따라 여러 AI 모델을 조합하는 전략을 제시했다. 단순 반복 업무는 저렴한 모델에 맡기고 복잡한 판단이 필요한 업무에 고성능 모델을 활용해 비용을 최대 76% 절감한 사례도 공개했다.임혜훈 마이크로소프트 솔루션 엔지니어는 14일 서울 여의도 콘래드 서울에서 열린 '마이크로소프트 이그나이트 2026 코리아'에서 기업의 AI 모델 선택과 운영 비용 최적화 방안을 소개했다.임 엔지니어는 매달 새로운 AI 모델이 등장하며 성능 순위가 바뀌는 상황에서 기업이 특정 모델에 의존할 경우 비용과 운영 효율 측면에서 한계에 부딪힐 수 있다고 지적했다.특히 AI 에이전트는 하나의 업무를 수행하는 과정에서도 정보 검색과 도구 선택, 결과 요약 등을 위해 AI 모델을 수십 차례 호출할 수 있다. 이 과정에서 단순한 작업까지 고성능 모델에 맡기면 불필요한 비용이 누적된다.임 엔지니어는 \"핵심은 하나만 고르는 게 아",
+          "published": "2026-12-16T07:47:42+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
-            "recency": 1,
+            "source": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -284,24 +158,29 @@
         }
       ]
     },
+    "digital_asset": {
+      "display_name": "디지털 자산",
+      "count": 0,
+      "articles": []
+    },
     "korea_fintech": {
       "display_name": "한국 핀테크",
       "count": 4,
       "articles": [
         {
-          "title": "팀네이버, 티오리와 '정보보호 역량 강화' 맞손",
-          "link": "https://zdnet.co.kr/view/?no=20261215171718",
-          "summary": "[지디넷코리아]팀네이버는 인공지능(AI) 기반 사이버 보안기업 티오리와 지난 14일 '정보보호 역량 강화를 위한 업무협약(MOU)'을 체결하고, 중장기적 협력을 추진해 나간다고 15일 밝혔다.양측의 인연은 2018년 네이버 D2SF의 초기 투자로 시작됐다. 이후 정보보호 컨설팅 등 여러 프로젝트를 공동 수행해 왔다.티오리는 국제 해킹방어대회 데프콘(DEFCON) 최다 우승 기록을 세운 박세준 대표를 포함해 세계 무대에서 두각을 나타낸 전문가들이 모인 업체다. 공격자의 시각에서 제품과 서비스의 허점을 찾아 피해가 발생하기 전에 보완하는 데 주력한다. ▲미국 국방고등연구계획국(DARPA) ▲마이크로소프트 ▲구글 ▲삼성 ▲LG전자 등과도 협업해 왔다.네이버와 네이버페이는 올해 티오리가 개발한 '진트'를 들여오기로 계약했다. 화이트햇 해커들의 연구 노하우를 집약한 인공지능 기반 자율형 모의해킹 플랫폼이다. 시스템의 허점을 찾아내 악용될 소지가 있는지 판단하고 이를 재현해 해결책을 제시한다.",
-          "published": "2026-12-15T08:33:57+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RUENIbEJ6WFFNUVFTcWwxcW1wckwzSjJqY2JsVDR2M0pVYVlZSlc0Uk9NQzl4ZFlFYjJLU24xaDVGYkppTnZzZDdfN040RU42YVlWSlhGTkx1Wmt3eUd1QU1qZnlHZHlvcHc?oc=5",
+          "summary": "메타 '뮤즈'에 카카오페이 결제 연동…쇼핑 편의 높인다 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-16T02:51:32+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 11,
+          "score": 12,
           "score_breakdown": {
             "keyword": 8,
-            "source": 1,
+            "source": 2,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -309,32 +188,32 @@
           "event_labels": []
         },
         {
-          "title": "\"카카오페이로 결제할까요\"… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
-          "link": "https://zdnet.co.kr/view/?no=20261215172102",
-          "summary": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다.카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다.메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과 예약, 쇼핑 등 사용자의 일상 업무를 대신 수행하는 개인용 AI 에이전트다. 결제 연동이 이뤄지면 이용자는 뮤즈 앱에서 대화형으로 상품을 탐색하고 주문한 뒤, 외부 쇼핑몰이나",
-          "published": "2026-12-15T08:34:31+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZTEhzS1BJLUtyREZxTW8yYmQ4c21ZUFdYZFhDVmFrQUVBNlVhVHZaMG82VUJ2amtyUDZmcFRuMFhWb3Z4WE5KalV4dFNzSFhjemc?oc=5",
+          "summary": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-16T06:09:02+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 11,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 8,
-            "source": 1,
-            "recency": 2,
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "'모두의 AI' 투자 활용도는…KT는 종목 발굴, SKT·카카오 뉴스 요약·알림 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZUFaRjBjWWJRdnZVSGhDVVZCQmRfOHVKRVhiaWFRWjVfNFVjUjYwR19NeHhsYmZVOW9PNndXemlOWkRzZ2lEb1VDZDJDZjFVRS1paGRBVVZ4VDhzZVN5MEItRVNsZXJiaGYwSEVaeUo?oc=5",
-          "summary": "'모두의 AI' 투자 활용도는…KT는 종목 발굴, SKT·카카오 뉴스 요약·알림 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-15T04:15:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
+          "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90eFNqWWJCN0g4WVR0SDlMamN4QlBtNy1MVDVkRzhCanlRb3pGbFgtd05JN3ItY1dFMldPdHJZd3BUaGd5b3hJNGoxSnpIYWE2NlR0R2U2X0dFUHdWTlRFb1I3aEotRklkV0E?oc=5",
+          "summary": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-16T02:54:24+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
           "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
@@ -349,20 +228,20 @@
           "event_labels": []
         },
         {
-          "title": "올해 네이버 블로그에 글 3억편 쌓였다…신규 개설 283만개",
-          "link": "https://zdnet.co.kr/view/?no=20261215164650",
-          "summary": "[지디넷코리아]생성형 인공지능(AI)이 콘텐츠를 생산하는 시대에도 네이버 블로그에는 사람들의 일상과 경험을 담은 기록이 꾸준히 쌓이고 있다. 올해 새로 개설된 블로그만 283만개에 달하며 이용자들이 작성한 글은 3억편에 이른다.네이버(대표 최수연)는 지난 14일 블로그 이용 현황과 주요 콘텐츠 트렌드를 담은 '2026 네이버 블로그 리포트'를 공개했다고 15일 밝혔다. 분석 대상은 지난해 11월 1일부터 올해 10월 31일까지 1년간의 데이터다.2003년 서비스를 시작한 네이버 블로그의 누적 개설 수는 3745만개, 전체 게시글은 35억5000만편으로 집계됐다. 올해 이용자들이 작성한 글의 분량은 총 4606억자에 달한다. 게시글에 올린 사진은 24억장, 이용자들이 남긴 댓글은 5억300만건이다.블로그를 통해 올해 소비자들의 관심사도 엿볼 수 있다. 블로그 유입 데이터를 분석한 결과 1월에는 '두쫀쿠', 6월에는 '월드컵 경우의 수', 7월에는 '옥수수 삶는법', 8월에는 '오디세이",
-          "published": "2026-12-15T08:07:48+00:00",
+          "title": "스마일게이트 '로드나인', 웹툰 '별을 품은 소드마스터'와 협업",
+          "link": "https://zdnet.co.kr/view/?no=20261216163202",
+          "summary": "[지디넷코리아]스마일게이트가 인기 웹툰 '별을 품은 소드마스터'와 협업해 한정 아바타와 히든 직업 등 신규 콘텐츠를 선보인다. 캐릭터 능력치를 기존 상한 이상으로 높일 수 있는 성장 시스템도 도입했다.스마일게이트는 엔엑스쓰리게임즈가 개발한 MMORPG '로드나인'에 별을 품은 소드마스터 지식재산권(IP) 협업 이벤트와 신규 성장 시스템을 비롯한 대규모 업데이트를 적용했다고 16일 밝혔다.별을 품은 소드마스터는 빈민가 소년이 전설의 기사를 만나 소드마스터로 성장하는 이야기를 그린 웹툰이다. 네이버웹툰에서 연재 중이며 이달 기준 글로벌 누적 조회수 5억회를 돌파했다.스마일게이트는 내년 1월 13일까지 협업 이벤트를 진행한다. 이용자는 특별 출석 및 미션 이벤트를 통해 운명의 아티팩트 소환권과 생명의 핵, 한정 강화 효과 아이템인 장미초 등을 획득할 수 있다.전용 이벤트 던전과 퀘스트도 마련했다. 이용자는 콘텐츠를 통해 획득한 재화로 협업 탈것 스킨과 서버별 성장 지원 아이템 등을 얻을 ",
+          "published": "2026-12-16T08:12:01+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 6,
+          "score": 7,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
-            "recency": 2,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
