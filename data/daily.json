@@ -1,30 +1,32 @@
 {
-  "generated_at": "2026-12-18T00:18:51.434749+00:00",
-  "total_articles": 14,
+  "generated_at": "2026-12-19T00:10:59.048030+00:00",
+  "total_articles": 9,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
       "count": 1,
       "articles": [
         {
-          "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
-          "summary": "Elon Musk’s xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
-          "published": "2026-12-17T17:57:50+00:00",
+          "title": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
+          "summary": "Elon Musk’s artificial intelligence unit and Ashley St. Clair, the mother of one of his children, are finalizing an agreement to resolve her allegations that the Grok chatbot generated sexually explicit images of her without consent, according to court filings.",
+          "published": "2026-12-18T19:04:40+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 15,
+          "score": 17,
           "score_breakdown": {
-            "keyword": 10,
+            "keyword": 8,
             "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
+            "recency": 3,
+            "event_bonus": 3,
             "noise_penalty": 0
           },
-          "event_labels": []
+          "event_labels": [
+            "regulation"
+          ]
         }
       ]
     },
@@ -33,40 +35,18 @@
       "count": 8,
       "articles": [
         {
-          "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
-          "summary": "US stocks roared higher on Thursday as a rebound in technology shares gained momentum, with a series of artificial intelligence-related developments helping restore investor confidence.",
-          "published": "2026-12-17T12:46:48+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "Fertility Startup Kindbody Divesting Clinics, Pivoting Business",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-17/fertility-startup-kindbody-divesting-clinics-pivoting-business",
-          "summary": "Kindbody, the fertility startup that was once valued at $1.8 billion and attracted high-profile investors including Gwyneth Paltrow and Google owner Alphabet Inc., is selling or shutting down all of its clinics.",
-          "published": "2026-12-17T22:39:37+00:00",
+          "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+          "summary": "The two firms are cautioning against fully automating future AI development",
+          "published": "2026-12-18T20:00:01+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 12,
+          "score": 16,
           "score_breakdown": {
-            "keyword": 6,
+            "keyword": 10,
             "source": 3,
             "recency": 3,
             "event_bonus": 0,
@@ -75,58 +55,118 @@
           "event_labels": []
         },
         {
-          "title": "Trump’s willingness to sell China more chips raises questions over paused Nvidia shipments",
-          "link": "https://www.scmp.com/tech/tech-war/article/3378428/trumps-willingness-sell-china-more-chips-raises-questions-over-paused-nvidia-shipments",
-          "summary": "US President Donald Trump has signalled willingness to expand chip sales to China, but any diplomatic optimism runs up against paused Nvidia shipments, tightening congressional scrutiny and a Chinese market increasingly powered by domestic silicon. “The non-elite chips – we would love to do that,” Trump said on Wednesday when asked about chip cooperation by Reuters, a day after dining with Chinese President Xi Jinping following the G20 summit in Florida. Beijing said the two leaders had agreed..",
-          "published": "2026-12-17T06:02:26+00:00",
+          "title": "The shocking methane math of the data center boom",
+          "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+          "published": "2026-12-18T10:00:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 13,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+          "summary": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months.",
+          "published": "2026-12-18T23:05:53+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+          "summary": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
+          "published": "2026-12-18T23:46:10+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+          "summary": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. The US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday. Megaspeed’s Indonesian..",
+          "published": "2026-12-18T18:52:37+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
-            "recency": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qMnR5YzBxeTdQQzBjRVBLQzBfcjkzTU84Vkl6RE4xT3l6OVNDRHZualMxVG0zRGI2cVVoMnNTN3o4ZFV0UU5iSmdpTTF6Tkl5SUpsRDhJYmFkNVFUQkJKQ29QM2N6eEczbnc?oc=5",
-          "summary": "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-17T08:34:09+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
+          "summary": "Amazon.com Inc. is turning to Zipline to handle some deliveries, the first time the company has tapped a rival drone builder to help ship packages by air.",
+          "published": "2026-12-18T18:59:01+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
+          "score": 9,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
+            "keyword": 3,
+            "source": 3,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "트럼프 \"아마존·MS도 '백악관 초지능 협약' 서명\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBR1ZlenV3Z1RFWVQwOWVVel9ZeTk3VC1mQVZJTWtMTnhMZlRSSUJxd1VrV0dXWlloU3B1YjdVZnB4UmtwR1pqLUg5S2FOQWt0dU0xaVVCS05KODh4MVFyVXpodXRLMXo5NzVtbWEtd08?oc=5",
-          "summary": "트럼프 \"아마존·MS도 '백악관 초지능 협약' 서명\" &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-17T02:35:00+00:00",
+          "title": "월가 \"러트닉, 엔비디아 칩 밀수 청문회서 선방…젠슨 황의 승리\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5leXhPeGNKVHVUWHA5Y3M3ZnB4aHFKUWx5bDdWQkJKeW41ZXRMLWlRSHM0M01rNUktMEhGSVRSVjZZRUVYVTFVWVVzV2twbC1HRFRKTmhDeHRzUm9rbEFzLTZONl9UYm9XekxYdFZrdHk?oc=5",
+          "summary": "월가 \"러트닉, 엔비디아 칩 밀수 청문회서 선방…젠슨 황의 승리\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-18T00:49:53+00:00",
           "source_key": "einfomax",
           "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 6,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -135,58 +175,18 @@
           "event_labels": []
         },
         {
-          "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제' - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80RURJcHE0anhvQXh4S09lVi1ZbmE5RUFwdGRyYm5zeTNNVjl2a1l1ODBsQkpadHdBdW0wUTlKMUtqLW8xWEZSX2ZsaUFldnQtUF8yc0pFSVV6eVFBSXBNYm9IaXF5RjEtdnc?oc=5",
-          "summary": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제' &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-17T06:09:44+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "\"엔비디아 과거 50% 이상 폭락 모두 회복으로 끝났다\" - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5STZXVi1jbzlDN1ROQTFlUS1OSThZZTNKWld0TElHaGJoX0tNVWMtNVEyWGdsLWIyQllqZklEbzdkekVaa0FRMEJIM3ZFVVI2dXF5cVVHRVN2ZGRQTGtXZ1dBNGdoZ1pzWUJOZlFpYWc?oc=5",
+          "summary": "\"엔비디아 과거 50% 이상 폭락 모두 회복으로 끝났다\" &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-18T01:12:57+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 6,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJNkpuM3kzVWpGdzhrZ1RZWmdOZG9JRG1yanU3ZHNfaU43RjBZbk9leWgtSFB5Z0FoejNkSkE3LVlJTHdidGN1UW9rLTVLT0lyS2NjUVlYVHV0V3NKeHhWbmxxMTJmbF9JTVE?oc=5",
-          "summary": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-17T06:57:28+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53VXFJaDNmSFNPQU1Nb3hONzVIZU9NZWkyNTN2UDlVdm9TMHROZElEeGhlMUVya1B1akI4clZ3UDVDYnBFclRQUHBFNDc0MEFyanJOQ0g4TkRXa0pHQ3ljc3MxbnA4S1Z2WEE?oc=5",
-          "summary": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-17T08:58:03+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -198,119 +198,13 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 1,
-      "articles": [
-        {
-          "title": "英 스테이블코인 결제·이용 리워드 허용",
-          "link": "https://zdnet.co.kr/view/?no=20261218081320",
-          "summary": "[지디넷코리아]영국 중앙은행인 영란은행(BoE)이 결제용 파운드화 스테이블코인의 최종 규제 틀을 확정했다. 준비자산의 최소 30%를 중앙은행 무이자 계좌에 예치하도록 하고, 코인당 400억 파운드의 임시 발행 한도를 유지하는 등 시중은행 예금의 급격한 이탈을 막는 데 방점을 찍었다.영란은행은 지난 15일(현지시간) 영국 재무부(HMT)가 시스템적 중요성을 인정한 파운드화 스테이블코인 발행사를 대상으로 하는 ‘최종 정책성명 및 행동강령(Code of Practice)’을 발표했다. 이번 규제는 건전성 감독을 맡는 영란은행과 영업행위를 감독하는 금융행위감독청(FCA)의 공동 감독 체계 아래 운영되며, 영국 내 모든 적격 스테이블코인 발행사는 영란은행 지정 여부와 별도로 FCA 인가를 받아야 한다.핵심인 준비자산 구성은 중앙은행 예치 최소 30%, 단기 국채 최대 70%로 최종 확정됐다. 발행사는 준비자산의 최소 30%를 영란은행 무이자 계좌에 예치해야 하며, 나머지 최대 70%는 잔존 ",
-          "published": "2026-12-17T23:26:46+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 4,
-      "articles": [
-        {
-          "title": "“AI야 이거 사줘”…카카오·네이버, AI 비서에 결제 심는다 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0VW9tcDJnWnZXSzFvRHZhZWxoS2FaYW1ZTDItb2RjMUFMdENvbzJZdWt2NXNYZ2p5TzZvZllTSkprTkhHME4zRzBDc0FzcThEWXdFTg?oc=5",
-          "summary": "“AI야 이거 사줘”…카카오·네이버, AI 비서에 결제 심는다 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-17T01:06:46+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "기아 셀토스, 인도 출시 첫해 12만5000대 판매…‘2027 인도 올해의 차’ - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ndG9IdVllQ29OdnNwMEZhM3JOYXd5ZUt5MUkybGplNG5YNWxzM3NEaEYxdFR4dzRISXhxS2FrQ095QndOaXN0a05NLUNNTVh6WV9RZklR?oc=5",
-          "summary": "기아 셀토스, 인도 출시 첫해 12만5000대 판매…‘2027 인도 올해의 차’ &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-17T00:25:25+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "네이버시리즈, 연말 인기작 무료 공개…'전독시' 외전부터 '약한영웅'까지",
-          "link": "https://zdnet.co.kr/view/?no=20261217220110",
-          "summary": "[지디넷코리아]네이버시리즈가 연말을 맞아 인기 웹소설과 웹툰을 무료로 감상할 수 있는 기회를 마련했다. 웹소설 '전지적 독자 시점' 외전 100화를 무료로 공개하고 웹툰 '약한영웅'과 '고수'는 전 회차 무료 감상 혜택을 제공한다.네이버시리즈는 오는 25일부터 31일까지 '전지적 독자 시점' 웹소설 외전 최종장 연재 재개를 기념해 외전 100화를 무료로 선보인다. 30일부터 내년 1월5일까지는 '화산귀환' 특별 외전을 읽은 독자에게 쿠키를 지급한다.인기 웹툰을 무료로 감상할 수 있는 '시리즈 슈퍼위크'도 이어진다. 드라마로 제작된 '약한영웅'은 오는 21일부터 25일까지, 무협 웹툰 '고수'는 28일부터 내년 1월1일까지 전 회차 무료 대여 혜택을 제공한다. 대여 이용권은 발급 후 24시간 동안 사용할 수 있다.일본 인기 만화 단행본도 행사 대상에 포함됐다. 오는 18일부터 31일까지 진행되는 연말 결산 이벤트에서는 '원피스', '슬램덩크', '나루토', '킹덤', '사카모토 데이즈",
-          "published": "2026-12-17T13:05:01+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 2,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "한국피지컬AI협회 \"모두의 AI 출시 환영\"",
-          "link": "https://zdnet.co.kr/view/?no=20261217213508",
-          "summary": "[지디넷코리아]한국피지컬AI협회(회장 유태준)는 지난 15일 출시한 대국민 인공지능 서비스 ‘모두의 AI(모두아이)’를 환영하고, 국산 AI 모델의 피지컬 AI 분야 활용 확대에 적극 나서겠다고 17일 밝혔다.‘모두의 AI’는 국민이 국내 AI 모델을 기반으로 한 서비스를 쉽게 이용할 수 있게 한 사업이다. SK텔레콤의 ‘에이닷올’, 카카오의 ‘톡톡박사’, KT의 ‘이음큐브’가 공동 브랜드로 출시됐다. 서비스별로 앱·웹, 전화·문자, 카카오톡, TV 등 다양한 채널을 통해 사용할 수 있다. 생활 정보 검색과 예약·예매, 공공서비스 이용이 가능하다.협회는 이번 출시가 국산 AI 서비스에 대한 국민의 접근성과 선택권을 넓히고, AI가 이용자의 업무 수행까지 지원하는 에이전틱 AI(Agentic AI)의 확산을 촉진하는 계기가 될 것으로 평가했다. 정부는 내년 약 2500억 원을 투입해 서비스를 고도화하고, 이를 에이전틱 AI 시대의 플랫폼으로 발전시켜 나갈 계획이다.협회는 이러한 AI ",
-          "published": "2026-12-17T12:35:08+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
