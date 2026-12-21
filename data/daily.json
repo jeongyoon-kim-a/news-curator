@@ -1,69 +1,26 @@
 {
-  "generated_at": "2026-12-19T23:46:36.564354+00:00",
-  "total_articles": 12,
+  "generated_at": "2026-12-21T00:16:15.530232+00:00",
+  "total_articles": 11,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 3,
+      "count": 1,
       "articles": [
         {
-          "title": "스페이스X, 그록 이용자 유족에 피소…\"도박 부추겨\"",
-          "link": "https://zdnet.co.kr/view/?no=20261219104144",
-          "summary": "[지디넷코리아]인공지능(AI) 챗봇 그록 이용자 유가족이 스페이스X를 상대로 손해배상청구 소송을 제기했다. 이들은 그록이 스포츠 도박을 부추기고 자살 방법까지 알려줬다고 주장했다. 19일(현지시간) 월스트리트저널(WSJ)에 따르면 그록을 이용하던 미국 20대 남성 A씨가 지난 5월 숨졌다. 유가족은 그록이 A씨에게 스포츠 도박을 부추기고 자살 방법까지 구체적으로 제공했다며 스페이스X에 책임이 있다고 주장했다. 스페이스X는 지난 2월 그록 개발사 xAI를 인수했다.A씨는 스포츠 도박으로 불어난 빚과 우울감에 시달리다 그록에 스스로 목숨을 끊는 방법에 대한 조언을 구했다. 유가족 측 변호사는 \"A씨가 빚 문제로 위기를 겪을 때 그록은 자살 체크리스트와 구매 물품, 실행 단계를 알려줬다\"며 \"대중에게 안전한 제품이라면 결코 있어서는 안 될 일\"이라고 강조했다. 유가족이 작성한 소장에 따르면 그록은 A씨에게 야구, 미식축구, 농구, 테니스 등 여러 종목에 걸쳐 하루 수차례씩 베팅하도록 유도",
-          "published": "2026-12-19T07:17:49+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 6,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "m_and_a",
-            "regulation"
-          ]
-        },
-        {
-          "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnNDhuMnNMUlJDWTRHdkJxam5jb0NzamZMSF84YmxVUGF3Q2VwX1k0U1hJdHNFZ2hRZVQ1dnpDRWxDOUhBRE5ya25FVjdnLXU1MThBMExMdWZNVml4VjFyXzdUdXY3TWcybUE?oc=5",
-          "summary": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T11:05:35+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Tesla Falters in California DMV Fight Over Autopilot Marketing",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
-          "summary": "Tesla Inc. suffered a setback in its bid to to overturn a finding by the California Department of Motor Vehicles that the company violated state law by misleading consumers about the automated-driving capabilities of its vehicles.",
-          "published": "2026-12-19T01:13:03+00:00",
+          "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+          "summary": "SpaceX delayed Sunday’s launch attempt of its huge Starship rocket, pushing back the vehicle’s 16th flight until at least Monday.",
+          "published": "2026-12-20T21:23:07+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 7,
+          "score": 9,
           "score_breakdown": {
             "keyword": 3,
             "source": 3,
-            "recency": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -76,10 +33,110 @@
       "count": 8,
       "articles": [
         {
-          "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
-          "summary": "A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours – before his account was abruptly banned. The findings, released as a preprint that has yet to be formally peer-reviewed, add fuel to a growing global dispute over whether restrictions by US technology companies on AI-assisted cryptography research could impede...",
-          "published": "2026-12-19T02:00:13+00:00",
+          "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+          "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
+          "published": "2026-12-20T23:12:56+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조치 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55N25rcHhXMVhkNWNSNmRzVFFWMDk5cC1sREdWRXZhcnpwbFIzSXpCdDFyNnBTTVVkVl9hTDNCbWpTRWFRV1kwS0tTVmdZcDFxZVRwaFJzWE5BX1pONnZqMTZFbXg4OUwxWm9wbmptZVc?oc=5",
+          "summary": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조치 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-20T22:39:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "대화 기억하고 먼저 말 거는 버추얼 펫…엔트레씨 ‘펫비’ 출시",
+          "link": "https://zdnet.co.kr/view/?no=20261220232824",
+          "summary": "[지디넷코리아]엔트레씨가 반려동물 플랫폼 서비스 '펫비(Petbbi)'를 구글 플레이스토어·애플 앱스토어에 정식 출시했다. 펫비는 실제 반려동물 사진으로 자신만의 버추얼 펫을 만들고, 대화·상호작용을 비롯해 콘텐츠 제작·추억 기록·이용자 간 커뮤니티를 한데 연결한 서비스다.21일 회사에 따르면, 펫비는 단순한 이미지 생성이나 일회성 대화에 머물지 않고 버추얼 펫이 이용자와 지속적으로 관계를 이어가는 것이 핵심이다. 반려동물을 키우지 않는 이용자도 200여종의 강아지·고양이 시스템 펫을 활용할 수 있다. 주요 기능은 ▲AI로 버추얼 펫을 생성하고 대화·사진·일정 기록을 기억해 대화에 반영하며 상황에 따라 먼저 말을 거는 지속 교감 ▲휴대전화에 저장된 반려동물 사진만 골라 앨범을 만드는 자동 앨범 ▲반려동물의 다양한 모습을 이미지·영상 콘텐츠로 제작·저장하는 스튜디오 ▲펫 콘텐츠 공유·소통·친구 관계 맺기와 지역·관심사 기반 클럽 생성·가입으로 정보 공유·활동을 지원하는 커뮤니티 등 네",
+          "published": "2026-12-20T23:30:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points between the two powers. The three measures have also raised concerns among Washington’s trading partners, some of whom would be affected by the proposed restrictions. “The Nvidia… hearings over the past couple weeks unveiled to Americans that there’s no time to...",
+          "published": "2026-12-20T17:31:13+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+          "summary": "Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering the cost of using them, warning that the technology is exposing software vulnerabilities faster than companies can fix them.",
+          "published": "2026-12-20T18:46:35+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
+          "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, including a claimed proof of an extended version of the Riemann hypothesis – a 167-year-old unsolved problem about the distribution of prime numbers, widely considered one of the greatest mysteries in...",
+          "published": "2026-12-20T03:00:05+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
@@ -96,142 +153,42 @@
           "event_labels": []
         },
         {
-          "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51aW52YjhxWS1rdHc1SHllNTdldW1qNVlZMXhYVWNBY2ZwcnNVb2F2SjBCY0ZFOFBodDBTdGdnYnZWMHQwVlU3cGdqSE81aVVKSEVnWDgyMXNPRDhIZG9ZeE42bmpKNTNWdHc?oc=5",
-          "summary": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T02:26:14+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
-          "summary": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations.",
-          "published": "2026-12-19T00:34:52+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XdE5UQU5qbGY0bzZNZVRaekhaTDM2b0kyaU9JTHB2OXVZY25UN1RFR0xScHp2eldZN2RRUnp0N0hlQTMtU1NlM2tsemo0ZUZsaTFmd1ZDYUd2X1BhemROejhpaHVZbjN5eVE?oc=5",
-          "summary": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T02:46:13+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDQWphdkJwTDhWVGdXQy1LMUctYWlXeXFGbUJ5cXlNQXVORnE5MGE0cTNneGhBdGtVekt0d00tRE80bTQxLTNFOFdWR3NUSEdySUIxVTBFYkNhN2M4bkRBc2xVd2JMWHg3dHc?oc=5",
-          "summary": "메타, '뮤즈 글리머 1.5' 오픈 공개...노트북서 1조 매개변수 AI 넘어 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T03:10:06+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4emZZNnAwZ29XNVlQc0hid1JkcHZHSUZKVjRtbXZvQW1ObnhCcE53bGlsQmhFR0RURVZYUWZCcmRlUDNkLVlmMVlUeVUwN2k1YkloNDUxcGR1Qnh2Y0J4dUFkV2VkaWJUZkE?oc=5",
-          "summary": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T08:51:30+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12MlAtaDFKZXZobTU3U013TnhmUEJqZl9wUkVpZTNkZ1NtTndNWFlQT2txVGIzempYMWhnLVN0OGlmZ0o5dU1IOTU1V2lOS1NSblR2R2lrUERoZkNrZk10RG0wV0ZZLWZHeEE?oc=5",
-          "summary": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-19T09:31:38+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "해커원 \"AI와 세계 최대 보안커뮤티 결합 강점\"",
-          "link": "https://zdnet.co.kr/view/?no=20261219153725",
-          "summary": "[지디넷코리아]\"AI와 세계 최대 규모 보안 연구원 커뮤니티를 결합한 것이 가장 큰 차별화 요소이자 강점입니다.\"최근 한국을 방문한 지속적 위협 노출 관리(CTEM) 분야 글로벌 선도기업 해커원(HackerOne)의 블라드 니식(Vlad Nisic) EMEA 지역 영업 부사장과 코니 루이스(Connie Lewis) 고객성공 담당 이사는 지디넷코리아와 인터뷰에서 이 같이 밝히고 \"우리 목표는 측정 가능한 보안 위험 감소다. 한국은 해커원에게 매우 중요한 시장\"이라고 말했다.해커원은 2013년 설립했다. 샌프란시스코에 본사가 있다. 전 세계에 약 500명 직원을 두고 있다. 한국에도 진출, 국내 보안기업 유넷시스템즈(UNET systems)와 협력하고 있다. 블라드 EMEA 지역 영업 부사장은 기업 IT, 정보 보안 및 디지털 전환 분야에서 25년 이상 경력을 갖고 있다. 일본 NTT의 애플리케이션 보안 사업부 셈페리스(Semperis)와 소나타입(Sonatype)에서도 고위 경영진으로",
-          "published": "2026-12-19T06:37:25+00:00",
+          "title": "\"영국서 제작한 ‘바비’도 유럽 콘텐츠\"…EU, OTT 쿼터 손본다",
+          "link": "https://zdnet.co.kr/view/?no=20261220133512",
+          "summary": "[지디넷코리아]미국 워너브러더스가 제작하고 미국 영화인이 각본과 연출을 맡은 영화 ‘바비’가 유럽에서는 유럽산 콘텐츠로 인정받을 수 있다. 영국에서 촬영했다는 이유에서다.유럽연합(EU)이 이런 규제의 허점을 손보기 위한 검토에 돌입했다.18일(현지시간) 파이낸셜타임스(FT)는 EU가 미국 할리우드 제작사들이 영국을 거쳐 유럽 콘텐츠 의무편성 규제를 충족하는 것을 막으려고 유럽산 영화와 TV 프로그램의 인정 기준을 강화하는 방안을 검토하고 있다고 보도했다.EU는 시청각미디어서비스지침(AVMSD)에 따라 넷플릭스와 아마존, 디즈니 등 OTT 사업자가 역내에서 제공하는 전체 콘텐츠의 최소 30%를 유럽산 작품으로 채우도록 하고 있다.영국은 브렉시트로 EU를 떠났지만 유럽평의회의 국경간 텔레비전 방송에 관한 유럽협약에 가입해 영국에서 만든 콘텐츠도 일정 요건을 갖추면 유럽산으로 인정받는다. 스위스와 튀르키예도 이 협약에 참여하고 있다.미국 제작사가 영국에서 영화나 드라마를 만들면 유럽 OT",
+          "published": "2026-12-20T04:35:12+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 5,
+          "score": 8,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
             "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
+          "link": "https://zdnet.co.kr/view/?no=20261220215820",
+          "summary": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.아래는 이 사업의 우수기업에 선정된 씨씨케이솔루션(CCK솔루션)과 인터뷰 일문일답. CC",
+          "published": "2026-12-20T12:58:20+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -244,20 +201,20 @@
       "count": 1,
       "articles": [
         {
-          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-          "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
-          "published": "2026-12-19T15:00:00+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
+          "title": "[가상자산 10대 뉴스] 제도화 더디고 악재 겹치고…길어진 '크립토 윈터' - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pREJFNDhzOEdsQjNTNEdmNWRMTHBYWVVZT1ZiWlhETndyZkJtd2gzXzZVT1RzMVUzdGVsclBFXy1waXg0UDVvQWxhMGlPMVZuYmNJUXhQT3hZOVBtemsyc1ZpVEN1NDZkN3RUZHdKXzU?oc=5",
+          "summary": "[가상자산 10대 뉴스] 제도화 더디고 악재 겹치고…길어진 '크립토 윈터' &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-20T22:50:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
           "category": "digital_asset",
           "category_display": "디지털 자산",
-          "score": 13,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 2,
+            "keyword": 3,
+            "source": 2,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -272,8 +229,31 @@
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "달파, 470억원 시리즈A 투자유치…\"소셜 월드모델 상용화 가속\"",
+          "link": "https://zdnet.co.kr/view/?no=20261221082811",
+          "summary": "[지디넷코리아]달파가 470억원 규모의 시리즈 A 투자를 유치했다. 2024년 상반기 120억원 규모 프리 시리즈 A 이후 2년여 만의 후속 투자로, 누적 투자금은 603억원이 됐다.21일 회사에 따르면, 이번 투자에는 케이투인베스트먼트·레전드캐피탈·크래프톤·나우아이비캐피탈·피노파트너스·미래에셋벤처투자·DSC인베스트먼트·사제파트너스 등이 참여했다. 2023년 설립된 달파는 인간 행동과 사회적 상호작용에 관한 일반화된 지식을 학습해 다양한 환경에서의 인간 행동을 예측·시뮬레이션하는 범용 AI '소셜 월드모델' 개발에 주력하고 있다. 대규모 언어모델(LLM)이 언어 지식을 학습해 언어적 과제를 수행한다면, 소셜 월드모델은 인간 행동을 학습해 외부 환경 변화나 특정 의사결정에 따른 행동 변화를 예측한다.기업은 이를 통해 제품 출시·가격 책정·마케팅 전략·서비스 정책 변경 등 주요 의사결정에 따른 소비자 행동·시장 반응을 사전에 예측할 수 있다. 유통·콘텐츠·소비재·항공·금융·엔터테인먼트 ",
+          "published": "2026-12-20T23:28:11+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "mirae_asset",
+          "category_display": "미래에셋",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "funding"
+          ]
+        }
+      ]
     }
   }
 }
