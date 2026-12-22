@@ -1,16 +1,80 @@
 {
-  "generated_at": "2026-12-21T00:16:15.530232+00:00",
-  "total_articles": 11,
+  "generated_at": "2026-12-22T02:35:11.954569+00:00",
+  "total_articles": 23,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
+      "count": 6,
       "articles": [
         {
-          "title": "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
-          "summary": "SpaceX delayed Sunday’s launch attempt of its huge Starship rocket, pushing back the vehicle’s 16th flight until at least Monday.",
-          "published": "2026-12-20T21:23:07+00:00",
+          "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+          "summary": "Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion, which would make it one of the biggest charitable gifts of all time.",
+          "published": "2026-12-21T19:58:44+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 13,
+          "score_breakdown": {
+            "keyword": 8,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lQnEwZDBINHpOX2NfMGJORDJzSXl6TXVYY0J2dWMxUVFiOVhtRnk1R2pNZGRnQlVlamJMOEJXeDItVUlIS2lwRi1kb014U25ELS10Y3hkTlQ0c2NjZUFZOElxYjJKZFBaN2c?oc=5",
+          "summary": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-21T07:47:40+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "Anthropic’s Claude research ban ‘goes against the spirit of science’: Chinese expert",
+          "link": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+          "summary": "Anthropic’s plan to block external researchers from using Claude to research and build artificial intelligence (AI) models has triggered global backlash, with Chinese researchers and developers joining a growing chorus of criticism alongside influential tech voices including Elon Musk. The American AI firm’s sweeping move amounts to “hobbling technological development”, said Xiang Ligang, a Chinese tech veteran and founder at telecommunications portal cctime.com. “All technological progress...",
+          "published": "2026-12-21T12:22:56+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "SpaceX Lands Starship Booster, Aims for First Double Catch",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
+          "summary": "SpaceX successfully landed its Starship booster during a test flight that aims to recover both parts of the rocket in the same mission for the first time.",
+          "published": "2026-12-21T21:16:08+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -25,6 +89,46 @@
             "noise_penalty": 0
           },
           "event_labels": []
+        },
+        {
+          "title": "테슬라 모델Y 구입가 3년 새 28% 인하…아이오닉5보다 저렴해져",
+          "link": "https://zdnet.co.kr/view/?no=20261222095523",
+          "summary": "[지디넷코리아]국내 소비자의 전기차 평균 구입가격이 3년 새 900만원 가까이 낮아졌다. 테슬라를 중심으로 수입 전기차 구입가격이 큰 폭으로 떨어진 반면 현대자동차 아이오닉5와 기아 EV6 등 국산 주력 전기차는 오히려 가격이 올랐다. 국산과 수입 전기차의 평균 구입가격 격차도 3분의 1 수준으로 좁혀졌다.22일 자동차 리서치 전문기관 컨슈머인사이트의 '제26차 자동차 기획조사'에 따르면 올해 전기차 평균 구입가격은 5710만원으로 2023년 6595만원보다 885만원(13.4%) 낮아졌다.이번 조사는 최근 1년 이내 전기차를 신차로 구입한 소비자를 대상으로 진행했다. 구입가격은 선택 사양을 포함하고 보조금을 차감하기 전 금액으로 세금과 보험료는 제외했다.평균 구입가격 하락을 주도한 것은 수입 전기차다. 수입 전기차 평균 구입가격은 2023년 7899만원에서 올해 6007만원으로 1892만원(24.0%) 떨어졌다. 같은 기간 국산 전기차는 5799만원에서 5271만원으로 528만원(",
+          "published": "2026-12-22T00:55:23+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "스페이스X, 스타십 1단 로켓 회수 성공…사상 첫 '더블 캐치’ 눈앞 [우주로 간다]",
+          "link": "https://zdnet.co.kr/view/?no=20261222091011",
+          "summary": "[지디넷코리아]스페이스X가 약 2년 만에 스타십 메가로켓의 1단 추진체 회수에 성공하면서 사상 최초로 1단과 2단 로켓을 모두 회수하는 ‘더블 캐치’ 달성에 관심이 쏠리고 있다.과학 전문매체 스페이스닷컴 등 외신에 따르면 스페이스X는 21일(이하 현지시간) 미국 텍사스주 보카치카에 있는 스타베이스에서 초대형 우주발사체 스타십을 발사했다.이번 16번째 시험 비행에서 발사 약 6분 30초 만에 젓가락 모양의 거대한 로봇 팔을 이용해 1단 추진체인 슈퍼 헤비 부스터를 포획하는 데 성공했다. 이는 2025년 3월 8차 시험 비행 이후 약 2년 만의 1단 추진체 포획이다. 특히 올해 초부터 투입된 개량형 버전 3(V3) 부스터를 회수한 것은 이번이 처음이다.이제 관심은 상단 추진체인 스타십으로 향하고 있다. 스타십은 약 24시간 동안 저궤도(LEO)에 머문 뒤 22일 지구 귀환을 시도할 예정이다.이번 시험 비행의 핵심 목표는 스타십 역사상 최초로 1단과 2단 추진체를 모두 회수하는 ‘더블 캐",
+          "published": "2026-12-22T01:15:16+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         }
       ]
     },
@@ -33,10 +137,52 @@
       "count": 8,
       "articles": [
         {
-          "title": "OpenAI Halts Experimental AI After Agents Pursue Their Own Goals",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-          "summary": "OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.",
-          "published": "2026-12-20T23:12:56+00:00",
+          "title": "Anthropic’s Claude Limits Draws Critics From Nvidia, Musk, Open-Source",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source",
+          "summary": "Anthropic PBC’s move to restrict the use of its most advanced artificial intelligence models for outside research is drawing fierce criticism that the Claude creator is using safety concerns as a pretext to undermine competition.",
+          "published": "2026-12-21T15:12:51+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 15,
+          "score_breakdown": {
+            "keyword": 10,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+          "link": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+          "summary": "Chinese AI developers are increasingly tailoring their models and software to squeeze maximum performance out of home-grown chips, deepening their adaptation to local hardware as the US tightens export curbs on advanced chips amid rising scrutiny of Nvidia. Recent updates from leading developers including DeepSeek and MiniMax show Chinese firms fine-tuning how their AI systems manage memory and process data around the limits of Chinese semiconductors, according to analysts. In early December,...",
+          "published": "2026-12-21T06:00:10+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+          "summary": "China’s Moonshot AI unveiled a new flash artificial intelligence model, the company’s first release following US moves to further limit China’s AI development by restricting the country’s remote access to Nvidia Corp. chips.",
+          "published": "2026-12-22T02:21:30+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -53,59 +199,41 @@
           "event_labels": []
         },
         {
-          "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조치 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55N25rcHhXMVhkNWNSNmRzVFFWMDk5cC1sREdWRXZhcnpwbFIzSXpCdDFyNnBTTVVkVl9hTDNCbWpTRWFRV1kwS0tTVmdZcDFxZVRwaFJzWE5BX1pONnZqMTZFbXg4OUwxWm9wbmptZVc?oc=5",
-          "summary": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조치 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-20T22:39:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "대화 기억하고 먼저 말 거는 버추얼 펫…엔트레씨 ‘펫비’ 출시",
-          "link": "https://zdnet.co.kr/view/?no=20261220232824",
-          "summary": "[지디넷코리아]엔트레씨가 반려동물 플랫폼 서비스 '펫비(Petbbi)'를 구글 플레이스토어·애플 앱스토어에 정식 출시했다. 펫비는 실제 반려동물 사진으로 자신만의 버추얼 펫을 만들고, 대화·상호작용을 비롯해 콘텐츠 제작·추억 기록·이용자 간 커뮤니티를 한데 연결한 서비스다.21일 회사에 따르면, 펫비는 단순한 이미지 생성이나 일회성 대화에 머물지 않고 버추얼 펫이 이용자와 지속적으로 관계를 이어가는 것이 핵심이다. 반려동물을 키우지 않는 이용자도 200여종의 강아지·고양이 시스템 펫을 활용할 수 있다. 주요 기능은 ▲AI로 버추얼 펫을 생성하고 대화·사진·일정 기록을 기억해 대화에 반영하며 상황에 따라 먼저 말을 거는 지속 교감 ▲휴대전화에 저장된 반려동물 사진만 골라 앨범을 만드는 자동 앨범 ▲반려동물의 다양한 모습을 이미지·영상 콘텐츠로 제작·저장하는 스튜디오 ▲펫 콘텐츠 공유·소통·친구 관계 맺기와 지역·관심사 기반 클럽 생성·가입으로 정보 공유·활동을 지원하는 커뮤니티 등 네",
-          "published": "2026-12-20T23:30:01+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-          "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earth and other pressure points between the two powers. The three measures have also raised concerns among Washington’s trading partners, some of whom would be affected by the proposed restrictions. “The Nvidia… hearings over the past couple weeks unveiled to Americans that there’s no time to...",
-          "published": "2026-12-20T17:31:13+00:00",
+          "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+          "link": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+          "summary": "Nvidia could generate substantially higher profits by renting out its artificial intelligence chips rather than selling them outright, according to a Bernstein research note, after CEO Jensen Huang signalled that the company might lease advanced chips such as its Vera Rubin. “Our analysis suggests that a rental model could actually offer substantially more attractive economics than outright hardware sales under reasonable assumptions,” Bernstein analysts, led by Stacy Rasgon, wrote in a note...",
+          "published": "2026-12-21T05:47:46+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 9,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+          "summary": "Anthropic PBC shares fell on Monday as investors took gains after a six-day, 33% rally leading up to its inclusion in the Nasdaq 100 Index.",
+          "published": "2026-12-21T15:30:52+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -113,81 +241,59 @@
           "event_labels": []
         },
         {
-          "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
-          "summary": "Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering the cost of using them, warning that the technology is exposing software vulnerabilities faster than companies can fix them.",
-          "published": "2026-12-20T18:46:35+00:00",
+          "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
+          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang apologized to Nvidia staff for the weeks of drama that engulfed the company and tried to rally employees’ morale for the year ahead.",
+          "published": "2026-12-21T18:41:14+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 9,
+          "score": 10,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 3,
-            "recency": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds",
-          "link": "https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds",
-          "summary": "In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, including a claimed proof of an extended version of the Riemann hypothesis – a 167-year-old unsolved problem about the distribution of prime numbers, widely considered one of the greatest mysteries in...",
-          "published": "2026-12-20T03:00:05+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
+          "title": "OpenAI Expands in Manhattan With New Downtown Office Lease",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease",
+          "summary": "OpenAI is expanding its presence in New York City, taking over several floors of a Tribeca landmark originally known as the AT&amp;T Long Lines Building.",
+          "published": "2026-12-21T18:48:32+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 2,
-            "recency": 1,
+            "source": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "\"영국서 제작한 ‘바비’도 유럽 콘텐츠\"…EU, OTT 쿼터 손본다",
-          "link": "https://zdnet.co.kr/view/?no=20261220133512",
-          "summary": "[지디넷코리아]미국 워너브러더스가 제작하고 미국 영화인이 각본과 연출을 맡은 영화 ‘바비’가 유럽에서는 유럽산 콘텐츠로 인정받을 수 있다. 영국에서 촬영했다는 이유에서다.유럽연합(EU)이 이런 규제의 허점을 손보기 위한 검토에 돌입했다.18일(현지시간) 파이낸셜타임스(FT)는 EU가 미국 할리우드 제작사들이 영국을 거쳐 유럽 콘텐츠 의무편성 규제를 충족하는 것을 막으려고 유럽산 영화와 TV 프로그램의 인정 기준을 강화하는 방안을 검토하고 있다고 보도했다.EU는 시청각미디어서비스지침(AVMSD)에 따라 넷플릭스와 아마존, 디즈니 등 OTT 사업자가 역내에서 제공하는 전체 콘텐츠의 최소 30%를 유럽산 작품으로 채우도록 하고 있다.영국은 브렉시트로 EU를 떠났지만 유럽평의회의 국경간 텔레비전 방송에 관한 유럽협약에 가입해 영국에서 만든 콘텐츠도 일정 요건을 갖추면 유럽산으로 인정받는다. 스위스와 튀르키예도 이 협약에 참여하고 있다.미국 제작사가 영국에서 영화나 드라마를 만들면 유럽 OT",
-          "published": "2026-12-20T04:35:12+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+          "summary": "Anthropic PBC is releasing two new artificial intelligence models that are meant to be better at complex business tasks without costing more, part of the company’s bid to keep ahead of rivals following its blockbuster public listing.",
+          "published": "2026-12-21T19:30:44+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
-          "link": "https://zdnet.co.kr/view/?no=20261220215820",
-          "summary": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학, 연구기관에 고성능 GPU 컴퓨팅 자원을 제공해 AI 모델 개발과 학습, 실증 및 상용화를 지원하는 것으로, AI 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구매하거나 대규모 데이터센터를 구축하지 않고도 정부가 지원하는 고성능 컴퓨팅 인프라를 활용해 기술을 개발할 수 있게 하는 사업이다특히 올해는 엔비디아의 H100뿐 아니라 이 회사 최신 GPU인 B200과 B300까지 지원 자원에 포함했다. 단순히 데이터센터 운영 지원을 넘어 국내 AI 기업의 컴퓨팅 자원 부족 문제를 해결하고 AI 산업 경쟁력을 끌어올리려는 사업이라는 점에서 의미가 있다.아래는 이 사업의 우수기업에 선정된 씨씨케이솔루션(CCK솔루션)과 인터뷰 일문일답. CC",
-          "published": "2026-12-20T12:58:20+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
-            "source": 1,
+            "source": 3,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -198,13 +304,118 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 1,
+      "count": 6,
       "articles": [
         {
-          "title": "[가상자산 10대 뉴스] 제도화 더디고 악재 겹치고…길어진 '크립토 윈터' - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pREJFNDhzOEdsQjNTNEdmNWRMTHBYWVVZT1ZiWlhETndyZkJtd2gzXzZVT1RzMVUzdGVsclBFXy1waXg0UDVvQWxhMGlPMVZuYmNJUXhQT3hZOVBtemsyc1ZpVEN1NDZkN3RUZHdKXzU?oc=5",
-          "summary": "[가상자산 10대 뉴스] 제도화 더디고 악재 겹치고…길어진 '크립토 윈터' &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-20T22:50:00+00:00",
+          "title": "Novogratz Must Pay $100 Million for Failed BitGo Crypto Deal",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/novogratz-s-galaxy-must-pay-100-million-for-busted-crypto-deal",
+          "summary": "Michael Novogratz must pay $100 million for terminating the proposed merger of his Galaxy Digital Inc. with cryptocurrency wallet firm BitGo Holdings Inc. more than four years ago, a judge ruled.",
+          "published": "2026-12-21T22:57:19+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 3,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a"
+          ]
+        },
+        {
+          "title": "법무법인 세종, 내년 2월 제도 시행 앞두고 ‘토큰증권TF’ 출범",
+          "link": "https://zdnet.co.kr/view/?no=20261222101429",
+          "summary": "[지디넷코리아]법무법인 세종이 내년 2월 토큰증권 제도 시행을 앞두고 자본시장과 디지털금융 분야 전문가를 모아 ‘토큰증권TF’를 출범했다고 22일 밝혔다.토큰증권은 분산원장 기술을 활용해 자본시장법상 증권을 디지털화한 것이다. 제도 시행에 따라 금융회사와 조각투자 사업자, 핀테크 기업 등의 시장 진출이 본격화될 전망이다.세종은 미술품과 음원저작권, 부동산 등을 기초로 한 조각투자부터 주식·채권 등 기존 증권의 토큰화까지 사업 유형별로 상품 설계와 발행, 인허가, 금융 IT 인프라 점검 등을 지원한다.국내 기업의 해외 토큰증권 시장 진출과 해외 사업모델의 국내 도입을 위한 법률 자문도 제공한다.세종은 1999년부터 유가증권시장과 코스닥시장에서 250건 이상의 기업공개(IPO)를 자문했다. 국내 최초의 해외 전환사채(CB), 주식예탁증서(DR), 교환사채(EB) 발행과 미술품 투자계약증권 발행 자문 등도 수행했다.TF는 금융규제와 디지털금융 분야를 담당해 온 황현일 변호사가 이끈다. 황",
+          "published": "2026-12-22T01:14:29+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 5,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation",
+            "funding"
+          ]
+        },
+        {
+          "title": "[증권가 크립토대전] 원화 스테이블코인 컨소시엄 물밑 경쟁 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sbUNoeU14M0xqbWMxdWFzZlFIeEthemlELTJwd1pwYWpPeGFPQkFxdk4zVDRQTzR4XzZrMS1JNUdLdDVCVU9pWWpMX2JZQkp5aURTcmZuQTBUc1pQcktLVFZTZlNQbmhmWUZ1UUs1OXU?oc=5",
+          "summary": "[증권가 크립토대전] 원화 스테이블코인 컨소시엄 물밑 경쟁 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-22T00:05:04+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets",
+          "summary": "Bitcoin fell on Monday as a rebound in risk assets led by US technology stocks did little to revive demand for the cryptocurrency.",
+          "published": "2026-12-21T13:13:58+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "스테이지파이브, 휴대폰 번호로 AI 에이전트 인증 추진",
+          "link": "https://zdnet.co.kr/view/?no=20261222093048",
+          "summary": "[지디넷코리아]스테이지파이브가 휴대폰 번호와 이심(eSIM)으로 AI 에이전트 신원을 확인하고 솔라나 블록체인에서 스테이블코인으로 결제할 수 있도록 하는 사업을 추진한다.스테이지파이브는 솔라나 재단과 웹3 서비스 개발을 위한 업무협약을 맺었다고 22일 밝혔다.양측은 스테이지파이브가 운영하는 통신 플랫폼 ‘핀다이렉트’와 솔라나 재단의 해외 기술 협력망을 활용해 웹3 이용자용 이동통신 요금제를 개발한다. 해외에서 쓸 수 있는 이심과 로밍 상품도 함께 선보일 계획이다.스테이지파이브는 통신과 플랫폼 서비스에 스테이블코인 결제 기능을 도입한 뒤 AI 에이전트로 적용 범위를 넓힐 계획이다. 에이전트 인증에는 실명 확인을 마친 가입자의 휴대폰 번호와 이심을 활용할 방침이다.솔라나 블록체인에서 거래를 검증하는 서버인 ‘밸리데이터’ 운영도 추진한다. 분산형 물리 인프라 네트워크(DePIN)를 활용한 사업과 블록체인에 보상 내역을 기록하는 방식도 검토한다.이 밖에 솔라나 모바일의 국내 사업 기회를 찾",
+          "published": "2026-12-22T00:30:48+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "[증권가 크립토대전] 코인거래소 품는 증권가…핵심 신사업 부상 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GX01VMmxJZ1FYdTRFa1VySVZrOHJSLVJvSDhVZzJIQ2loVkU4bGZLZ0lJZEZ5WDJfdUFlaWp1bWtmRjZsZGFvNjNPMlZjcTliTV9ISnU1bHd5bnlMU2RxR2VkUGZGLTJpTGxicF80RVc?oc=5",
+          "summary": "[증권가 크립토대전] 코인거래소 품는 증권가…핵심 신사업 부상 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-22T00:05:24+00:00",
           "source_key": "einfomax",
           "source_name": "연합인포맥스",
           "source_weight": 2,
@@ -224,36 +435,74 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 0,
-      "articles": []
-    },
-    "mirae_asset": {
-      "display_name": "미래에셋",
-      "count": 1,
+      "count": 3,
       "articles": [
         {
-          "title": "달파, 470억원 시리즈A 투자유치…\"소셜 월드모델 상용화 가속\"",
-          "link": "https://zdnet.co.kr/view/?no=20261221082811",
-          "summary": "[지디넷코리아]달파가 470억원 규모의 시리즈 A 투자를 유치했다. 2024년 상반기 120억원 규모 프리 시리즈 A 이후 2년여 만의 후속 투자로, 누적 투자금은 603억원이 됐다.21일 회사에 따르면, 이번 투자에는 케이투인베스트먼트·레전드캐피탈·크래프톤·나우아이비캐피탈·피노파트너스·미래에셋벤처투자·DSC인베스트먼트·사제파트너스 등이 참여했다. 2023년 설립된 달파는 인간 행동과 사회적 상호작용에 관한 일반화된 지식을 학습해 다양한 환경에서의 인간 행동을 예측·시뮬레이션하는 범용 AI '소셜 월드모델' 개발에 주력하고 있다. 대규모 언어모델(LLM)이 언어 지식을 학습해 언어적 과제를 수행한다면, 소셜 월드모델은 인간 행동을 학습해 외부 환경 변화나 특정 의사결정에 따른 행동 변화를 예측한다.기업은 이를 통해 제품 출시·가격 책정·마케팅 전략·서비스 정책 변경 등 주요 의사결정에 따른 소비자 행동·시장 반응을 사전에 예측할 수 있다. 유통·콘텐츠·소비재·항공·금융·엔터테인먼트 ",
-          "published": "2026-12-20T23:28:11+00:00",
+          "title": "사라진 실검의 귀환…AI가 뺏어간 '클릭' 되찾을 히든카드 될까",
+          "link": "https://zdnet.co.kr/view/?no=20261222093534",
+          "summary": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 여러분의 스마트폰 화면에서 한동안 자취를 감췄던 ‘실시간 인기 검색어’가 최근 다시 고개를 들고 있습니다. 단순히 포털만의 이야기가 아닙니다. 다음(Daum)과 네이트가 화제의 소식을 순위별로 보여주는 서비스를 재개한 데 이어, 금융 플랫폼의 대표 주자인 토스까지 이 대열에 합류하면서 업계의 이목이 쏠리고 있죠. 도대체 왜 굳이 지금, 한때 사회적 논란의 중심에 서며 사라졌던 실검이 돌아온 걸까요? 저희 AMEET은 이 현상의 이면을 날카롭게 파헤치기 위해 서로 다른 전문적 시각을 가진 세 명의 AI 패널을 모셨습니다. 플랫폼 경제학적 관점에서 수익 모델을 분석하는 GPT 패널, 여론의 흐름과 사회적 수용성을 진단하는 제미나이 패널, 그리고 수용자의 미디어 이용 행태를 연구하는 클로드 패널이 그 주인공입니다. 이들은 실검 부활이 단순히 과거로의 회귀인지, 아니면 인공지능이 불러온 거대한 변화에 맞서기 위한 처절한 생존 전략인지에 대해 ",
+          "published": "2026-12-22T01:18:11+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
-          "category": "mirae_asset",
-          "category_display": "미래에셋",
-          "score": 11,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 9,
           "score_breakdown": {
             "keyword": 5,
             "source": 1,
             "recency": 3,
-            "event_bonus": 2,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "funding"
-          ]
+          "event_labels": []
+        },
+        {
+          "title": "클루커스, 네이버클라우드·후지소프트와 맞손…日 시장 공략",
+          "link": "https://zdnet.co.kr/view/?no=20261222095458",
+          "summary": "[지디넷코리아]클루커스가 네이버클라우드, 일본 시스템 통합(SI) 기업 후지소프트와 협력해 일본 클라우드 시장 공략에 박차를 가한다.국내외에서 축적한 클라우드 구축·운영 경험을 바탕으로 일본 기업의 인프라 전환과 비용 최적화를 지원한다는 목표다.클루커스는 네이버클라우드, 후지소프트와 네이버클라우드의 일본 시장 사업 전개를 위한 3자 업무협약(MOU)을 체결했다고 22일 밝혔다.이번 협약에 따라 후지소프트는 클루커스를 통해 일본 고객에게 네이버클라우드 서비스를 공급한다.네이버클라우드 프리미엄 파트너인 클루커스는 후지소프트가 고객에게 서비스를 원활하게 제공할 수 있도록 기술지원을 담당한다.최근 환율 변동과 IT 비용 부담으로 기업 클라우드 운영 비용 예측 및 관리에 대한 관심이 높아지고 있다. 3사는 일본 기업이 업무별 성능과 운영 요건, 비용 효율 등을 고려해 네이버클라우드를 새로운 선택지로 검토하고 도입부터 운영까지 지원받을 수 있는 환경을 마련할 계획이다.클루커스는 다양한 기업을 ",
+          "published": "2026-12-22T00:55:59+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42QWNnZGtua1FQd0lCQUxyNVpTQjZIQTdyOTRKUjR6VkxjT3RKRm9TWkRsNFB3OVZHYVhfWjBVaTluQS1lN2VEb0l5dFZfdzNWYXdLT05vbExxclVMVUJMNm83VzJfTjFwdGc?oc=5",
+          "summary": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-21T03:13:22+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
         }
       ]
+    },
+    "mirae_asset": {
+      "display_name": "미래에셋",
+      "count": 0,
+      "articles": []
     }
   }
 }
