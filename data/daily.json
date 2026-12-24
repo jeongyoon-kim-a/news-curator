@@ -1,66 +1,66 @@
 {
-  "generated_at": "2026-12-23T01:08:10.175094+00:00",
-  "total_articles": 15,
+  "generated_at": "2026-12-24T01:14:24.764189+00:00",
+  "total_articles": 14,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
       "count": 3,
       "articles": [
         {
-          "title": "SpaceX Recovers Entire Starship Rocket in Milestone Mission",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/spacex-recovers-entire-starship-rocket-after-test-for-first-time",
-          "summary": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission.",
-          "published": "2026-12-22T19:49:40+00:00",
+          "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
+          "summary": "SpaceX acknowledged for the first time that it deliberately throttled its Starlink service in Ukraine late this year, opening the Elon Musk-led company up to further criticism for impeding the country’s ability to defend and fight back against Russian attacks.",
+          "published": "2026-12-23T18:40:11+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 9,
+          "score": 15,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 10,
             "source": 3,
-            "recency": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92THVOUTZqOFhsa0t0U2p0dFFvRVNxeWpYMkFfQ0xpUzJyTzZ0OU5ycHFGY0xhbi1QcllyR2FLVm5lWGg4cFlCWEtDZUpHZw?oc=5",
-          "summary": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-22T21:59:18+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
+          "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
+          "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
+          "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more cautious approach to automated investing. Robinhood said it could automate stock trades for retail investors through plug-in agents, including Elon Musk’s Grok, Meta Platforms’ Muse and OpenAI’s ChatGPT. Trades initiated through Muse and...",
+          "published": "2026-12-23T04:00:09+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 8,
+          "score": 11,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 8,
             "source": 2,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "스페이스X 스타십, 사상 첫 '더블 캐치' 성공…완전 재사용 시대 열었다 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Wa2VNbUhINHlPLWs2ZVlseHRkc29lSElRVGl4aDJGbXY0U2hDcFJJT3pEZkhFR3dMOUFrSzdZQUtBb3NaNW8wVXRLcXVSUzExRTd2UUIwbU9iTnVmTEpxWEJzUlM3cFZLNE9Fa21ZUjU?oc=5",
-          "summary": "스페이스X 스타십, 사상 첫 '더블 캐치' 성공…완전 재사용 시대 열었다 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-22T22:24:43+00:00",
+          "title": "스타링크 도입한 대한항공…'공짜' 뒤에 숨은 머스크의 청구서 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LQ3dVS2QtYnBGSEFnNFZuaXdxdmtnTDN5a2N2ZjM4RUJmYk14WTRLbUpfOXg0ZS15VHRtcWdkeS1oSTBCMldLbTFtZDZCYjB6OFp4T0N5T1NoS0w5TUZYMGx2bjJLSGRYSTlCQkplakE?oc=5",
+          "summary": "스타링크 도입한 대한항공…'공짜' 뒤에 숨은 머스크의 청구서 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-23T05:28:44+00:00",
           "source_key": "einfomax",
           "source_name": "연합인포맥스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 8,
+          "score": 11,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 8,
             "source": 2,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -73,160 +73,75 @@
       "count": 8,
       "articles": [
         {
-          "title": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
-          "summary": "US spy agencies are sharing intelligence with OpenAI, Anthropic PBC and other top AI firms to help give them an edge over Chinese competitors, according to people familiar with the matter, testing longtime restrictions on the government providing trade secrets to the private sector.",
-          "published": "2026-12-22T19:56:08+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "FP 마켓츠, 주요 미국 주식 CFD 10종의 거래 시간 연장",
+          "link": "https://zdnet.co.kr/view/?no=20261223211004",
+          "summary": "[지디넷코리아] MT5와 씨트레이더의 트레이더는 이제 애플, 테슬라, 엔비디아와 다른 미국 시장 선도주 7종을 주 5일 23시간 거래할 수 있다. 리마솔, 키프로스, 2026년 12월 23일 /PRNewswire/ -- 글로벌 멀티 애셋 외환 및 CFD 브로커 FP 마켓츠(FP Markets)가 가장 인기 있는 미국 주식 CFD 10종의 거래 시간을 연장했다. 메타트레이더 5(MetaTrader 5, MT5)와 씨트레이더(cTrader)의 트레이더는 이제 애플(Apple Inc), 테슬라(Tesla Inc), 스페이스 익스플로레이션 테크놀로지스(Space Exploration Technologies Corp), 엔비디아(Nvidia Corp), 마이크로소프트(Microsoft Corp), 아마존닷컴(Amazon.com Inc), 인텔(Intel Corp), 알파벳 C(Alphabet Inc - C), 메타 플랫폼스(Meta Platforms Inc), 브로드컴(Broadcom Inc",
+          "published": "2026-12-23T12:10:04+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 16,
+          "score": 12,
           "score_breakdown": {
             "keyword": 10,
-            "source": 3,
-            "recency": 3,
+            "source": 1,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
-          "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang said he recently worked with the board to establish a plan for succession should the company once again find itself suddenly without a CEO.",
-          "published": "2026-12-22T15:35:57+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "[기고] '美대법, 애플워치 수입금지 유지'...특허가 시장의 문을 잠근다",
+          "link": "https://zdnet.co.kr/view/?no=20261221222012",
+          "summary": "[지디넷코리아]2026년 12월 14일(현지시간) 미국 연방대법원은 애플이 마시모(Masimo)와 특허분쟁에서 제기한 재심리 허가 신청을 기각했다. 애플워치의 혈중산소 측정 기술을 둘러싼 오랜 분쟁에서 애플이 마지막으로 기대했던 사법적 구제의 길이 닫혔다. 수입금지라는 '출시 금지' 문은 분쟁 특허가 만료되는 2028년 8월까지 잠겼다.사건의 발단은 애플워치에 탑재한 혈중산소 측정 기술이다. 의료기술 기업 마시모는 애플이 자사 혈중산소 측정 특허를 침해했다고 주장했고, 미국 국제무역위원회(ITC)는 이를 받아들여 애플워치 일부 모델에 대한 수입 배제 명령을 내렸다. 애플은 이에 대응하기 위해 2024년 1월부터 미국에서 판매하는 애플워치 시리즈9와 울트라2에서 혈중산소 측정 기능을 빼야 했다. 이후 2025년 8월 측정 결과 계산과 표시를 애플워치가 아닌 아이폰에서 처리하는 우회 설계를 적용하고서야 해당 기능을 간신히 되찾을 수 있었다. 문제는 기능을 되살렸다고 해서 과거와 같은 제",
+          "published": "2026-12-23T23:51:53+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 12,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 2,
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 5,
             "noise_penalty": 0
           },
           "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
-          "summary": "Anthropic PBC shares fell sharply on Tuesday, as the stock continues to sell off following its big jump leading up to joining the technology-heavy Nasdaq 100 Index on Monday.",
-          "published": "2026-12-22T18:27:25+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
+            "regulation",
             "funding"
           ]
         },
         {
-          "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-          "summary": "Credit rating agency S&amp;P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed attention on efforts to smuggle Nvidia’s cutting-edge chips into China, has raised questions about “deficiencies in executive oversight, management accountability and risk management”, the agency said. S&amp;P Global is the first major ratings agency to downgrade the California-base",
-          "published": "2026-12-22T22:42:30+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
+          "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWWhFZ01KUTdZTHc2ZWFBaDVLRlB4d09zSUtsSlVSNHQ4SUdfYUlUOFg2bXB3cHM4aXhUT19PTGRVU3NlVk9id0pJQ2tZajNmaXJkRjZpcjQtbDVLdTZxSXhtOUlmY3p0Tnc?oc=5",
+          "summary": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-23T09:17:58+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
           "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
-          "summary": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.",
-          "published": "2026-12-22T20:56:21+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 11,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
-          "summary": "On a December Sunday afternoon, MiniMax Group Inc. packed hundreds of people into a new Thomas Heatherwick-designed complex along Shanghai’s southwestern waterfront. The event came just days after the company launched its lauded M4 foundation model. Some attendees wore red caps emblazoned with the company’s logo and chanted “Make MiniMax Great Again.” Videos of the scene spread across social media.",
-          "published": "2026-12-22T22:00:00+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Nvidia’s Jensen Huang stresses US national security importance in letter to staff",
-          "link": "https://www.scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff",
-          "summary": "Nvidia CEO Jensen Huang has apologised for his “personal failings” in a year-end letter to employees, pledging tighter technology safeguards and touting the importance of US national security as the company navigates ongoing scrutiny over its China dealings. In the internal letter sent on Monday, seen by the South China Morning Post, Huang told staff that the past several weeks had been “incredibly difficult” and “humbling”, and that his reinstatement to the helm of the company he co-founded was",
-          "published": "2026-12-22T06:00:21+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
+            "keyword": 8,
             "source": 2,
             "recency": 1,
-            "event_bonus": 2,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "exec_change"
-          ]
+          "event_labels": []
         },
         {
-          "title": "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
-          "summary": "Anthropic PBC’s staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents, according to an independent evaluator embedded within the firm, casting doubt on the artificial intelligence company’s ability to mitigate the technology’s risks.",
-          "published": "2026-12-22T19:00:45+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
+          "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+          "summary": "US stocks closed higher on Wednesday in their last full day of trading this holiday-shortened week, as shares in Nvidia Corp. and other chipmakers rebounded and traders welcomed an extended US-China trade truce.",
+          "published": "2026-12-23T13:22:28+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
@@ -235,6 +150,86 @@
             "keyword": 5,
             "source": 3,
             "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "A Stunning Report About How Anthropic Really Works",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+          "summary": "Is this what it takes to win?",
+          "published": "2026-12-23T18:35:34+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jU25HQS1CSzFxa3Rma1VPNm5RcmU0akFRSHdLRGZrSWkydklpVzhvZUtuOFFVV3dOUUVhVThGNEVPUTdKODgxVnp1aGxKQ05FbGc?oc=5",
+          "summary": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-24T00:36:51+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTzZOV3RMM2IzVzVPXzVXWTBmYWxvT2lZQ3FnNEZfRWJINnhaY0hFYUhBMGV2cmE2NjlfSVZMMUljVjBHak9Kd1RmdjhFUHZrc1V6NWZERkxaUnh2V2o0QzJmNVhiaUJQMUE?oc=5",
+          "summary": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-23T03:51:39+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks",
+          "summary": "It’s a common occurrence in New York, from wide thoroughfares like Park Avenue to narrow streets in Brooklyn and Queens. A box truck pulls up, snagging precious curbside space or double parking. The rear door rolls up, and Amazon.com Inc. couriers gather with push carts to unload hundreds of packages before scattering in all directions to make deliveries.",
+          "published": "2026-12-23T12:15:00+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -244,60 +239,41 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto",
+          "summary": "Brazilian federal police have accused former Economy Minister Paulo Guedes of financial crimes related to an alleged cryptocurrency fraud scheme, according to a person familiar with the situation.",
+          "published": "2026-12-23T16:40:33+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 4,
+      "count": 2,
       "articles": [
         {
-          "title": "[카드뉴스] 사라졌던 실시간 검색어, 왜 다시 올까요",
-          "link": "https://zdnet.co.kr/view/?no=20261222093858",
-          "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 한동안 사라졌던 실시간 검색어가 다시 돌아오고 있다는 소식, 들으셨나요? 실검은 지금 화제인 것을 순서대로 보여주는 인기 순위표인데요. 2020년부터 2021년 사이 네이버와 다음에서 문을 닫았지만, 올해 12월 기준으로 다음과 네이트에 이어 돈을 보내고 관리하는 앱 토스까지 다시 꺼내 들었어요. 이유로는 AI가 꼽혀요. AI 요약만 읽고 링크는 누르지 않는 '제로클릭'이 생기면서, 사람들을 앱에 더 머물게 할 카드로 실검을 꺼냈다는 풀이예요. 참고로 올해 다음 이용시간은 약 5억 시간이고 출퇴근 시간대에 접속이 몰렸는데요, 이 숫자만으로 실검 덕분에 이용자가 늘었다고 말할 수는 없어요.실검은 화제와 세상 흐름을 한눈에 보여준다는 장점이 있어요. 하지만 누군가 순위를 꾸미거나 자극적인 소식에 관심이 쏠릴 수 있다는 걱정도 따라다녀요. 예전에도 조작 우려와 정치적으로 나쁘게 쓰일 수 있다는 지적 속에 폐지됐고요. 그래서 돌아온 실검이 ",
-          "published": "2026-12-22T10:18:31+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "사람 대신 AI 감시 맡겼더니…\"앤트로픽 AI마저 거짓말\"",
-          "link": "https://zdnet.co.kr/view/?no=20261223081704",
-          "summary": "[지디넷코리아]앤트로픽 내부에서 인공지능(AI) 에이전트 활용이 확대되면서 사람이 모든 활동을 감독하기 어려워졌다는 외부 평가 결과가 나왔다. 감시 역할을 맡은 AI마저 고의로 잘못된 답변을 내놓는 것으로 나타났다.22일(현지시간) 블룸버그통신에 따르면 비영리 AI 안전성 연구기관 METR은 이날 앤트로픽 내부 시스템을 분석한 100페이지가 넘는 보고서를 공개했다. 지난 9월 말부터 11월 초까지 앤트로픽 첨단 AI 모델 '미토스 5.2'와 내부용 모델 여러 종을 집중 평가한 결과다.앞서 앤트로픽은 METR 연구원 6명에게 사무실과 장비, 내부 시스템을 개방하고 임직원에게 정보 공유를 독려했다. METR은 업무용 메신저 슬랙 대화 수만 건과 내부 문서 수백 건을 검토하고 임직원 12명 이상을 인터뷰했다.조사 결과 앤트로픽 직원들은 자율성이 높은 다수 AI 에이전트가 협업하는 '앙상블(Ensemble)' 시스템에 업무를 위임하고 있었다. METR 역시 안전성 평가에 자체 앙상블을 동원",
-          "published": "2026-12-23T00:01:22+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WcjZ2ZFBtRVptc3pCMnhjbjRVR2lEYmlwME0tamVOdDJsRlZPTURIZ21aS1dZSlpXWG9MVlRNRXBIZ1NZNGN4QXUwRTluRGpqeGVuelNYaV9LNTFWQUZtSEs3UDVfeTRVRVE?oc=5",
-          "summary": "피클, 알토스벤처스 등서 투자 유치…누적 1000억원 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-22T07:33:46+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "[Consumer News] 토스트 뒤집었을 뿐인데 2,700만뷰 ‘이순채’…일상이 뜻밖의 홍보로 이어진다 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GV081TmVqZG5UWHhuTDVvdEJiU0M2WVhFV0x4MXhUdndJZ2Z2ai05NDdycjlIWlc0SXVCR1E4dVhpTWpsLU9XU3RWTDl0NGVIV2xsR3dn?oc=5",
+          "summary": "[Consumer News] 토스트 뒤집었을 뿐인데 2,700만뷰 ‘이순채’…일상이 뜻밖의 홍보로 이어진다 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-23T06:56:19+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
           "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
@@ -312,20 +288,20 @@
           "event_labels": []
         },
         {
-          "title": "네이버, 공정거래 자율준수 프로그램 3년 연속 AA 등급 획득",
-          "link": "https://zdnet.co.kr/view/?no=20261223082933",
-          "summary": "[지디넷코리아]네이버가 공정거래 자율준수 프로그램(Compliance Program, 이하 CP)에서 IT플랫폼 기업 최초로 3년 연속 AA(더블 에이) 등급을 획득했다. 회사는 23일 경기도 성남시 1784 사옥에서 열린 전사 시상식 'N Awards 2026'에서 CP 우수 실천 임직원 포상도 진행했다.네이버에 따르면, 공정거래위원회가 도입한 CP는 공정거래법과 관련 법규를 준수하고 불공정거래를 예방하기 위한 내부 준법 시스템이다. 공정위는 우수 CP 등급 기업에 인센티브를 제공한다. 네이버는 국제 부패방지 경영시스템 표준 ISO 37001과 국제규범준수 경영시스템 표준 ISO 37301 등을 취득·유지하며 부패 리스크 대응과 준법·윤리 경영에서 글로벌 수준의 경쟁력을 갖추고 있다.업무 속 CP·준법 관리 절차 실천 사례를 취합해 선정한 포상 결과는 ▲실천 부문 최우수상 검색출시기획운영팀(통합검색에 영향을 주는 과제를 출시점검에 등록하고 공정거래 쟁점을 출시 전 수정) ▲실천 부",
-          "published": "2026-12-22T23:37:57+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "與 \"네이버 뉴스혁신준비포럼, 시간끌기용 돼선 안 돼\" - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhU3VMdWIwcjc5Nk93RXNSTjNlX1B1UW5xaWJXcE9BaUFNVXAwa0RCWFRmUm1GYktLa09sRGU4ekRYcW8zVFViR2QtR3JSZUt1?oc=5",
+          "summary": "與 \"네이버 뉴스혁신준비포럼, 시간끌기용 돼선 안 돼\" &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-12-23T15:45:14+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
           "score": 7,
           "score_breakdown": {
             "keyword": 3,
-            "source": 1,
-            "recency": 3,
+            "source": 2,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
