@@ -1,64 +1,44 @@
 {
-  "generated_at": "2026-12-24T01:14:24.764189+00:00",
-  "total_articles": 14,
+  "generated_at": "2026-12-25T01:08:48.218015+00:00",
+  "total_articles": 13,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 3,
+      "count": 2,
       "articles": [
         {
-          "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
-          "summary": "SpaceX acknowledged for the first time that it deliberately throttled its Starlink service in Ukraine late this year, opening the Elon Musk-led company up to further criticism for impeding the country’s ability to defend and fight back against Russian attacks.",
-          "published": "2026-12-23T18:40:11+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "스페이스X, 우크라이나 사용제한 인정...드론전투 활용에 제동",
+          "link": "https://zdnet.co.kr/view/?no=20261225070219",
+          "summary": "[지디넷코리아]스페이스X가 우크라이나에서 위성통신 서비스 스타링크가 군사용 드론에 활용되는 것을 막기 위해 단말기 이동속도에 따라 통신 이용을 제한했다고 인정했다.23일(현지시간) 로이터통신에 따르면 스페이스X는 지난 10월 우크라이나에서 스타링크가 허가되지 않은 드론 전투에 활용되는 정황을 확인하고 이용 제한 조치를 시행했다. 스페이스X가 제한한 것은 인터넷 데이터 전송속도가 아니라 고속으로 비행하는 드론의 위성통신 이용을 차단하기 위한 단말기 이동속도다. 회사 측은 “오용을 방지하기 위해 우크라이나 내 스타링크 기반 통신의 기본 속도 제한을 우크라이나 도로 최고 제한속도인 시속 80마일(약 128㎞)로 설정했다”고 설명했다. 기존에 시속 35마일(약 56㎞)로 제한됐던 민간 서비스에도 일부 조정을 가했다.스타링크는 2022년 러시아의 우크라이나 전면 침공 이후 우크라이나군의 주요 통신 인프라로 자리 잡았고, 러시아의 전파 방해에 대응하면서 드론을 원격 조종하는 수단으로도 쓰였다.",
+          "published": "2026-12-24T22:15:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 15,
+          "score": 10,
           "score_breakdown": {
-            "keyword": 10,
-            "source": 3,
-            "recency": 2,
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
-          "link": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
-          "summary": "US retail brokerage Robinhood has opened its platform to artificial intelligence agents that can trade stocks and other investments on behalf of clients, marking a deeper adoption of the cutting-edge technology in financial markets in contrast to China’s more cautious approach to automated investing. Robinhood said it could automate stock trades for retail investors through plug-in agents, including Elon Musk’s Grok, Meta Platforms’ Muse and OpenAI’s ChatGPT. Trades initiated through Muse and...",
-          "published": "2026-12-23T04:00:09+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
+          "title": "머스크의 통큰 베팅 … 엔비디아 칩 334조원 산다 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUdkpJeGRNekU5QVJDcGZzX3N6blRwaVRqanE4V282Y2p6MU1qdlZ3YU95eUpDY3JyNXJfRTVyMERNM0pxcmViUkhnODFVZw?oc=5",
+          "summary": "머스크의 통큰 베팅 … 엔비디아 칩 334조원 산다 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-24T08:42:22+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 11,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 8,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "스타링크 도입한 대한항공…'공짜' 뒤에 숨은 머스크의 청구서 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LQ3dVS2QtYnBGSEFnNFZuaXdxdmtnTDN5a2N2ZjM4RUJmYk14WTRLbUpfOXg0ZS15VHRtcWdkeS1oSTBCMldLbTFtZDZCYjB6OFp4T0N5T1NoS0w5TUZYMGx2bjJLSGRYSTlCQkplakE?oc=5",
-          "summary": "스타링크 도입한 대한항공…'공짜' 뒤에 숨은 머스크의 청구서 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-23T05:28:44+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 8,
+            "keyword": 5,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -73,113 +53,32 @@
       "count": 8,
       "articles": [
         {
-          "title": "FP 마켓츠, 주요 미국 주식 CFD 10종의 거래 시간 연장",
-          "link": "https://zdnet.co.kr/view/?no=20261223211004",
-          "summary": "[지디넷코리아] MT5와 씨트레이더의 트레이더는 이제 애플, 테슬라, 엔비디아와 다른 미국 시장 선도주 7종을 주 5일 23시간 거래할 수 있다. 리마솔, 키프로스, 2026년 12월 23일 /PRNewswire/ -- 글로벌 멀티 애셋 외환 및 CFD 브로커 FP 마켓츠(FP Markets)가 가장 인기 있는 미국 주식 CFD 10종의 거래 시간을 연장했다. 메타트레이더 5(MetaTrader 5, MT5)와 씨트레이더(cTrader)의 트레이더는 이제 애플(Apple Inc), 테슬라(Tesla Inc), 스페이스 익스플로레이션 테크놀로지스(Space Exploration Technologies Corp), 엔비디아(Nvidia Corp), 마이크로소프트(Microsoft Corp), 아마존닷컴(Amazon.com Inc), 인텔(Intel Corp), 알파벳 C(Alphabet Inc - C), 메타 플랫폼스(Meta Platforms Inc), 브로드컴(Broadcom Inc",
-          "published": "2026-12-23T12:10:04+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+          "summary": "The Alphabet company is looking for sales growth while AI threatens its advertising business",
+          "published": "2026-12-24T12:02:01+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 12,
           "score_breakdown": {
-            "keyword": 10,
-            "source": 1,
+            "keyword": 6,
+            "source": 3,
             "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "[기고] '美대법, 애플워치 수입금지 유지'...특허가 시장의 문을 잠근다",
-          "link": "https://zdnet.co.kr/view/?no=20261221222012",
-          "summary": "[지디넷코리아]2026년 12월 14일(현지시간) 미국 연방대법원은 애플이 마시모(Masimo)와 특허분쟁에서 제기한 재심리 허가 신청을 기각했다. 애플워치의 혈중산소 측정 기술을 둘러싼 오랜 분쟁에서 애플이 마지막으로 기대했던 사법적 구제의 길이 닫혔다. 수입금지라는 '출시 금지' 문은 분쟁 특허가 만료되는 2028년 8월까지 잠겼다.사건의 발단은 애플워치에 탑재한 혈중산소 측정 기술이다. 의료기술 기업 마시모는 애플이 자사 혈중산소 측정 특허를 침해했다고 주장했고, 미국 국제무역위원회(ITC)는 이를 받아들여 애플워치 일부 모델에 대한 수입 배제 명령을 내렸다. 애플은 이에 대응하기 위해 2024년 1월부터 미국에서 판매하는 애플워치 시리즈9와 울트라2에서 혈중산소 측정 기능을 빼야 했다. 이후 2025년 8월 측정 결과 계산과 표시를 애플워치가 아닌 아이폰에서 처리하는 우회 설계를 적용하고서야 해당 기능을 간신히 되찾을 수 있었다. 문제는 기능을 되살렸다고 해서 과거와 같은 제",
-          "published": "2026-12-23T23:51:53+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 5,
+            "event_bonus": 2,
             "noise_penalty": 0
           },
           "event_labels": [
-            "regulation",
-            "funding"
+            "earnings"
           ]
         },
         {
-          "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RWWhFZ01KUTdZTHc2ZWFBaDVLRlB4d09zSUtsSlVSNHQ4SUdfYUlUOFg2bXB3cHM4aXhUT19PTGRVU3NlVk9id0pJQ2tZajNmaXJkRjZpcjQtbDVLdTZxSXhtOUlmY3p0Tnc?oc=5",
-          "summary": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-23T09:17:58+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-          "summary": "US stocks closed higher on Wednesday in their last full day of trading this holiday-shortened week, as shares in Nvidia Corp. and other chipmakers rebounded and traders welcomed an extended US-China trade truce.",
-          "published": "2026-12-23T13:22:28+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "A Stunning Report About How Anthropic Really Works",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-          "summary": "Is this what it takes to win?",
-          "published": "2026-12-23T18:35:34+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jU25HQS1CSzFxa3Rma1VPNm5RcmU0akFRSHdLRGZrSWkydklpVzhvZUtuOFFVV3dOUUVhVThGNEVPUTdKODgxVnp1aGxKQ05FbGc?oc=5",
-          "summary": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-24T00:36:51+00:00",
+          "title": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbEllZ3EtdE1fa1JGZEQyd283MUdqZTJqM2lMczZ4UU1yRWp4V2RoQXFkTUJ4dTZNNjJVeWcxeUpvaFAtYml2UElMMkJyLWRNenc?oc=5",
+          "summary": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로 &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-12-24T21:24:54+00:00",
           "source_key": "mk_economy",
           "source_name": "매일경제",
           "source_weight": 2,
@@ -196,10 +95,72 @@
           "event_labels": []
         },
         {
-          "title": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTzZOV3RMM2IzVzVPXzVXWTBmYWxvT2lZQ3FnNEZfRWJINnhaY0hFYUhBMGV2cmE2NjlfSVZMMUljVjBHak9Kd1RmdjhFUHZrc1V6NWZERkxaUnh2V2o0QzJmNVhiaUJQMUE?oc=5",
-          "summary": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-23T03:51:39+00:00",
+          "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
+          "link": "https://zdnet.co.kr/view/?no=20261225072141",
+          "summary": "[지디넷코리아]일반 안경과 구분하기 어렵고 상대방이 촬영 사실을 알아채기도 쉽지 않다는 이유로 네덜란드에서 메타의 AI 스마트글래스 판매가 금지됐다.24일(현지시간) 엔가젯에 따르면 네덜란드 암스테르담 지방법원은 메타의 스마트안경이 광범위한 불법 촬영을 가능하게 해 사생활에 심각한 위협을 초래한다며 자국 내 판매를 즉각 중단하라는 가처분 결정을 내렸다. 네덜란드 거주자가 촬영된 영상의 처리와 AI 모델 학습 활용도 금지했다. 메타가 결정을 이행하지 않으면 내년 1월18일부터 하루 10만 유로(약 1억 4300만원), 최대 1000만유로의 이행강제금을 부과하기로 했다.소송은 네덜란드 소비자협회와 디지털 권리 보호단체 오프리미츠, 파이어월이 메타와 안경 제조사 룩소티카 등을 상대로 제기했다.재판부가 문제 삼은 것은 AI글래스의 디자인과 촬영 사실을 알리는 LED 표시등이다. 일반 안경과 외관상 차이가 크지 않은 데다 영상을 촬영할 때 켜지는 표시등만으로는 상대방이 촬영 사실을 인지하기에",
+          "published": "2026-12-24T22:45:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+          "summary": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
+          "published": "2026-12-24T03:12:34+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+          "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
+          "published": "2026-12-24T04:43:27+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nbVBVUDREM0k1ODBxNnhMWHZNMVVLZVlMS2dXN1l2LU55THZHS1Y3RWZmcU0xV3E2QzJLbHhHY01QTG9hZ3BreFp6VFJqb3Nzd2YxVklBQVAtMTI2MDRGRjExYmhWTW94Mmc?oc=5",
+          "summary": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-24T05:52:01+00:00",
           "source_key": "aitimes",
           "source_name": "AI타임스",
           "source_weight": 2,
@@ -216,19 +177,39 @@
           "event_labels": []
         },
         {
-          "title": "Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks",
-          "summary": "It’s a common occurrence in New York, from wide thoroughfares like Park Avenue to narrow streets in Brooklyn and Queens. A box truck pulls up, snagging precious curbside space or double parking. The rear door rolls up, and Amazon.com Inc. couriers gather with push carts to unload hundreds of packages before scattering in all directions to make deliveries.",
-          "published": "2026-12-23T12:15:00+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
+          "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+          "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had seen an increasing volume of “large-scale, intensive” scraping attempts from Anthropic crawlers targeting Chinese-language podcasts made by local content creators and hosted on its...",
+          "published": "2026-12-24T07:00:17+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 7,
+          "score": 8,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+          "published": "2026-12-24T10:00:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
             "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -239,69 +220,50 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 1,
-      "articles": [
-        {
-          "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto",
-          "summary": "Brazilian federal police have accused former Economy Minister Paulo Guedes of financial crimes related to an alleged cryptocurrency fraud scheme, according to a person familiar with the situation.",
-          "published": "2026-12-23T16:40:33+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
       "count": 2,
       "articles": [
         {
-          "title": "[Consumer News] 토스트 뒤집었을 뿐인데 2,700만뷰 ‘이순채’…일상이 뜻밖의 홍보로 이어진다 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GV081TmVqZG5UWHhuTDVvdEJiU0M2WVhFV0x4MXhUdndJZ2Z2ai05NDdycjlIWlc0SXVCR1E4dVhpTWpsLU9XU3RWTDl0NGVIV2xsR3dn?oc=5",
-          "summary": "[Consumer News] 토스트 뒤집었을 뿐인데 2,700만뷰 ‘이순채’…일상이 뜻밖의 홍보로 이어진다 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-23T06:56:19+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "與 \"네이버 뉴스혁신준비포럼, 시간끌기용 돼선 안 돼\" - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhU3VMdWIwcjc5Nk93RXNSTjNlX1B1UW5xaWJXcE9BaUFNVXAwa0RCWFRmUm1GYktLa09sRGU4ekRYcW8zVFViR2QtR3JSZUt1?oc=5",
-          "summary": "與 \"네이버 뉴스혁신준비포럼, 시간끌기용 돼선 안 돼\" &nbsp;&nbsp; 매일경제 마켓",
-          "published": "2026-12-23T15:45:14+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
+          "title": "에이티즈, 멜론 청취자 1년 새 3배 늘었다…올해 7582만회 재생",
+          "link": "https://zdnet.co.kr/view/?no=20261224192452",
+          "summary": "[지디넷코리아]그룹 에이티즈(ATEEZ)의 올해 멜론 청취자 수가 지난해보다 3배 늘어난 것으로 나타났다. 한 해 동안 국내 앨범 3장을 발매하며 활동을 이어간 가운데 신곡 흥행과 기존 발매곡의 꾸준한 인기가 청취자 확대를 이끌었다.카카오엔터테인먼트는 음악 플랫폼 멜론의 '2026 연말결산' 캠페인을 통해 에이티즈의 올해 음원 성과를 공개했다고 24일 밝혔다.에이티즈의 올해 멜론 누적 스트리밍 횟수는 7582만회 이상으로 지난해(2814만회 이상)의 2.6배를 넘어섰다. 연간 누적 청취자 수도 지난해 56만명 이상에서 올해 171만명 이상으로 증가했다.올해 가장 많이 재생된 에이티즈의 곡은 미니 14집 'GOLDEN HOUR : Part.5'의 타이틀곡 'BAD'였다. 149만명 이상의 이용자가 3103만회 이상 청취했으며 멜론 TOP100 일간차트에서 최고 7위를 기록했다.에이티즈는 올해 2월 미니 13집을 시작으로 11월 미니 15집까지 'GOLDEN HOUR' 시리즈 앨범 3장",
+          "published": "2026-12-24T10:31:01+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
           "score": 7,
           "score_breakdown": {
             "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "funding"
+          ]
+        },
+        {
+          "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHeEk1SFFoekw3UElibHhJZmFaMjlkaDZuT2tUd0w4SWtJRkRQOTR4azQxSHMwRDB5ZlZ3b3BGLUtmTU4ySWYydXZhdTg5cWFYTWFaWjE2blV0a2QtUzhYNG1kYzhmMUJCa1E?oc=5",
+          "summary": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-24T02:20:08+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
             "source": 2,
-            "recency": 2,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -311,8 +273,29 @@
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTFhnajNSV1pvYWZ1WTRhNHEyRlNWaXJoYU5GYk1UdUhXWTFCVGhSQW95V0c1MEU1LVJKclZ5eUxwZHl1NzR1WkFOanZENmhfUnRPZ01uaFBHUTQtSGI2Rk1xWHdKYTZ6OF82S2IyMTU?oc=5",
+          "summary": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-24T09:23:40+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "mirae_asset",
+          "category_display": "미래에셋",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     }
   }
 }
