@@ -1,186 +1,66 @@
 {
-  "generated_at": "2026-12-25T01:08:48.218015+00:00",
-  "total_articles": 13,
+  "generated_at": "2026-12-26T00:58:37.621606+00:00",
+  "total_articles": 10,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 2,
-      "articles": [
-        {
-          "title": "스페이스X, 우크라이나 사용제한 인정...드론전투 활용에 제동",
-          "link": "https://zdnet.co.kr/view/?no=20261225070219",
-          "summary": "[지디넷코리아]스페이스X가 우크라이나에서 위성통신 서비스 스타링크가 군사용 드론에 활용되는 것을 막기 위해 단말기 이동속도에 따라 통신 이용을 제한했다고 인정했다.23일(현지시간) 로이터통신에 따르면 스페이스X는 지난 10월 우크라이나에서 스타링크가 허가되지 않은 드론 전투에 활용되는 정황을 확인하고 이용 제한 조치를 시행했다. 스페이스X가 제한한 것은 인터넷 데이터 전송속도가 아니라 고속으로 비행하는 드론의 위성통신 이용을 차단하기 위한 단말기 이동속도다. 회사 측은 “오용을 방지하기 위해 우크라이나 내 스타링크 기반 통신의 기본 속도 제한을 우크라이나 도로 최고 제한속도인 시속 80마일(약 128㎞)로 설정했다”고 설명했다. 기존에 시속 35마일(약 56㎞)로 제한됐던 민간 서비스에도 일부 조정을 가했다.스타링크는 2022년 러시아의 우크라이나 전면 침공 이후 우크라이나군의 주요 통신 인프라로 자리 잡았고, 러시아의 전파 방해에 대응하면서 드론을 원격 조종하는 수단으로도 쓰였다.",
-          "published": "2026-12-24T22:15:01+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "머스크의 통큰 베팅 … 엔비디아 칩 334조원 산다 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUdkpJeGRNekU5QVJDcGZzX3N6blRwaVRqanE4V282Y2p6MU1qdlZ3YU95eUpDY3JyNXJfRTVyMERNM0pxcmViUkhnODFVZw?oc=5",
-          "summary": "머스크의 통큰 베팅 … 엔비디아 칩 334조원 산다 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-24T08:42:22+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "bigtech": {
       "display_name": "빅테크",
       "count": 8,
       "articles": [
         {
-          "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
-          "summary": "The Alphabet company is looking for sales growth while AI threatens its advertising business",
-          "published": "2026-12-24T12:02:01+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "earnings"
-          ]
-        },
-        {
-          "title": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbEllZ3EtdE1fa1JGZEQyd283MUdqZTJqM2lMczZ4UU1yRWp4V2RoQXFkTUJ4dTZNNjJVeWcxeUpvaFAtYml2UElMMkJyLWRNenc?oc=5",
-          "summary": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로 &nbsp;&nbsp; 매일경제 마켓",
-          "published": "2026-12-24T21:24:54+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
-          "link": "https://zdnet.co.kr/view/?no=20261225072141",
-          "summary": "[지디넷코리아]일반 안경과 구분하기 어렵고 상대방이 촬영 사실을 알아채기도 쉽지 않다는 이유로 네덜란드에서 메타의 AI 스마트글래스 판매가 금지됐다.24일(현지시간) 엔가젯에 따르면 네덜란드 암스테르담 지방법원은 메타의 스마트안경이 광범위한 불법 촬영을 가능하게 해 사생활에 심각한 위협을 초래한다며 자국 내 판매를 즉각 중단하라는 가처분 결정을 내렸다. 네덜란드 거주자가 촬영된 영상의 처리와 AI 모델 학습 활용도 금지했다. 메타가 결정을 이행하지 않으면 내년 1월18일부터 하루 10만 유로(약 1억 4300만원), 최대 1000만유로의 이행강제금을 부과하기로 했다.소송은 네덜란드 소비자협회와 디지털 권리 보호단체 오프리미츠, 파이어월이 메타와 안경 제조사 룩소티카 등을 상대로 제기했다.재판부가 문제 삼은 것은 AI글래스의 디자인과 촬영 사실을 알리는 LED 표시등이다. 일반 안경과 외관상 차이가 크지 않은 데다 영상을 촬영할 때 켜지는 표시등만으로는 상대방이 촬영 사실을 인지하기에",
-          "published": "2026-12-24T22:45:01+00:00",
+          "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+          "link": "https://zdnet.co.kr/view/?no=20261225180934",
+          "summary": "[지디넷코리아]삼성전자가 새해 SK하이닉스를 제치고 고대역폭메모리(HBM) 매출 1위를 차지할 것이란 전망이 나왔다. 며칠 전에는 삼성전자가 새해 HBM 출하량 1위에 오를 것이란 전망이 나왔다.시장조사업체 트렌드포스가 24일(현지시간) 제시한 새해 메모리 반도체 업체별 HBM 매출 점유율 예상치는 ▲삼성전자 40% ▲SK하이닉스 32% ▲마이크론 23% 등이다. 2026년과 비교했을 때 삼성전자는 34%에서 40%로 상승하고, SK하이닉스는 45%에서 32%로 하락하며, 마이크론은 21%에서 23%로 상승할 것으로 전망됐다. 삼성전자 HBM 매출 점유율 확대 배경에 대해 트렌드포스는 \"삼성전자 HBM4(6세대 HBM) 성능이 안정적이고, 새해 엔비디아의 루빈 울트라 플랫폼과 AMD의 MI500 시리즈 생산 확대가 삼성전자의 HBM 공급 확대에 기여할 것\"이라며 \"구글 맞춤형 반도체(ASIC) 프로젝트(텐서처리장치·TPU) 수요가 견조해 삼성전자의 HBM3E(5세대 HBM) 출하량이",
+          "published": "2026-12-25T09:15:03+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 14,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 8,
             "source": 1,
-            "recency": 3,
-            "event_bonus": 3,
+            "recency": 1,
+            "event_bonus": 4,
             "noise_penalty": 0
           },
           "event_labels": [
-            "regulation"
+            "earnings",
+            "funding"
           ]
         },
         {
-          "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
-          "summary": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
-          "published": "2026-12-24T03:12:34+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-          "summary": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.",
-          "published": "2026-12-24T04:43:27+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nbVBVUDREM0k1ODBxNnhMWHZNMVVLZVlMS2dXN1l2LU55THZHS1Y3RWZmcU0xV3E2QzJLbHhHY01QTG9hZ3BreFp6VFJqb3Nzd2YxVklBQVAtMTI2MDRGRjExYmhWTW94Mmc?oc=5",
-          "summary": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-24T05:52:01+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
+          "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+          "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system.",
+          "published": "2026-12-25T05:30:06+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
+          "score": 10,
           "score_breakdown": {
             "keyword": 5,
             "source": 2,
             "recency": 1,
-            "event_bonus": 0,
+            "event_bonus": 2,
             "noise_penalty": 0
           },
-          "event_labels": []
+          "event_labels": [
+            "exec_change"
+          ]
         },
         {
-          "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-          "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-          "summary": "A Chinese audio platform has blocked Anthropic’s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement on Tuesday that it had seen an increasing volume of “large-scale, intensive” scraping attempts from Anthropic crawlers targeting Chinese-language podcasts made by local content creators and hosted on its...",
-          "published": "2026-12-24T07:00:17+00:00",
+          "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
+          "link": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
+          "summary": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech reckoning from China From EVs to robotics, China’s advancement in cutting-edge tech has seen it shake off the West’s long-standing belief in US exceptionalism. 2. With new GPU, Hygon takes on Nvidia in China’s bid to overcome US curbs Chinese chip designer Hygon...",
+          "published": "2026-12-25T03:20:07+00:00",
           "source_key": "scmp_tech",
           "source_name": "SCMP Tech",
           "source_weight": 2,
@@ -197,18 +77,100 @@
           "event_labels": []
         },
         {
-          "title": "AI is giving people an extreme case of future shock",
-          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
-          "published": "2026-12-24T10:00:00+00:00",
-          "source_key": "mit_tech_review",
-          "source_name": "MIT Technology Review",
+          "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+          "link": "https://zdnet.co.kr/view/?no=20261225113221",
+          "summary": "[지디넷코리아]싱가포르 법무장관실(AGC)이 엔비디아 GPU의 중국 우회수출 의혹을 받고 있는 데이터센터 기업 '메가스피드 인터내셔널'을 오는 28일 형사 기소할 예정이다.24일(현지시간) 채널뉴스아시아(CNA) 등 싱가포르 언론에 따르면, 싱가포르 법무장관실은 싱가포르 경찰과 세관의 수사 결과를 토대로 28일 형사 기소를 진행할 예정이다.CNA는 \"메가스피드에 싱가포르의 '범죄수익 몰수법'이 적용될 예정이며 유죄가 인정되면 각 혐의당 최대 100만 싱가포르달러(약 10억 2730만원) 또는 범죄수익의 두 배 중 더 높은 금액이 벌금으로 부과된다\"고 설명했다.다만 싱가포르 당국은 아직 구체적으로 어떤 재산이나 자금이 범죄수익에 해당하는지 공개하지 않았다. 엔비디아 GPU 구매·판매 대금이나 서버 거래 자금이 포함됐는지도 확인되지 않았다. 문제가 된 거래와 자금의 성격은 향후 법원 심리와 수사 과정에서 확인될 전망이다.메가스피드는 엔비디아의 주요 동남아시아 고객사 중 하나다. 최근 2",
+          "published": "2026-12-25T03:21:24+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+          "link": "https://zdnet.co.kr/view/?no=20261225143351",
+          "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간 ",
+          "published": "2026-12-25T09:51:14+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "earnings"
+          ]
+        },
+        {
+          "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44MGJUaTViTTJndktLYXhQTlc4UTZ0bWtHQVVZV212Yi1vaVVtWFJBTHk0RHItdjZScll3ZVNsUkFSaFh1YXpjT1YwakF0cVNqXy1GOExZTXpDSHg4bEFUQ3JQanBBcmZWN0E?oc=5",
+          "summary": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-25T02:47:08+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
           "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 8,
+          "score": 6,
           "score_breakdown": {
-            "keyword": 5,
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mU0toRHVqUVBYcEx5bTB0UlE5WFF0TUFwbEotZnNTcURGM1NuT2I5SFVHa2lscW9YRGl3Z29xdUREVjZOMWQzLUh4cG5ZWmszQVFKX20tczJrMnhJbW0wSlZlQTFsdThsdHc?oc=5",
+          "summary": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-25T06:45:53+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSlJHdW5NWmpyeUt6UkxwcmMzOXNXVmRMeFBRVWVSeVBCWGNnWUlXUUplQkFlZDJ1OFlMcWxNd2JqTS1VeTdlRVJRUXpzR2NiY3Z3UnVBRUR2WXl4TFZzV051QXpYR2g0RXc?oc=5",
+          "summary": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-25T10:04:19+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
             "source": 2,
             "recency": 1,
             "event_bonus": 0,
@@ -228,41 +190,39 @@
       "count": 2,
       "articles": [
         {
-          "title": "에이티즈, 멜론 청취자 1년 새 3배 늘었다…올해 7582만회 재생",
-          "link": "https://zdnet.co.kr/view/?no=20261224192452",
-          "summary": "[지디넷코리아]그룹 에이티즈(ATEEZ)의 올해 멜론 청취자 수가 지난해보다 3배 늘어난 것으로 나타났다. 한 해 동안 국내 앨범 3장을 발매하며 활동을 이어간 가운데 신곡 흥행과 기존 발매곡의 꾸준한 인기가 청취자 확대를 이끌었다.카카오엔터테인먼트는 음악 플랫폼 멜론의 '2026 연말결산' 캠페인을 통해 에이티즈의 올해 음원 성과를 공개했다고 24일 밝혔다.에이티즈의 올해 멜론 누적 스트리밍 횟수는 7582만회 이상으로 지난해(2814만회 이상)의 2.6배를 넘어섰다. 연간 누적 청취자 수도 지난해 56만명 이상에서 올해 171만명 이상으로 증가했다.올해 가장 많이 재생된 에이티즈의 곡은 미니 14집 'GOLDEN HOUR : Part.5'의 타이틀곡 'BAD'였다. 149만명 이상의 이용자가 3103만회 이상 청취했으며 멜론 TOP100 일간차트에서 최고 7위를 기록했다.에이티즈는 올해 2월 미니 13집을 시작으로 11월 미니 15집까지 'GOLDEN HOUR' 시리즈 앨범 3장",
-          "published": "2026-12-24T10:31:01+00:00",
+          "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데이트 예고",
+          "link": "https://zdnet.co.kr/view/?no=20261224215137",
+          "summary": "[지디넷코리아]카카오게임즈가 서비스하고 슈퍼캣이 개발한 MMORPG '도깨비의세계'가 새해 상반기 대규모 콘텐츠 확장과 플레이 부담 완화에 나선다.카카오게임즈는 지난 24일 공식 유튜브 채널을 통해 온라인 쇼케이스 '도깨비전'을 열고, 새해 1월부터 4월까지의 주요 업데이트 로드맵을 공개했다. 이날 방송에는 차명수 카카오게임즈 사업실장과 장수민 슈퍼캣 디렉터, 박성준 슈퍼캣 PD가 출연해 향후 업데이트 계획과 서비스 방향을 소개하고 이용자 질의응답을 진행했다.개발진은 새해 1월 6일 예정된 대규모 업데이트 '일상초월'을 기점으로 이용자의 성장 피로도를 낮추는 데 초점을 맞췄다. 우선 1월 캐릭터 도술의 '돌파'와 '각성' 상한은 상향하지 않고 현행 시스템을 유지하기로 했다.장수민 슈퍼캣 디렉터는 \"돌파와 각성 확장은 당분간 진행하지 않을 예정\"이라며 \"향후에도 이용자들이 천천히 따라올 수 있도록 점진적으로 성장 구간을 열고, 마지막 구간에 많은 이용자가 자리한 것을 확인한 뒤 다음 ",
+          "published": "2026-12-25T01:17:32+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 7,
+          "score": 5,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
             "recency": 1,
-            "event_bonus": 2,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "funding"
-          ]
+          "event_labels": []
         },
         {
-          "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHeEk1SFFoekw3UElibHhJZmFaMjlkaDZuT2tUd0w4SWtJRkRQOTR4azQxSHMwRDB5ZlZ3b3BGLUtmTU4ySWYydXZhdTg5cWFYTWFaWjE2blV0a2QtUzhYNG1kYzhmMUJCa1E?oc=5",
-          "summary": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-24T02:20:08+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+          "link": "https://zdnet.co.kr/view/?no=20261225205751",
+          "summary": "[지디넷코리아]국내 주요 클라우드 서비스 사업자(CSP)인 네이버클라우드에서 침해사고가 발생하면서 금융권이 의존하는 CSP 건전성·안전성 평가 체계의 실효성이 논란이 되고 있다. 사고는 공공기관용 영역에서 발생했지만, 금융회사의 수탁사 리스크 관리가 ‘서류상 분리’를 넘어 실제 관리·운영 계층 취약점까지 제때 포착할 수 있느냐가 쟁점이다.네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상 접근을 인지해 24일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다고 25일 보도됐다. 이번 사고로 일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부가 유출된 것으로 파악됐다.공공용 클라우드는 정부·공공기관만 이용하도록 일반 기업용·금융용 환경과 물리적으로 분리해 둔 전용 구역을 뜻하며, 쿠버네티스는 여러 서버에 나뉘어 돌아가는 프로그램(컨테이너)을 자동으로 켜고 끄고 장애 시 복구·확장해 주는 운영 소프트웨어이다. 즉, NK",
+          "published": "2026-12-25T12:12:30+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "korea_fintech",
           "category_display": "한국 핀테크",
-          "score": 6,
+          "score": 5,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
+            "source": 1,
             "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -273,29 +233,8 @@
     },
     "mirae_asset": {
       "display_name": "미래에셋",
-      "count": 1,
-      "articles": [
-        {
-          "title": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTFhnajNSV1pvYWZ1WTRhNHEyRlNWaXJoYU5GYk1UdUhXWTFCVGhSQW95V0c1MEU1LVJKclZ5eUxwZHl1NzR1WkFOanZENmhfUnRPZ01uaFBHUTQtSGI2Rk1xWHdKYTZ6OF82S2IyMTU?oc=5",
-          "summary": "미래에셋컨설팅, 디지털엑스에 305억 추가 출자 취소 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-24T09:23:40+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "mirae_asset",
-          "category_display": "미래에셋",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     }
   }
 }
