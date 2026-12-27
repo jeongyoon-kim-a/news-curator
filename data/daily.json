@@ -1,106 +1,65 @@
 {
-  "generated_at": "2026-12-26T00:58:37.621606+00:00",
-  "total_articles": 10,
+  "generated_at": "2026-12-27T00:25:52.902526+00:00",
+  "total_articles": 5,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 0,
-      "articles": []
+      "count": 1,
+      "articles": [
+        {
+          "title": "스타링크, 스마트폰 데이터 몰리면 옆 위성에 넘긴다",
+          "link": "https://zdnet.co.kr/view/?no=20261227072444",
+          "summary": "[지디넷코리아]스페이스X가 스마트폰과 직접 통신하는 스타링크 위성에 데이터 트래픽이 몰리면 주변의 다른 위성에 레이저로 데이터를 넘겨 처리하는 기술을 개발했다. 기존 위성인터넷망의 여유 용량을 활용해 위성 이동통신 서비스의 품질을 높이는 방식이다.25일(현지시간) 미국 과학기술 전문매체 인터레스팅엔지니어링에 따르면 스페이스X는 지난 22일 미국 특허청으로부터 위성을 활용한 이동통신 데이터 백홀 조정 기술에 관한 특허(US 12,840,793 B1)를 확보했다.핵심은 서로 다른 역할을 하는 스타링크 위성을 연계하는 데 있다.스마트폰과 직접 통신하는 DTC(Direct to Cell) 위성은 지상 이동통신 기지국 역할을 한다. 반면 일반 스타링크 위성은 위성인터넷 서비스를 제공하면서 지상국과 데이터를 주고받는다.두 종류의 위성 모두 레이저 통신 장비를 갖추고 있다는 점에 스페이스X는 주목했다.예컨대 인구가 밀집한 도시 상공에서 DTC 위성에 스마트폰 이용자의 데이터 트래픽이 집중되면 위",
+          "published": "2026-12-26T22:24:44+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     },
     "bigtech": {
       "display_name": "빅테크",
-      "count": 8,
+      "count": 4,
       "articles": [
         {
-          "title": "\"삼성전자, 새해 HBM 매출 1위\"",
-          "link": "https://zdnet.co.kr/view/?no=20261225180934",
-          "summary": "[지디넷코리아]삼성전자가 새해 SK하이닉스를 제치고 고대역폭메모리(HBM) 매출 1위를 차지할 것이란 전망이 나왔다. 며칠 전에는 삼성전자가 새해 HBM 출하량 1위에 오를 것이란 전망이 나왔다.시장조사업체 트렌드포스가 24일(현지시간) 제시한 새해 메모리 반도체 업체별 HBM 매출 점유율 예상치는 ▲삼성전자 40% ▲SK하이닉스 32% ▲마이크론 23% 등이다. 2026년과 비교했을 때 삼성전자는 34%에서 40%로 상승하고, SK하이닉스는 45%에서 32%로 하락하며, 마이크론은 21%에서 23%로 상승할 것으로 전망됐다. 삼성전자 HBM 매출 점유율 확대 배경에 대해 트렌드포스는 \"삼성전자 HBM4(6세대 HBM) 성능이 안정적이고, 새해 엔비디아의 루빈 울트라 플랫폼과 AMD의 MI500 시리즈 생산 확대가 삼성전자의 HBM 공급 확대에 기여할 것\"이라며 \"구글 맞춤형 반도체(ASIC) 프로젝트(텐서처리장치·TPU) 수요가 견조해 삼성전자의 HBM3E(5세대 HBM) 출하량이",
-          "published": "2026-12-25T09:15:03+00:00",
+          "title": "\"아이폰 에어2 OLED, 삼성D·LGD 함께 납품\"",
+          "link": "https://zdnet.co.kr/view/?no=20261226224541",
+          "summary": "[지디넷코리아]애플이 새해 상반기 출시할 아이폰 에어2용 유기발광다이오드(OLED)를 삼성디스플레이와 LG디스플레이가 함께 납품할 것이라고 시장조사업체 유비리서치가 지난 24일 전망했다. 아이폰 에어는 2025년 처음 출시한 '슬림' 아이폰이다. 유비리서치는 \"당초 아이폰 에어2용 OLED는 삼성디스플레이가 독점 공급할 예정인 것으로 알려졌다\"면서도 \"LG디스플레이가 내년 1월 아이폰 에어2용 OLED 양산을 시작할 예정\"이라고 밝혔다. 유비리서치는 \"아이폰 에어는 첫 제품이 출시된 2025년 출하량이 기대를 밑돌았다\"며 \"애플은 아이폰 에어2에 전작 OLED 재고를 활용하고 신규 주문을 최소화하려는 움직임을 보였다\"고 설명했다. 애플은 올해 하반기 아이폰18 시리즈부터 상위 라인업(프로·프로맥스)과 폴더블폰 아이폰 듀오는 예년처럼 하반기에 출시하고, 18 일반형 모델과 에어2는 새해 3월경 출시할 예정이다. 에어2에는 전작과 동일한 6.5인치 저온다결정산화물(LTPO) 박막트랜지스",
+          "published": "2026-12-26T23:00:03+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 14,
+          "score": 12,
           "score_breakdown": {
-            "keyword": 8,
+            "keyword": 3,
             "source": 1,
-            "recency": 1,
-            "event_bonus": 4,
+            "recency": 3,
+            "event_bonus": 5,
             "noise_penalty": 0
           },
           "event_labels": [
-            "earnings",
+            "regulation",
             "funding"
           ]
         },
         {
-          "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-          "link": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-          "summary": "Megaspeed International – the Singapore-based cloud-computing firm embroiled in the controversy around Jensen Huang, founder and CEO of US chip giant Nvidia – will face criminal charges in its home territory on Monday, adding to the mounting scrutiny on the company. The charges were filed against Megaspeed under the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act 1992 and other legislation, according to a hearing listing published by Singapore’s court system.",
-          "published": "2026-12-25T05:30:06+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "exec_change"
-          ]
-        },
-        {
-          "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-          "link": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-          "summary": "Catch up on some of SCMP’s biggest stories about AI and tech developments in China this year. If you would like to see more of our reporting, please consider subscribing. 1. The AI industrial revolution: why US faces a historic tech reckoning from China From EVs to robotics, China’s advancement in cutting-edge tech has seen it shake off the West’s long-standing belief in US exceptionalism. 2. With new GPU, Hygon takes on Nvidia in China’s bid to overcome US curbs Chinese chip designer Hygon...",
-          "published": "2026-12-25T03:20:07+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
-          "link": "https://zdnet.co.kr/view/?no=20261225113221",
-          "summary": "[지디넷코리아]싱가포르 법무장관실(AGC)이 엔비디아 GPU의 중국 우회수출 의혹을 받고 있는 데이터센터 기업 '메가스피드 인터내셔널'을 오는 28일 형사 기소할 예정이다.24일(현지시간) 채널뉴스아시아(CNA) 등 싱가포르 언론에 따르면, 싱가포르 법무장관실은 싱가포르 경찰과 세관의 수사 결과를 토대로 28일 형사 기소를 진행할 예정이다.CNA는 \"메가스피드에 싱가포르의 '범죄수익 몰수법'이 적용될 예정이며 유죄가 인정되면 각 혐의당 최대 100만 싱가포르달러(약 10억 2730만원) 또는 범죄수익의 두 배 중 더 높은 금액이 벌금으로 부과된다\"고 설명했다.다만 싱가포르 당국은 아직 구체적으로 어떤 재산이나 자금이 범죄수익에 해당하는지 공개하지 않았다. 엔비디아 GPU 구매·판매 대금이나 서버 거래 자금이 포함됐는지도 확인되지 않았다. 문제가 된 거래와 자금의 성격은 향후 법원 심리와 수사 과정에서 확인될 전망이다.메가스피드는 엔비디아의 주요 동남아시아 고객사 중 하나다. 최근 2",
-          "published": "2026-12-25T03:21:24+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
-          "link": "https://zdnet.co.kr/view/?no=20261225143351",
-          "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간 ",
-          "published": "2026-12-25T09:51:14+00:00",
+          "title": "네 면이 다 둥글다…아이폰20 프로 사면 곡면 유리 유출",
+          "link": "https://zdnet.co.kr/view/?no=20261226071446",
+          "summary": "[지디넷코리아]내년 가을 출시될 아이폰20 프로(가칭)에는 위·아래·좌·우 네 면이 모두 둥글게 휘어진 ‘쿼드 커브드 글래스(사면 곡면 유리)’가 적용돼, 하나의 매끄러운 유리 조약돌 같은 파격적인 디자인을 선보일 것이란 전망이 우세다. 아이폰20 프로 새 디자인을 짐작할 수 있는 쿼드 커브드 글래스 사진이 공개돼 화제가 되고 있다고 주요 외신들이 25일(현지시간) IT 팁스터 아이스유니버스를 인용 보도했다. 보도에 따르면 아이스유니버스는 \"아이폰20 프로 시리즈에 적용될 쿼드 커브드 커버 글래스\"라며 사진을 공개했다.아이스유니버스는 해당 부품 사진이 애플의 공급망 파트너인 폭스콘에서 나온 것이라고 밝혔다.쿼드 커브드 디스플레이는 아이폰20 프로의 모든 면을 감싸 베젤이 없는 디자인처럼 보이게끔 할 예정이다. 최고급 아이폰20 프로는 디스플레이 크기도 기존 6.3인치에서 6.4인치로 커지고 프로 맥스 모델의 경우 기존 6.9에서 7인치로 커질 것으로 전해지고 있다.그 동안 나온 소문",
+          "published": "2026-12-26T00:32:09+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
@@ -115,63 +74,43 @@
             "noise_penalty": 0
           },
           "event_labels": [
-            "earnings"
+            "funding"
           ]
         },
         {
-          "title": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44MGJUaTViTTJndktLYXhQTlc4UTZ0bWtHQVVZV212Yi1vaVVtWFJBTHk0RHItdjZScll3ZVNsUkFSaFh1YXpjT1YwakF0cVNqXy1GOExZTXpDSHg4bEFUQ3JQanBBcmZWN0E?oc=5",
-          "summary": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-25T02:47:08+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
+          "link": "https://zdnet.co.kr/view/?no=20261226213825",
+          "summary": "[지디넷코리아]지난 18일, 미국 앤트로픽이 선언한 정책 하나가 AI 업계를 발칵 뒤집어 놓았다. 차세대 오퍼스(Opus) 모델부터 대규모언어모델(LLM)의 사전학습 연구를 돕지 않겠다는 공지였다. 데이터 처리부터 모델 구조, 스케일링까지 AI 개발 핵심 과정에 클로드(Claude)를 쓸 수 없게 막은 것이다. 정작 앤트로픽 내부 연구용 모델에는 이 제한을 두지 않았다. \"우리의 발견은 지키되, 외부 경쟁자가 우리 모델로 연구하는 것은 막겠다\"는 노골적인 사다리 걷어차기였다. 이튿날 튜링상 수상자 얀 르쿤이 X에 \"클로드와 결별할 시간(Time to declaude)\"이라고 적었고, 그 당시 주말 사이에 '디클로드(DeClaude)' 불매 운동이 빠르게 번졌다.기묘한 것은 그 직후 주식시장 풍경이다. 불매 운동 열기와 무관하게 앤트로픽(나스닥: ANT) 시가총액은 2조 달러를 돌파하며 알파벳(GOOGL) 시가총액의 57% 수준까지 치솟았다.냉정하게 두 기업의 체급을 비교해 보자. 알",
+          "published": "2026-12-26T12:38:25+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 6,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
-            "recency": 1,
+            "source": 1,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mU0toRHVqUVBYcEx5bTB0UlE5WFF0TUFwbEotZnNTcURGM1NuT2I5SFVHa2lscW9YRGl3Z29xdUREVjZOMWQzLUh4cG5ZWmszQVFKX20tczJrMnhJbW0wSlZlQTFsdThsdHc?oc=5",
-          "summary": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-25T06:45:53+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "\"아이폰18·아이폰18e 꼭 닮았네\"…나란히 놓인 모형 사진 유출",
+          "link": "https://zdnet.co.kr/view/?no=20261226071244",
+          "summary": "[지디넷코리아]애플이 내년 초 공개할 예정인 아이폰18, 아이폰18e, 아이폰 에어2 모형 이미지가 유출됐다.맥루머스, 폰아레나 등 IT매체는 IT 팁스터 소니 딕슨이 공개한 해당 제품들의 모형 이미지를 최근 보도했다. 이번 유출 이미지는 아이폰18과 보급형 모델인 아이폰18e의 디자인이 기존 모델보다 훨씬 더 유사해질 것이라는 전망에 힘을 싣고 있다.아이폰18은 후면 카메라 렌즈 2개의 배치 방식이 전작인 아이폰17과 다소 달라졌다. 아이폰17은 카메라 렌즈를 둘러싼 돌출형 모듈을 적용했지만, 아이폰18은 각 카메라 렌즈가 기기 후면에서 직접 돌출되는 형태로 바뀐 것으로 보인다.아이폰18과 아이폰18e는 카메라 개수와 크기를 제외하면 외관상 거의 동일하다. 아이폰18e는 단일 카메라 오른쪽에 플래시와 마이크가 배치된 반면, 아이폰18은 두 카메라 렌즈 사이에 플래시와 마이크가 일렬로 자리 잡고 있다.앞서 지난주 IT 유튜브 채널 맥스테크를 운영하는 바딤 유리예프도 디자인이 유사한 ",
+          "published": "2026-12-26T02:28:49+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 6,
+          "score": 5,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vSlJHdW5NWmpyeUt6UkxwcmMzOXNXVmRMeFBRVWVSeVBCWGNnWUlXUUplQkFlZDJ1OFlMcWxNd2JqTS1VeTdlRVJRUXpzR2NiY3Z3UnVBRUR2WXl4TFZzV051QXpYR2g0RXc?oc=5",
-          "summary": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-25T10:04:19+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
+            "source": 1,
             "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -187,49 +126,8 @@
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 2,
-      "articles": [
-        {
-          "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데이트 예고",
-          "link": "https://zdnet.co.kr/view/?no=20261224215137",
-          "summary": "[지디넷코리아]카카오게임즈가 서비스하고 슈퍼캣이 개발한 MMORPG '도깨비의세계'가 새해 상반기 대규모 콘텐츠 확장과 플레이 부담 완화에 나선다.카카오게임즈는 지난 24일 공식 유튜브 채널을 통해 온라인 쇼케이스 '도깨비전'을 열고, 새해 1월부터 4월까지의 주요 업데이트 로드맵을 공개했다. 이날 방송에는 차명수 카카오게임즈 사업실장과 장수민 슈퍼캣 디렉터, 박성준 슈퍼캣 PD가 출연해 향후 업데이트 계획과 서비스 방향을 소개하고 이용자 질의응답을 진행했다.개발진은 새해 1월 6일 예정된 대규모 업데이트 '일상초월'을 기점으로 이용자의 성장 피로도를 낮추는 데 초점을 맞췄다. 우선 1월 캐릭터 도술의 '돌파'와 '각성' 상한은 상향하지 않고 현행 시스템을 유지하기로 했다.장수민 슈퍼캣 디렉터는 \"돌파와 각성 확장은 당분간 진행하지 않을 예정\"이라며 \"향후에도 이용자들이 천천히 따라올 수 있도록 점진적으로 성장 구간을 열고, 마지막 구간에 많은 이용자가 자리한 것을 확인한 뒤 다음 ",
-          "published": "2026-12-25T01:17:32+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 5,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
-          "link": "https://zdnet.co.kr/view/?no=20261225205751",
-          "summary": "[지디넷코리아]국내 주요 클라우드 서비스 사업자(CSP)인 네이버클라우드에서 침해사고가 발생하면서 금융권이 의존하는 CSP 건전성·안전성 평가 체계의 실효성이 논란이 되고 있다. 사고는 공공기관용 영역에서 발생했지만, 금융회사의 수탁사 리스크 관리가 ‘서류상 분리’를 넘어 실제 관리·운영 계층 취약점까지 제때 포착할 수 있느냐가 쟁점이다.네이버클라우드는 지난 23일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상 접근을 인지해 24일 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다고 25일 보도됐다. 이번 사고로 일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부가 유출된 것으로 파악됐다.공공용 클라우드는 정부·공공기관만 이용하도록 일반 기업용·금융용 환경과 물리적으로 분리해 둔 전용 구역을 뜻하며, 쿠버네티스는 여러 서버에 나뉘어 돌아가는 프로그램(컨테이너)을 자동으로 켜고 끄고 장애 시 복구·확장해 주는 운영 소프트웨어이다. 즉, NK",
-          "published": "2026-12-25T12:12:30+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 5,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
