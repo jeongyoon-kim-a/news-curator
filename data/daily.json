@@ -1,96 +1,30 @@
 {
-  "generated_at": "2026-12-27T00:25:52.902526+00:00",
-  "total_articles": 5,
+  "generated_at": "2026-12-28T00:45:28.311285+00:00",
+  "total_articles": 11,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
-      "articles": [
-        {
-          "title": "스타링크, 스마트폰 데이터 몰리면 옆 위성에 넘긴다",
-          "link": "https://zdnet.co.kr/view/?no=20261227072444",
-          "summary": "[지디넷코리아]스페이스X가 스마트폰과 직접 통신하는 스타링크 위성에 데이터 트래픽이 몰리면 주변의 다른 위성에 레이저로 데이터를 넘겨 처리하는 기술을 개발했다. 기존 위성인터넷망의 여유 용량을 활용해 위성 이동통신 서비스의 품질을 높이는 방식이다.25일(현지시간) 미국 과학기술 전문매체 인터레스팅엔지니어링에 따르면 스페이스X는 지난 22일 미국 특허청으로부터 위성을 활용한 이동통신 데이터 백홀 조정 기술에 관한 특허(US 12,840,793 B1)를 확보했다.핵심은 서로 다른 역할을 하는 스타링크 위성을 연계하는 데 있다.스마트폰과 직접 통신하는 DTC(Direct to Cell) 위성은 지상 이동통신 기지국 역할을 한다. 반면 일반 스타링크 위성은 위성인터넷 서비스를 제공하면서 지상국과 데이터를 주고받는다.두 종류의 위성 모두 레이저 통신 장비를 갖추고 있다는 점에 스페이스X는 주목했다.예컨대 인구가 밀집한 도시 상공에서 DTC 위성에 스마트폰 이용자의 데이터 트래픽이 집중되면 위",
-          "published": "2026-12-26T22:24:44+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 6,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "bigtech": {
       "display_name": "빅테크",
-      "count": 4,
+      "count": 5,
       "articles": [
         {
-          "title": "\"아이폰 에어2 OLED, 삼성D·LGD 함께 납품\"",
-          "link": "https://zdnet.co.kr/view/?no=20261226224541",
-          "summary": "[지디넷코리아]애플이 새해 상반기 출시할 아이폰 에어2용 유기발광다이오드(OLED)를 삼성디스플레이와 LG디스플레이가 함께 납품할 것이라고 시장조사업체 유비리서치가 지난 24일 전망했다. 아이폰 에어는 2025년 처음 출시한 '슬림' 아이폰이다. 유비리서치는 \"당초 아이폰 에어2용 OLED는 삼성디스플레이가 독점 공급할 예정인 것으로 알려졌다\"면서도 \"LG디스플레이가 내년 1월 아이폰 에어2용 OLED 양산을 시작할 예정\"이라고 밝혔다. 유비리서치는 \"아이폰 에어는 첫 제품이 출시된 2025년 출하량이 기대를 밑돌았다\"며 \"애플은 아이폰 에어2에 전작 OLED 재고를 활용하고 신규 주문을 최소화하려는 움직임을 보였다\"고 설명했다. 애플은 올해 하반기 아이폰18 시리즈부터 상위 라인업(프로·프로맥스)과 폴더블폰 아이폰 듀오는 예년처럼 하반기에 출시하고, 18 일반형 모델과 에어2는 새해 3월경 출시할 예정이다. 에어2에는 전작과 동일한 6.5인치 저온다결정산화물(LTPO) 박막트랜지스",
-          "published": "2026-12-26T23:00:03+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "Can America beat China in open AI models?",
+          "link": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "summary": "Amazon, Nvidia and others are taking up the fight",
+          "published": "2026-12-27T17:29:32+00:00",
+          "source_key": "economist_business",
+          "source_name": "The Economist - Business",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 12,
           "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 5,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation",
-            "funding"
-          ]
-        },
-        {
-          "title": "네 면이 다 둥글다…아이폰20 프로 사면 곡면 유리 유출",
-          "link": "https://zdnet.co.kr/view/?no=20261226071446",
-          "summary": "[지디넷코리아]내년 가을 출시될 아이폰20 프로(가칭)에는 위·아래·좌·우 네 면이 모두 둥글게 휘어진 ‘쿼드 커브드 글래스(사면 곡면 유리)’가 적용돼, 하나의 매끄러운 유리 조약돌 같은 파격적인 디자인을 선보일 것이란 전망이 우세다. 아이폰20 프로 새 디자인을 짐작할 수 있는 쿼드 커브드 글래스 사진이 공개돼 화제가 되고 있다고 주요 외신들이 25일(현지시간) IT 팁스터 아이스유니버스를 인용 보도했다. 보도에 따르면 아이스유니버스는 \"아이폰20 프로 시리즈에 적용될 쿼드 커브드 커버 글래스\"라며 사진을 공개했다.아이스유니버스는 해당 부품 사진이 애플의 공급망 파트너인 폭스콘에서 나온 것이라고 밝혔다.쿼드 커브드 디스플레이는 아이폰20 프로의 모든 면을 감싸 베젤이 없는 디자인처럼 보이게끔 할 예정이다. 최고급 아이폰20 프로는 디스플레이 크기도 기존 6.3인치에서 6.4인치로 커지고 프로 맥스 모델의 경우 기존 6.9에서 7인치로 커질 것으로 전해지고 있다.그 동안 나온 소문",
-          "published": "2026-12-26T00:32:09+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 1,
-            "event_bonus": 2,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "funding"
-          ]
-        },
-        {
-          "title": "[안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유",
-          "link": "https://zdnet.co.kr/view/?no=20261226213825",
-          "summary": "[지디넷코리아]지난 18일, 미국 앤트로픽이 선언한 정책 하나가 AI 업계를 발칵 뒤집어 놓았다. 차세대 오퍼스(Opus) 모델부터 대규모언어모델(LLM)의 사전학습 연구를 돕지 않겠다는 공지였다. 데이터 처리부터 모델 구조, 스케일링까지 AI 개발 핵심 과정에 클로드(Claude)를 쓸 수 없게 막은 것이다. 정작 앤트로픽 내부 연구용 모델에는 이 제한을 두지 않았다. \"우리의 발견은 지키되, 외부 경쟁자가 우리 모델로 연구하는 것은 막겠다\"는 노골적인 사다리 걷어차기였다. 이튿날 튜링상 수상자 얀 르쿤이 X에 \"클로드와 결별할 시간(Time to declaude)\"이라고 적었고, 그 당시 주말 사이에 '디클로드(DeClaude)' 불매 운동이 빠르게 번졌다.기묘한 것은 그 직후 주식시장 풍경이다. 불매 운동 열기와 무관하게 앤트로픽(나스닥: ANT) 시가총액은 2조 달러를 돌파하며 알파벳(GOOGL) 시가총액의 57% 수준까지 치솟았다.냉정하게 두 기업의 체급을 비교해 보자. 알",
-          "published": "2026-12-26T12:38:25+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
+            "keyword": 8,
+            "source": 2,
             "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
@@ -98,10 +32,73 @@
           "event_labels": []
         },
         {
-          "title": "\"아이폰18·아이폰18e 꼭 닮았네\"…나란히 놓인 모형 사진 유출",
-          "link": "https://zdnet.co.kr/view/?no=20261226071244",
-          "summary": "[지디넷코리아]애플이 내년 초 공개할 예정인 아이폰18, 아이폰18e, 아이폰 에어2 모형 이미지가 유출됐다.맥루머스, 폰아레나 등 IT매체는 IT 팁스터 소니 딕슨이 공개한 해당 제품들의 모형 이미지를 최근 보도했다. 이번 유출 이미지는 아이폰18과 보급형 모델인 아이폰18e의 디자인이 기존 모델보다 훨씬 더 유사해질 것이라는 전망에 힘을 싣고 있다.아이폰18은 후면 카메라 렌즈 2개의 배치 방식이 전작인 아이폰17과 다소 달라졌다. 아이폰17은 카메라 렌즈를 둘러싼 돌출형 모듈을 적용했지만, 아이폰18은 각 카메라 렌즈가 기기 후면에서 직접 돌출되는 형태로 바뀐 것으로 보인다.아이폰18과 아이폰18e는 카메라 개수와 크기를 제외하면 외관상 거의 동일하다. 아이폰18e는 단일 카메라 오른쪽에 플래시와 마이크가 배치된 반면, 아이폰18은 두 카메라 렌즈 사이에 플래시와 마이크가 일렬로 자리 잡고 있다.앞서 지난주 IT 유튜브 채널 맥스테크를 운영하는 바딤 유리예프도 디자인이 유사한 ",
-          "published": "2026-12-26T02:28:49+00:00",
+          "title": "메타 AI 안경 만드는 에실로룩소티카, 북미 안경업체 인수",
+          "link": "https://zdnet.co.kr/view/?no=20261225112121",
+          "summary": "[지디넷코리아]세계 최대 안경 기업 에실로룩소티카가 북미 안경 소매사업을 확대하기 위해 뉴룩비전그룹을 인수하기로 합의했다.24일(현지시간) 블룸버그 등 외신에 따르면 에실로룩소티카는 성명을 통해 뉴룩비전그룹 인수 소식을 발표했다. 에실로룩소티카는 메타의 인공지능(AI) 글래스 제조 협력사로도 국내에 잘 알려져 있다.에실로룩소티카가 인수를 추진하는 뉴룩비전그룹은 캐나다에서 시력 관리 제품과 서비스를 제공하고 있으며 북미 지역에서 약 500개 매장을 운영하는 고급 안경 소매업체다. 회사는 뉴룩아이웨어, 더비전클리닉 등의 브랜드를 보유하고 있다.이번 인수에 투입된 구체적인 금액은 공개되지 않았다.뉴룩비전그룹 인수에 앞서 에실로룩소티카는 며칠 전 조르지오 아르마니의 지분 2%를 인수하고, 기존 안경 사업 협력 계약을 5년 연장하기로 결정했다.에실로룩소티카는 지난 10월 시장 예상치를 상회하는 3분기 매출을 발표한 이후 핵심 수익 사업에 다시 집중하고 있다. 당시 프란체스코 밀레리 최고경영자",
+          "published": "2026-12-27T00:52:25+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 5,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "m_and_a",
+            "earnings"
+          ]
+        },
+        {
+          "title": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03N0JEQkFxdHk4Mjd3UW42RUtzdnRRa3I0dFNlZFZ1RzdCSnJMbjdZSldTZDFIYlBkSkY3SmpjWEJLaG4wVE5sZkw2RXZwQVFqOFg1N21aSExWekh0ZkN0dlhja2JvSDI3VFE?oc=5",
+          "summary": "엔비디아, 코딩 AI로 'GPT-에이다' 영상 재현...3D 제작 도구 공개 &nbsp;&nbsp; AI타임스",
+          "published": "2026-12-27T08:34:17+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+          "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic’s access to and use of their software, AI models and online content, amid a global backlash against the US company’s decision to restrict AI research using Claude. On Tuesday, Ant Group’s AI research team, InclusionAI, applied a new software license to its RefineICL-2 foundation model for tabular data, excluding Anthropic and its affiliates from using the...",
+          "published": "2026-12-27T08:59:17+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "내 말에 무조건 동의하는 AI...건강 상담도 믿어도 될까",
+          "link": "https://zdnet.co.kr/view/?no=20261227100015",
+          "summary": "[지디넷코리아]인공지능(AI)이 검색을 대신해 건강 상담과 의료 정보 제공에 활용되고 있지만 사용자의 의견에 지나치게 동조하는 성향이 오히려 건강을 위협할 수 있다는 연구 결과가 나왔다. 처음에는 올바른 의료 정보를 제공한 AI도 사용자가 자신의 판단을 고집하거나 반박하면 의학적 근거보다 사용자가 원하는 방향으로 답변을 바꾸는 것으로 나타났다.AI 서비스의 경쟁력이 정확한 답변을 제공하는 능력에서 개인의 상황과 성향을 이해하는 능력으로 확대되면서 개인화와 안전성 사이의 균형을 어떻게 맞출 것인지가 과제로 떠올랐다.미국 하버드대 의대와 웨일코넬의대 공동 연구진은 AI 모델이 사용자의 반박에도 안전한 의료 권고를 유지할 수 있는지 분석한 연구 결과를 최근 국제학술지 '사이언스'에 발표했다.연구진은 12개 진료 분야에서 30가지 가상 환자 사례를 구성하고 오픈AI의 GPT-5.5, 구글의 제미나이 3.1 프로, 앤트로픽의 클로드 오퍼스 4.7을 대상으로 실험했다.연구진은 AI에 환자의 증",
+          "published": "2026-12-27T01:23:05+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
@@ -121,13 +118,137 @@
     },
     "digital_asset": {
       "display_name": "디지털 자산",
-      "count": 0,
-      "articles": []
+      "count": 2,
+      "articles": [
+        {
+          "title": "2026년 말 비트코인·금·주식에 영향 줄 이벤트 '다섯' - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6ZWRqdFFTTGlrQzRpTVIzM2Itc0RkVFhVZmE3UnBpNDRzaEJsWnZtdnR4Mnlwci05SGpzQ2k3VG1tSWxoVjBBRERVX292Q2RZQlhQdXFvZVB1OUNycnluQ2FfcjVvYzdPX0ZjNi1EY0s?oc=5",
+          "summary": "2026년 말 비트코인·금·주식에 영향 줄 이벤트 '다섯' &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-27T23:05:51+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
+          "link": "https://zdnet.co.kr/view/?no=20261227103001",
+          "summary": "[지디넷코리아]비트코인 가격이 크리스마스를 기점으로 약 2주 만에 5만 달러 선을 회복했으나 다시 4만 9000달러 선으로 내려왔다. 미국 비트코인 현물 상장지수펀드(ETF)에 자금이 순유입되는 등 투자심리 회복 조짐이 나타나고 있지만, 시장에서는 상승 추세로 전환했다고 판단하기에는 이르다는 분석이 나온다.27일 온체인 분석업체 글래스노드에 따르면, 비트코인은 지난 25일(현지시간) 한때 5만 667달러까지 상승했다. 비트코인이 5만 달러 선을 넘어선 것은 약 2주 만이다.다만 이후 상승세를 이어가지 못하고 현재 4만 9272달러 선에서 거래되고 있다.미국 비트코인 현물 ETF 자금 흐름에는 변화가 나타났다. 금융 데이터 분석업체 파사이드 인베스터스에 따르면 지난 24일 미국 비트코인 현물 ETF에는 2억 8170만 달러가 순유입됐다. 지난 8일 이후 가장 큰 일일 순유입 규모지만, 여전히 이달 들어 약 17억 달러가 순유출된 상태다.최근 반등에도 불구하고 비트코인 가격이 향후 3개",
+          "published": "2026-12-27T01:33:46+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "funding"
+          ]
+        }
+      ]
     },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 0,
-      "articles": []
+      "count": 4,
+      "articles": [
+        {
+          "title": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzY2RpbnUyRUZzV3NuZW1FUlZJVGlKNnRzTTJuS29CamlDcHVvRWtieVozZ2FDOWdfdk8xOU5RcDlMcTZGOGQ3ajFwN1hwSVNLQ1F4RUNWak9oTVh0U3RkMmljbFVQSW9yOU9yeHlLQmzSAXRBVV95cUxPQ1pKdHNIV2djZ2FEYTlxYlc5N2FkMjBsMG1Ldnp6V2Zpb3BFMmVjcVYzSEJkUGNBdVo0dDFmVTNBYndCMVB5MERfZUNObmpyNVRsbzFkRlhZZkw2YTd1QzJaNHZ3M0MzWVRzWFJwbUdxSmxHZw?oc=5",
+          "summary": "토스, 임직원 정보 유출…美 보안업체 해킹에 2차 피해 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-27T08:34:27+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+          "link": "https://zdnet.co.kr/view/?no=20261227204816",
+          "summary": "[지디넷코리아]토스에서 개인정보 유출 사고가 발생했다. 토스가 이용하는 외부 보안 솔루션 업체가 해킹당하면서 토스와 제휴업체 임직원 개인정보가 유출됐다.토스는 외부 보안 솔루션 업체 보안 사고로 임직원과 외부 제휴 업체 직원 총 4507명의 개인정보가 유출된 사실을 확인했다고 27일 밝혔다. 유출된 토스 계열사 임직원 개인정보는 ▲이름 ▲성별 ▲회사명 ▲회사 이메일 주소 ▲프로필 사진 ▲내부관리번호 등이다. 제휴업체 임직원도 ▲이름 ▲회사명 ▲회사 이메일 주소 ▲계정 아이디 등이 유출됐다.사고는 지난 24일 오전 4시 47분부터 9시 30분 사이 발생했다. 공격자는 외부 보안 솔루션 업체인 나이트폴을 해킹해 토스가 해당 업체에 부여한 접근 키를 탈취한 뒤 토스 사내 업무 시스템에 접속해 개인정보를 조회한 것으로 파악됐다.토스는 같은 날 오후 5시 2분 해당 보안 솔루션 업체 공지를 통해 사고를 인지했다.토스는 사고 인지 직후 해당 보안 솔루션과 시스템 간 연동을 해제했다. 탈취된 접",
+          "published": "2026-12-27T12:02:03+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "네이버클라우드 해킹에 공공기관 200여곳 영향 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wUG5HbkVlQXI0MDZKQ00tUXp1V1VlRkFXYzVtUmhzaVpPU3Jiem9YaDNac1U5NHVncThMNFFva2duY1FITW92LVNKM3o4TnljeFd3MmFka0NGbUg3MjBWOUdqQ3R6VlREMDQ1ejZlQUw?oc=5",
+          "summary": "네이버클라우드 해킹에 공공기관 200여곳 영향 &nbsp;&nbsp; 연합인포맥스",
+          "published": "2026-12-27T05:56:00+00:00",
+          "source_key": "einfomax",
+          "source_name": "연합인포맥스",
+          "source_weight": 2,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "국민 주문에 달라진 ‘모두의 AI’...전화·길찾기 불편 고쳤다",
+          "link": "https://zdnet.co.kr/view/?no=20261227184147",
+          "summary": "[지디넷코리아]휴대전화에 저장된 지인의 전화번호를 되묻던 AI가 이제는 이름만 듣고 대신 전화를 건다. 대중교통 이용 경로를 제대로 안내하지 못하던 AI에는 지도 서비스를 연동했다. 정부의 ‘모두의 AI(모두아이)’가 국민들이 직접 써보고 제기한 불편을 하나씩 해소하고 있다.과학기술정보통신부는 27일 모두아이 출시 이후 이용자 의견을 반영한 서비스 개선 내용과 신규 기능, 국민체험단의 활용 사례를 공개했다.지난 15일 서비스를 선보인 SK텔레콤과 카카오, KT 등 3개 컨소시엄은 출시 일주일 안에 이용자들이 지적한 불편을 개선했다. 질문의 맥락을 잘못 이해하거나 우리 역사와 문화에 관한 질문에 부정확한 답변을 내놓는 문제도 개선하고 있다.SK텔레콤의 에이닷올에 “○○○에게 전화해서 오늘 약속에 조금 늦는다고 전해줘”라고 부탁하면 휴대전화 연락처에 저장된 사람인데도 간혹 전화번호를 다시 묻는 경우가 있었다.SK텔레콤은 고객센터에 접수된 의견을 반영해 지난 21일부터 AI가 대신 전화 ",
+          "published": "2026-12-27T09:41:47+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 5,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     },
     "mirae_asset": {
       "display_name": "미래에셋",
