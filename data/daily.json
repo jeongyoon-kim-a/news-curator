@@ -1,26 +1,46 @@
 {
-  "generated_at": "2026-12-29T03:31:13.434575+00:00",
+  "generated_at": "2026-12-30T01:47:37.428852+00:00",
   "total_articles": 12,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
+      "count": 2,
       "articles": [
         {
-          "title": "박민우 포티투닷 대표, \"테슬라에 뒤처졌다\" 비판 속 '자율주행 속도전' 강조 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xZEVfZEk0Z3YySU5PYkdoaGZlcFZJS0dNQlI4UkdqVnJYamlldGx2ekpYRklqR2huUmh2Nml4eWkxeFBTT1JXMEdPZnllVGpQWGJKRnR0Yzg5RUFMcFZSY19WZTdwS0ZsalE?oc=5",
-          "summary": "박민우 포티투닷 대표, \"테슬라에 뒤처졌다\" 비판 속 '자율주행 속도전' 강조 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-28T03:44:02+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
+          "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+          "summary": "SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services for operations happening on and near the lunar surface.",
+          "published": "2026-12-29T16:51:30+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "elon_musk",
           "category_display": "일론 머스크",
-          "score": 6,
+          "score": 8,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
-            "recency": 1,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "운전대 놓는 시대 성큼…자율주행 경쟁 새해 분수령",
+          "link": "https://zdnet.co.kr/view/?no=20261229160341",
+          "summary": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다. 16개 분야별 올해 성과와 과제를 정리하고, 본격적인 AX 시대를 맞아 정미년(丁未年) 글로벌 주도권을 거머쥘 우리 ICT 산업의 내일을 전망한다. [편집자주]\"2027년은 2028년에 만들어야 할 차량의 기술이 완성되고, 모든 과정 상의 이슈가 해결돼야 하는 해입니다.\"박민우 현대자동차·기아 첨단차량플랫폼(AVP)본부장 겸 포티투닷 대표는 지난 28일 임직원들에게 전달한 연말 영상 메시지에서 새해 자율주행 기술 개발에 속도를 내야 한다며 이같이 강조했다.새해 자동차 산업이 자율주행 기술 경쟁의 분수령을 맞는다. 미국에서는 테슬라와 현대차그룹이 무인 ",
+          "published": "2026-12-29T23:53:12+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
@@ -33,33 +53,50 @@
       "count": 8,
       "articles": [
         {
-          "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-          "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-          "published": "2026-12-29T01:26:23+00:00",
+          "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+          "summary": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb. 9 about the safety of their technology.",
+          "published": "2026-12-29T16:03:02+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 13,
+          "score": 15,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 10,
             "source": 3,
-            "recency": 3,
-            "event_bonus": 4,
+            "recency": 2,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "earnings",
-            "funding"
-          ]
+          "event_labels": []
         },
         {
-          "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
-          "summary": "After record-breaking IPO, the AI model maker gets used to life as a public company",
-          "published": "2026-12-28T12:02:01+00:00",
+          "title": "Four predictions for cybersecurity in 2027",
+          "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;",
+          "published": "2026-12-29T10:00:00+00:00",
+          "source_key": "mit_tech_review",
+          "source_name": "MIT Technology Review",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 12,
+          "score_breakdown": {
+            "keyword": 9,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
+          "summary": "The chipmaker and its CEO Jensen Huang seek stability amid a continuing scandal",
+          "published": "2026-12-29T12:02:01+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
@@ -74,14 +111,76 @@
             "noise_penalty": 0
           },
           "event_labels": [
-            "funding"
+            "exec_change"
           ]
         },
         {
-          "title": "젠스파크, MS 손잡고 기업용 AI 에이전트 사업 확대",
-          "link": "https://zdnet.co.kr/view/?no=20261229104258",
-          "summary": "[지디넷코리아]젠스파크가 마이크로소프트(MS)와 협력해 기업용 인공지능(AI) 에이전트 사업 확대에 나선다.젠스파크는 MS와의 협업을 기반으로 기업 업무 환경에 AI 에이전트를 연계하고 조직 내부 지식 활용을 지원하고 있다고 29일 밝혔다.젠스파크는 MS AI 에이전트 관리 플랫폼 'MS 에이전트 365' 출시 파트너로 참여했다. 기업 고객이 MS 365 업무 환경에서 젠스파크 AI 에이전트를 활용해 자료 조사와 데이터 분석, 문서 작성, 프레젠테이션 제작 등 업무를 수행하도록 돕는다.MS는 이달 공개한 공식 고객 사례에서 젠스파크가 클라우드 플랫폼 애저를 기반으로 AI 에이전트를 운영하고 기업 업무 환경과 연계하는 방식을 소개했다.해당 자료에는 젠스파크가 전 세계 7000곳 이상의 기업 고객을 확보하고 연환산 매출 2억5000만 달러를 돌파했다는 내용도 담겼다.젠스파크는 기업 내부 지식 관리와 협업을 위한 '팀브레인'과 '젠팀'을 제공 중이다.팀브레인은 기업 내 문서와 이메일, 메",
-          "published": "2026-12-29T01:43:08+00:00",
+          "title": "Google says hacker stole code from 2 Gemini AI models in data breach",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+          "summary": "A hacker stole software code from two of Google’s recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rogue actor exploited a vulnerability “involving an employee credential” to break into a cloud testing environment hosting its Gemini models and obtain the code on Thursday and Friday. The company did not",
+          "published": "2026-12-29T20:56:01+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 11,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+          "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware. Speaking at the company’s annual developer conference in Beijing on Tuesday, founder and CEO Zhang Jianzhong said the domestically manufactured MTT S6000 tripled the AI computing power of its predecessor, the...",
+          "published": "2026-12-29T11:30:25+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "눈 내리는 도시로 간다...웨이모, 美 펜실베이니아 진출 승인",
+          "link": "https://zdnet.co.kr/view/?no=20261230085322",
+          "summary": "[지디넷코리아]구글 모회사 알파벳의 자율주행 기업 웨이모가 겨울철 눈이 자주 내리는 미국 펜실베이니아주로 운행 지역을 확대한다. 비교적 온화한 기후의 도시를 중심으로 사업을 확장해 온 웨이모가 눈길과 빙판길에서도 안정적인 운행 능력을 보여줄 수 있을지 주목된다. 29일(현지시간) 미국 전기차 전문매체 인사이드EVs에 따르면 펜실베이니아주 교통부는 웨이모의 완전 무인 자율주행차 운행 신청을 승인했다. 운행 허가 지역은 필라델피아와 앨러게니, 델라웨어, 몽고메리 등 4개 카운티 일부 지역이다.웨이모는 지난 7월 무인운행 허가를 신청했다. 교통당국은 악천후와 도로 공사 구간 등 다양한 환경에서 차량이 안전하게 운행할 수 있는지 검토하고 여러 차례 신청서 보완을 요구했다. 펜실베이니아주에서 운전자 없이 자율주행차를 운행할 수 있도록 승인한 것은 이번이 처음이다.웨이모는 필라델피아를 시작으로 피츠버그에서도 무인택시 서비스를 선보일 계획이다. 현재 펜실베이니아주에서 운행하기 위해 교통당국에 등",
+          "published": "2026-12-29T23:59:10+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 6,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "아이폰18 닮은 아이폰18e, 카메라 제어 버튼까지 탑재하나",
+          "link": "https://zdnet.co.kr/view/?no=20261230080820",
+          "summary": "[지디넷코리아]애플이 내년 초 출시할 예정인 ‘아이폰18e’에 보급형 모델 최초로 카메라 제어 버튼을 탑재할 것이라는 전망이 나왔다.IT매체 맥루머스는 29일(현지시간) IT 팁스터 디지털챗스테이션의 전망을 인용해 이같이 보도했다.디지털챗스테이션은 웨이보를 통해 \"아이폰18e에 전용 카메라 버튼이 추가되면서 외관 디자인에도 변화가 있을 것으로 보인다\"고 밝혔다. 애플은 2024년 아이폰16 시리즈에 카메라 제어 기능을 처음 도입했지만, 보급형 모델인 아이폰16e와 아이폰17e에는 해당 기능을 적용하지 않았다.이달 초 IT 유튜브 채널 맥스테크를 운영하는 바딤 유리예프는 아이폰18과 아이폰18e 모형 이미지를 공개했다. 두 모델은 후면 카메라 개수를 제외하면 외관 디자인이 유사한 것으로 나타났다. 특히 오른쪽 측면을 보면 측면 버튼 아래에 두 번째 버튼이 배치되는 등 두 기기의 버튼 구성이 동일해 보인다고 맥루머스는 전했다.유리예프는 두 모델 모두 6.3인치 디스플레이를 탑재할 것이라",
+          "published": "2026-12-29T23:32:16+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
@@ -96,99 +195,65 @@
             "noise_penalty": 0
           },
           "event_labels": [
-            "earnings"
+            "funding"
           ]
         },
         {
-          "title": "싱가포르, '엔비디아 칩 밀수 혐의' 메가스피드 기소 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92U0F5WjFYVEhtQTFtVm12d1V3NVpKRU9FQU5QTGtkNUk5LTBJX05qMjR5VjJEQjJtVjhuc25VX1JMdEhJZmg4WmRpY3o4NjFaXzA4YWJpUkZSU04xTWtjUkh1MExpaVdNYmdWZmJWRW7SAXRBVV95cUxQcHVTaXhpSk9ZTjlfejVuYWVjZDRXZmxTYTdoX2ptUFNPWldvQlVxZE1iNzRiV2V2bU9BN0R4MVdMdzB0c28tZi1NeGd4Ql9POEdGU1doSzNhdUxvaExYSXZaQ3NESEhIOFo1Z0ctUVVQc2h0Rg?oc=5",
-          "summary": "싱가포르, '엔비디아 칩 밀수 혐의' 메가스피드 기소 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-28T05:28:46+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "인텔, GPU 한 장으로 초당 2000토큰 처리...엔비디아 독주에 도전 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaWnFEUTNFS0xkN3dDbUtjU2RtM0ZodlhfRDdxUFZPckp5YW9DX05EMndJYWF1eTFlSjg1dU1EMVRRVlVXZ05BLXhNZzdhWGZjSEZLX0tVa2dKMTB0SXQ3WVJscFE4RGxfVEE?oc=5",
-          "summary": "인텔, GPU 한 장으로 초당 2000토큰 처리...엔비디아 독주에 도전 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-28T06:43:28+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "SCMP Plus’ year in review 2026: US-China relations",
-          "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations",
-          "summary": "An unprecedented four face-to-face meetings between US President Donald Trump and Chinese President Xi Jinping anchored bilateral relations in 2026. The two leaders preserved a fragile trade truce brokered in Busan, South Korea, in October 2025 but deferred the resolution of disputes on core issues, from tariffs to frontier artificial intelligence (AI) models and energy markets. The impact of the Iran war and curbs on Chinese companies’ use of advanced Nvidia chips tested ties. While a...",
-          "published": "2026-12-28T08:15:08+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "알파벳, AI의 암호 해독 악용 제한에 동참 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83cEFTeDB1YnVHZHRBRmFEMW0yUVU5Q0ZYNjRkbWNQTmFMUUNOX1ZPWjlOT09TRm1DU2ZZa0ZFdmxsY1VxNlpQeXpISGwtdkpzLW1KQjVxemtRRlJSWDZWN0VvVTlwTG43bmJsRjIyUFk?oc=5",
-          "summary": "알파벳, AI의 암호 해독 악용 제한에 동참 &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-28T23:59:11+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
+          "title": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+          "summary": "A cyberattack that allowed a hacker to steal the code behind some of Google’s most advanced AI models is alarming the security world, with some industry executives warning that the theft may lead to more hacks.",
+          "published": "2026-12-29T15:15:16+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
           "score": 8,
           "score_breakdown": {
             "keyword": 3,
-            "source": 2,
-            "recency": 3,
+            "source": 3,
+            "recency": 2,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
+    },
+    "digital_asset": {
+      "display_name": "디지털 자산",
+      "count": 2,
+      "articles": [
+        {
+          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+          "summary": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+          "published": "2026-12-29T17:58:09+00:00",
+          "source_key": "bloomberg_markets",
+          "source_name": "Bloomberg Markets",
+          "source_weight": 3,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 2,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "코드는 AI가 짜고, 데이터센터는 사람이 짓는다",
-          "link": "https://zdnet.co.kr/view/?no=20261229093150",
-          "summary": "[지디넷코리아]인공지능(AI) 도입이 확산하면서 기술 기업들의 신입 채용은 줄어든 반면, 경력직 수요는 유지되고 데이터센터 건설과 보안 대응 분야의 인력 수요는 늘었다는 분석이 나왔다.28일(현지시간) 월스트리트저널(WSJ)에 따르면 린지 레이먼드 매사추세츠공대(MIT) 경제학자와 엘리너 딜런 마이크로소프트 리서치 연구원은 최근 AI 도구 도입 이후 기술 기업들의 채용 변화를 분석했다. 분석 결과 기업들은 주니어 프로그래머 채용 규모를 급격히 줄였다. 반면 시니어 프로그래머 채용은 견조하게 유지했다. 기업들은 시니어 직군에서 과거보다 경력이 많고 학력이 높은 인재를 선호하는 경향을 보였다.프로그래밍 비중이 상대적으로 낮은 주니어 기술직 채용은 영향을 받지 않았다. 인프라 엔지니어링 직군이 대표적이다. 이 직군은 서버와 네트워크, 스토리지를 구축하고 유지·관리한다. AI가 대규모 해고를 불러오지는 않았지만, 신입 채용 동결로 이어지고 있다. 주니어 프로그래머는 코딩 자체가 시장에서 인",
-          "published": "2026-12-29T00:41:01+00:00",
+          "title": "수산아이앤티, SWG·SSL 제품에 PQC 적용 완료",
+          "link": "https://zdnet.co.kr/view/?no=20261230082853",
+          "summary": "[지디넷코리아]정보보호 전문기업 수산아이앤티가 양자내성암호(PQC, Post-Quantum Cryptography) 기술을 기반으로 네트워크 보안 솔루션의 기술 경쟁력을 강화하며 기업과 기관의 안정적인 암호체계 전환을 지원한다.회사는 유해사이트 차단 솔루션 'eWalker SWG'와 SSL 가시성 솔루션 'ePrism SSL VA'에 국제 표준 기반 하이브리드 양자내성 키 교환 기술을 적용했다고 29일 밝혔다.양자컴퓨팅 기술의 발전과 함께 글로벌 암호체계 전환이 가속화되고 있다. 국내에서도 정부가 국가 기밀 및 핵심 기반시설 등 중요시스템의 PQC 전환 목표를 기존 2035년에서 2031년으로 앞당긴 가운데, 금융권에서도 PQC 도입을 위한 기술검증과 보안 인프라 고도화가 추진되고 있다.금융위원회는 28일 간담회를 열고 대형 금융사가 전환 책임자 지정·전담조직 구성 등을 담은 계획을 금융감독원에 제출하도록 했다. 가상자산사업자는 통신·본인인증 구간을 내년 4분기부터 전환을 시작해 2",
+          "published": "2026-12-29T23:35:51+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
           "score": 7,
           "score_breakdown": {
             "keyword": 3,
@@ -201,77 +266,10 @@
         }
       ]
     },
-    "digital_asset": {
-      "display_name": "디지털 자산",
-      "count": 1,
-      "articles": [
-        {
-          "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
-          "summary": "Michael Saylor’s Strategy Inc. paused its Bitcoin buying after eight consecutive weeks of purchases and bought back $243 million more of its preferred shares as unrealized losses at the largest corporate holder of the cryptocurrency swelled to around $23 billion.",
-          "published": "2026-12-28T15:11:42+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
-    },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 2,
-      "articles": [
-        {
-          "title": "놓친 세금 돌려받고 정부 지원금 자동 신청…공공서비스 편리해진다",
-          "link": "https://zdnet.co.kr/view/?no=20261229102858",
-          "summary": "[지디넷코리아]정부가 국민의 연말정산 준비와 각종 지원금 신청 부담을 줄이기 위해 세금 환급금 조회부터 맞춤형 혜택 안내, 정부 지원금 자동 신청까지 지원하는 공공서비스를 확대한다.행정안전부는 이달 새롭게 도입되거나 개편된 세금·정부 혜택 관련 공공서비스 3종을 '알려드림, 혁신서비스-새해 알뜰혜택 서비스편'으로 선정해 소개한다고 29일 밝혔다.이번에 소개된 서비스는 국세 미수령 환급금 조회, 연말정산 맞춤형 안내, 정부24 혜택알리미 자동 신청 등이다.먼저 국세청의 '국세 미수령 환급금 조회 서비스'를 통해 홈택스뿐 아니라 평소 사용하는 은행 앱 등에서도 돌려받지 못한 세금을 확인하도록 지원한다.행안부가 해당 서비스를 민간에 개방하면서 KB스타뱅킹, i-ONE Bank, 신한SOL뱅크, 우리WON뱅킹, 네이버페이 등에서도 미수령 국세 환급금 조회 기능을 제공 중이다.새해 3월부터는 민간 앱을 통한 환급금 조회 범위를 지방세로 확대할 예정이다. 행안부는 금융·플랫폼 기업과 협력해 관",
-          "published": "2026-12-29T01:29:09+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaXNFTjViTWNIVElsTzB2a2RQTzJhd2V1dTVRX0t5dlA1MjNyblZrZGtPQUF6aFd5ZzAySnA3UlZOYk1QbE9KUldyRTlCQXJaVXFReVdUMjFuTVNEZm15OGxscGp0TVZWYkE?oc=5",
-          "summary": "AI 비서 '피클' 주간 이용자 300만 돌파...네이버 '버드' 약진 주목 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-28T06:21:47+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 6,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
