@@ -1,338 +1,21 @@
 {
-  "generated_at": "2026-12-31T01:32:32.154043+00:00",
-  "total_articles": 16,
+  "generated_at": "2027-01-01T01:48:59.725096+00:00",
+  "total_articles": 10,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 6,
+      "count": 1,
       "articles": [
         {
-          "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaW9SQVdlY0N3eWRZaDZxOTBPY2NKbVR6YVVuME5zd3N2cXNaVi1xUHlJYndzYWF6Qk1KVURmR0UyOVBOZFNBS3diOUUtdXpuLUVJa290ckY5SVhSS0llcjJWSUhpeEd3SGc?oc=5",
-          "summary": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-30T03:15:44+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 5,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation",
-            "exec_change"
-          ]
-        },
-        {
-          "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
-          "summary": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
-          "published": "2026-12-30T15:58:50+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 13,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "스페이스X, 앤트로픽 AI '증류' 논란…머스크, 가짜뉴스 맹비난(종합) - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JTC1nRzk0TXllMWF5WmNsNGNGYWdTN1hqUDFGSWtYbU1rY3pvZU1panhZRTRKZWxPUkVQMmx2SzFHeU9qTnJUdXhxQVV2UDZpemZwNTFCUEEyZ2pyWml6c24yUkNxUVNkVHFGTUZBWkc?oc=5",
-          "summary": "스페이스X, 앤트로픽 AI '증류' 논란…머스크, 가짜뉴스 맹비난(종합) &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-30T18:41:00+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZdE1uVnhrazByd1lLNGFjUVllRDlDOXktaXVZaHl1MmozbElBc1NGRHplVFZmR2QzaExuOWVNeXBvbU1aLWhBdkwzMDVWbGx4QWVLZW1USW9SZVhZTXFGV0x4STRNREtjUHc?oc=5",
-          "summary": "스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-30T21:25:09+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "\"고속도로 못 타고 추우면 멈춘다\"…테슬라 사이버캡 구매 후기 봤더니",
-          "link": "https://zdnet.co.kr/view/?no=20261231084818",
-          "summary": "[지디넷코리아]운전대와 페달이 없는 테슬라의 자율주행 전용 차량 '사이버캡'이 개인 고객에게 인도되기 시작한 가운데 실제 구매 후기가 공개됐다. 자율주행 성능에 대해서는 긍정적인 평가가 나왔지만 주행 가능 속도와 지역, 기상 조건 등에서 상당한 제약이 있는 것으로 나타났다.30일(현지시간) 전기차 전문매체 일렉트렉에 따르면 미국 유명 IT 유튜버 마케스 브라운리(MKBHD)는 최근 사이버캡을 인도받은 뒤 약 8분 분량의 차량 리뷰 영상을 엑스(X)에 공개했다.브라운리는 자신이 사이버캡을 구매한 3번째 개인 고객이라고 소개했다. 테슬라는 지난 23일 미국 텍사스주 오스틴에서 첫 개인 고객에게 사이버캡을 인도했다.브라운리에 따르면 차량을 인도받을 당시 테슬라 측으로부터 고속도로를 이용할 수 없고 최고 주행 속도는 시속 50마일(약 80km)로 제한된다는 안내를 받았다. 폭우가 내리거나 기온이 화씨 28도(섭씨 영하 2.2도) 미만으로 떨어질 경우에도 주행할 수 없다.비교적 온화한 기후의",
-          "published": "2026-12-31T00:03:41+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓ - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50SkxzWGRDWHNVZTJvYkRQT3lqUUd3VFZWQjJiMjhUYnNHZFdNcG4xY19rMktRWHNBcW13c0RnRmlhUlFuQzFjTVlrWHJuN1NxamZYWWVSdm5aQ0YxRE9xTDF1Z2dkV282RnI2QUZVMXo?oc=5",
-          "summary": "스페이스X, '그록' 학습에 앤트로픽 AI 몰래 사용 논란…주가 장중 3%대↓ &nbsp;&nbsp; 연합인포맥스",
-          "published": "2026-12-30T17:39:57+00:00",
-          "source_key": "einfomax",
-          "source_name": "연합인포맥스",
-          "source_weight": 2,
-          "category": "elon_musk",
-          "category_display": "일론 머스크",
-          "score": 5,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": -2
-          },
-          "event_labels": []
-        }
-      ]
-    },
-    "bigtech": {
-      "display_name": "빅테크",
-      "count": 8,
-      "articles": [
-        {
-          "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-          "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
-          "published": "2026-12-30T12:48:36+00:00",
-          "source_key": "bloomberg_markets",
-          "source_name": "Bloomberg Markets",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 12,
-          "score_breakdown": {
-            "keyword": 8,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
-          "summary": "Anthropic PBC disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery prompted backlash and spyware accusations.",
-          "published": "2026-12-30T18:08:49+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 3,
-            "recency": 2,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
-          "link": "https://zdnet.co.kr/view/?no=20261230104059",
-          "summary": "[지디넷코리아]글로벌 완성차 업체들이 자율주행 인공지능(AI) 반도체 내재화에 속도를 내고 있다. 미국 테슬라에 이어 중국 샤오펑과 니오도 자체 개발한 반도체를 양산차에 적용 중이다. 엔비디아 등 외부 업체에 대한 의존도를 낮추고 생산 원가 절감과 자율주행 성능 향상을 동시에 확보하려는 전략으로 풀이된다.31일 업계에 따르면 샤오펑은 지난 28일 반도체 사업을 담당하는 자회사 제니스(Xenith)를 공개하고 자율주행 업체 시니어 인텔리전트 드라이빙, 자동차 전장 업체 조이넥스트와 3자 전략적 협력 협약을 체결했다.3사는 샤오펑이 자체 개발한 튜링 AI 반도체를 기반으로 대형 화물운송용 고성능 제어기와 레벨4 자율주행 시스템을 공동 개발할 계획이다. 승용차에 적용하던 자체 반도체의 활용 범위를 항만과 철도 물류시설 등으로 확대하는 것이다.샤오펑은 자체 개발한 휴머노이드 로봇 '아이언'에도 튜링 반도체 3개를 탑재했다.허샤오펑 샤오펑 회장은 내년부터 소비자 대상 하드웨어 판매 중심의 사",
-          "published": "2026-12-30T23:30:01+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 9,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sdHFpcE8tRXBTaEdzUHZuTkNDaU5mcl9iRVBvRG1Fd1Q1NXBTZ0tyR1V2cUllYW5xczdmVU5XOGZCa2otRlJsQ0pCZnJ4dmh2T3B0cGI3Y3hQbzBqbVJEblZIc19pRWNWSlE?oc=5",
-          "summary": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-30T02:11:22+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "엔비디아, 여러 로봇이 '두뇌' 공유...협업 성공률 37.7%→86.8% - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KTWY4ZWRPWTN2QzNLYXVsSkh1RTRaVXA0Y1hzNG91c1lEd3lpakRFTmxsQVk2Y2xIVl9UempVcGtYRzZMNDItdXM0S05LNHQ3VXZ6MzkyTE1HS1pMaEdmVW9IaEo3N1Iyc2c?oc=5",
-          "summary": "엔비디아, 여러 로봇이 '두뇌' 공유...협업 성공률 37.7%→86.8% &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-30T05:51:39+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "가상도로 3만번 달린 자율주행 AI…KAIST 연구진, 엔비디아 국제대회 혁신상 - AI타임스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqYThWMFBrUk9UelR3ZVRPLThXTHYyVTZSOTdGdEhSODlUNHN1VlhWbmJubDlINkRUMUVrQndSVlFuWmVqRWcyaW90cWU4UW5uTFRkMlRCYU5Rb1EyNldSVWI3U0RScmptT1E?oc=5",
-          "summary": "가상도로 3만번 달린 자율주행 AI…KAIST 연구진, 엔비디아 국제대회 혁신상 &nbsp;&nbsp; AI타임스",
-          "published": "2026-12-30T06:54:21+00:00",
-          "source_key": "aitimes",
-          "source_name": "AI타임스",
-          "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단” - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nTTNUZ2lRTjNaQ1I5Q2U4TlVUVTN4ZlR5NFA0VTN0SmZQZjFDUUdRUnN3cDREQ1d5SVpmSEpTM0loWk0wTmF0NzVlUlM0QQ?oc=5",
-          "summary": "구글 이어 앤트로픽도 해킹 표적…“시스템 침입 시도 차단” &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-30T23:08:51+00:00",
+          "title": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSm1zc1N0RG9mVEFLYXFOYm14UDdGWHJTWlZjVGRvQTJBc2p3LXJIVE9wejBaelEwTnEtNVo5bF8yN3kyNEQzLXlqWldYdllPMEE?oc=5",
+          "summary": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-31T11:44:52+00:00",
           "source_key": "mk_economy",
           "source_name": "매일경제",
           "source_weight": 2,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 8,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks at Event",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
-          "summary": "Meta Platforms Inc.’s Alexandr Wang apologized for remarks he made during a private event for tech entrepreneurs, after the New York Times described the AI chief using a pejorative to disparage human intelligence.",
-          "published": "2026-12-30T04:29:50+00:00",
-          "source_key": "bloomberg_tech",
-          "source_name": "Bloomberg Technology",
-          "source_weight": 3,
-          "category": "bigtech",
-          "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 3,
-            "recency": 1,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
-    },
-    "digital_asset": {
-      "display_name": "디지털 자산",
-      "count": 2,
-      "articles": [
-        {
-          "title": "Hong Kong’s fine for ex-HKMA chief’s fintech start-up thwarts firm’s stablecoin ambitions",
-          "link": "https://www.scmp.com/business/article/3379752/hong-kongs-fine-ex-hkma-chiefs-fintech-start-thwarts-firms-stablecoin-ambitions",
-          "summary": "The Hong Kong Monetary Authority (HKMA) has fined RD Wallet Technologies, a fintech start-up founded by the regulator’s former chief executive Norman Chan Tak-lam, underscoring the high compliance bar facing the city’s digital asset firms. The HKMA said on Monday that it had ordered RD Wallet to pay HK$1.4 million (US$178,550) in fines following an investigation into the firm’s anti-money-laundering and counterterrorist financing conduct. From November 2023 to March 2025, the company failed to..",
-          "published": "2026-12-30T05:00:07+00:00",
-          "source_key": "scmp_tech",
-          "source_name": "SCMP Tech",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 11,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 1,
-            "event_bonus": 3,
-            "noise_penalty": 0
-          },
-          "event_labels": [
-            "regulation"
-          ]
-        },
-        {
-          "title": "공정위, 네이버·두나무 결합 불허…“자사우대·경쟁사 차별 우려” - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CN3B3T3Jpc096bmRjNHJra0VTcTFDUk1XV1E0M2RPeGFXTG82MmpTb1otb3FENkJteFFZa213dWZVbXBWYmxfUUdkV0JycnA1akE?oc=5",
-          "summary": "공정위, 네이버·두나무 결합 불허…“자사우대·경쟁사 차별 우려” &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-30T03:00:00+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
           "score": 6,
           "score_breakdown": {
             "keyword": 3,
@@ -345,10 +28,207 @@
         }
       ]
     },
+    "bigtech": {
+      "display_name": "빅테크",
+      "count": 3,
+      "articles": [
+        {
+          "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
+          "link": "https://zdnet.co.kr/view/?no=20261231161758",
+          "summary": "[지디넷코리아]오라클이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴으로부터 최대 157억 달러를 조달한다. 오픈AI가 초기 투자 부담을 줄이면서 자체 설계한 반도체를 대규모로 활용할 기반을 마련해 엔비디아 그래픽처리장치(GPU) 의존도를 낮출 수 있을지 주목된다.28일(현지시간) 디인포메이션은 복수의 소식통을 인용해 오라클이 오픈AI의 AI 추론용 반도체 '할라피뇨(Jalapeño)' 구매를 위한 자금 조달 계약을 브로드컴과 체결했다고 보도했다.이번 거래는 오픈AI가 브로드컴과 공동 개발한 반도체를 오라클이 구매해 소유하고 오픈AI가 이를 빌려 사용하는 방식이다. 브로드컴은 오라클에 반도체 구매 자금을 지원한다.오라클과 브로드컴은 각각 미국 증권거래위원회(SEC)에 제출한 공시를 통해 동일한 규모의 대출 계약을 공개했다. 다만 계약 상대방과 구매 대상 장비는 구체적으로 명시하지 않았다.공시에 따르면 오라클은 2029년 3월 29일까지 최대 157억 달러를 나눠 인출할",
+          "published": "2026-12-31T07:18:06+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 3,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation"
+          ]
+        },
+        {
+          "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+          "summary": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
+          "published": "2026-12-31T12:02:01+00:00",
+          "source_key": "bloomberg_tech",
+          "source_name": "Bloomberg Technology",
+          "source_weight": 3,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 3,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "글로벌 IT 모니터링 기업 '데이터독' 해킹…협력사 정보 노출",
+          "link": "https://zdnet.co.kr/view/?no=20270101082226",
+          "summary": "[지디넷코리아]글로벌 클라우드 모니터링·보안 기업 '데이터독'이 외부 해킹 공격으로 일부 협력사의 정보가 노출되는 사고를 겪었다.31일(현지시간) 로이터통신과 디인포메이션에 따르면 외부 공격자가 최근 데이터독 내부 시스템에 무단으로 접근해 협력사 정보를 확보한 것으로 나타났다.공격자는 데이터독 시스템에 저장된 애플리케이션 키를 이용해 협력사의 애플리케이션프로그래밍인터페이스(API) 키와 조직 설정 정보, 이용자 이름 및 이메일 주소 등에 접근했다.피해 대상은 데이터독 제품을 재판매하거나 자사 서비스와 연동하는 기업들로 구성된 파트너 네트워크 소속 계정이다.데이터독은 지난 30일 피해 협력사에 보안 사고 관련 안내문을 전달했다.회사 측은 직원 인증정보가 유출되면서 이번 사고가 발생했으며 소수의 협력사에 영향을 미쳤다고 설명했다.구체적인 피해 기업 수와 정보 노출 규모는 공개되지 않았다.데이터독은 클라우드 인프라와 애플리케이션의 성능 및 보안 상태를 실시간으로 모니터링하는 서비스를 제공",
+          "published": "2026-12-31T23:48:27+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
+    },
+    "digital_asset": {
+      "display_name": "디지털 자산",
+      "count": 3,
+      "articles": [
+        {
+          "title": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVFZ5VjFnUEMxUjJWajBTU0t2cmVUVU1qWTZUQVU1VmRMSnZhcHprWkFwNDBaeks3bl91UUQxMFMzMFdJU2dDS0phdHM3b09FTEE?oc=5",
+          "summary": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 &nbsp;&nbsp; 매일경제 마켓",
+          "published": "2026-12-31T23:48:30+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeG80WnVOQVNkWnJ4VHdtU0FCOVQ2S2tjVDRnS215ckV1cFNjZ3dvVVJIekMyVkJxaWowOGJMSU81cTVxZlJ3MklWTmxacnpWankwTg?oc=5",
+          "summary": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-31T23:48:30+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "“떨어질 때 사라” 믿었는데…비트코인, 17년 만에 2년 연속 하락 ‘충격’ - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MME5fcHBIVjk1dF9KVHIxM1ROdmlvSEo0YkQ1S0lsSVphU1liek9HWkFkNGwtVmhuSjh1M2NLbVdyXzNPWHc4Y1g0M2xlcElLRHc?oc=5",
+          "summary": "“떨어질 때 사라” 믿었는데…비트코인, 17년 만에 2년 연속 하락 ‘충격’ &nbsp;&nbsp; 매일경제",
+          "published": "2026-12-31T02:28:37+00:00",
+          "source_key": "mk_economy",
+          "source_name": "매일경제",
+          "source_weight": 2,
+          "category": "digital_asset",
+          "category_display": "디지털 자산",
+          "score": 8,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
+    },
     "korea_fintech": {
       "display_name": "한국 핀테크",
-      "count": 0,
-      "articles": []
+      "count": 3,
+      "articles": [
+        {
+          "title": "안랩·구글 등 국내외 11대 기업이 본 2027년 보안 전망",
+          "link": "https://zdnet.co.kr/view/?no=20261231193136",
+          "summary": "[지디넷코리아]인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모가 달라지고 있다. 소프트웨어 공급망 공격은 개발 도구와 오픈소스뿐 아니라 클라우드 계정, 외부 서비스 연동, 응용프로그램 인터페이스(API)로 확대될 전망이다. 공격 대상도 디지털 시스템에 머물지 않는다. AI가 생산설비, 물류, 스마트빌딩 등 물리적 자산과 연결되면서 사이버 침해가 산업 현장의 가동 중단과 안전 문제로 이어질 수 있다. 작년에는 앤트로픽이 만든 범용AI 미토스가 등장해 세계 보안판을 흔들었다. 새해는 어떤 AI가 등장하며 그에 따라 보안판이 어떤 영향을 받을까. 특히 새해는 AI가 스스로 오류를 진단하고, 훈련 시스템을 개선하며, 분석까지 진행하는 자동화 모델을 만드는 RSI(Recursive Self-Improvement)가 등장하리라 예상된다. 정보",
+          "published": "2027-01-01T00:15:16+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 9,
+          "score_breakdown": {
+            "keyword": 5,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "퍼플렉시티 韓 공략 이끈 모리타 준, APAC 대표 사임",
+          "link": "https://zdnet.co.kr/view/?no=20261231201414",
+          "summary": "[지디넷코리아]글로벌 인공지능(AI) 검색 기업 퍼플렉시티의 아시아태평양(APAC) 시장 공략을 이끌어온 모리타 준 대표가 2년여 만에 회사를 떠난다.모리타 대표는 31일 지디넷코리아에 이날부로 퍼플렉시티에서의 업무를 마무리한다고 밝혔다.그는 \"앞으로 이루고 싶은 꿈들이 더 있기에 회사와 충분한 논의를 거쳐 서로의 앞날을 응원하며 내린 결정\"이라고 설명했다.모리타 대표의 향후 거취는 아직 정해지지 않았다. 퍼플렉시티도 차기 APAC 대표를 내정하지 않은 상태다. 한국 사업은 기존 담당자가 계속 지원할 예정이다.모리타 대표는 미국 스탠퍼드대와 하버드대 교육대학원을 거쳐 카카오 글로벌 블록체인 사업 일본 디렉터 등을 역임했다. 2024년 11월 퍼플렉시티에 합류해 한국과 일본, 대만, 홍콩, 싱가포르 등 아태지역 사업을 총괄했다.퍼플렉시티는 2022년 설립된 미국 AI 기업이다. 이용자가 질문하면 웹에서 관련 정보를 찾아 답변과 출처를 함께 제공하는 '답변 엔진'으로 성장했다. 최근에는",
+          "published": "2026-12-31T13:19:31+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 2,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "exec_change"
+          ]
+        },
+        {
+          "title": "李대통령 \"모두의 AI 국민과 키워가며 인공지능 주권 확립\"",
+          "link": "https://zdnet.co.kr/view/?no=20270101082515",
+          "summary": "[지디넷코리아]이재명 대통령이 인공지능(AI) 기술 발전에 따른 양극화에 선제적으로 대응하고 지난해 출시한 ‘모두의 AI’를 통해 인공지능 주권을 확립하겠다는 뜻을 밝혔다.이 대통령은 1일 신년사를 통해 “인공지능이 불러올 미래의 양극화까지 사전에 대비하겠다”며 “지난해 선보인 모두의 AI를 국민과 키워가며 인공지능 주권을 굳건히 확립하겠다”고 말했다.이어 “누구나 기술 발전의 혜택을 누릴 수 있도록 교육의 기회를 확대할 뿐 아니라 산업구조 전환과 일자리 문제에도 적극 대응하며 AI 기본사회를 향해 힘차게 나아가겠다”고 강조했다.모두의 AI는 지난해 12월15일 출시된 국산 AI 모델 기반의 대국민 서비스다. SK텔레콤의 에이닷올, KT의 이음큐브, 카카오의 톡톡박사 등 3개 서비스를 통해 전화와 문자, 카카오톡 등 일상에 익숙한 수단으로 누구나 무료로 AI를 이용할 수 있도록 했다.이 대통령은 새해 국정 목표로 양극화 극복을 제시하면서 AI가 가져올 혁신의 이면에 주목했다.이 대통",
+          "published": "2026-12-31T23:25:15+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "korea_fintech",
+          "category_display": "한국 핀테크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        }
+      ]
     },
     "mirae_asset": {
       "display_name": "미래에셋",
