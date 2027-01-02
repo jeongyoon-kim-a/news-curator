@@ -1,18 +1,81 @@
 {
-  "generated_at": "2027-01-01T01:48:59.725096+00:00",
+  "generated_at": "2027-01-02T01:51:19.254207+00:00",
   "total_articles": 10,
   "categories": {
     "elon_musk": {
       "display_name": "일론 머스크",
-      "count": 1,
+      "count": 4,
       "articles": [
         {
-          "title": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSm1zc1N0RG9mVEFLYXFOYm14UDdGWHJTWlZjVGRvQTJBc2p3LXJIVE9wejBaelEwTnEtNVo5bF8yN3kyNEQzLXlqWldYdllPMEE?oc=5",
-          "summary": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-31T11:44:52+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
+          "title": "앤트로픽, 컴퓨팅 등에 1,198조 원 지출 계약…美 SEC 6번 질의",
+          "link": "https://zdnet.co.kr/view/?no=20270101215905",
+          "summary": "[지디넷코리아]미국 증권거래위원회(SEC)가 앤트로픽의 상장을 심사하면서 보낸 질의서 6통 모두에서 AI 컴퓨팅 계약을 물은 것으로 나타났다. 공개된 문서에 따르면, 앤트로픽이 계약에 따라 앞으로 지출하기로 한 금액은 약 9,009억 달러(약 1,198조 원)이며 거의 전부가 컴퓨팅과 인프라 비용이다. 미국 매체 디인포메이션이 이 내용을 처음 보도했고, 더넥스트웹이 12월 31일(현지 시각) 질의서 원문을 확인해 전했다.상장을 준비하는 기업은 일반적으로 이런 질의서를 받으며, 질의서를 받았다고 해서 잘못이 있었다고 볼 수는 없다. SEC는 6월 26일 첫 질의서에서 스페이스X의 데이터센터 '콜로서스' 이용 계약을 설명하고 계약서를 제출하라고 요구했다. 앤트로픽은 통상적인 거래이며 특정 공급사에 의존하지 않는다고 답했다. SEC는 7월 28일 계약 규모가 450억 달러(약 59조 9,000억 원)에 가깝다는 보도를 근거로 다시 물었고, 앤트로픽은 설명을 늘렸지만 계약서는 제출하지 않았",
+          "published": "2027-01-01T12:59:05+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 10,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 1,
+            "event_bonus": 5,
+            "noise_penalty": 0
+          },
+          "event_labels": [
+            "regulation",
+            "funding"
+          ]
+        },
+        {
+          "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+          "link": "https://zdnet.co.kr/view/?no=20270101174636",
+          "summary": "[지디넷코리아]테슬라가 휴머노이드 로봇 ‘옵티머스’ 3세대 모델이 스스로 축구하는 모습을 공개했다고 인터레스팅엔지니어링 등 외신이 최근 보도했다.테슬라가 공개한 2분 39초 분량 영상에는 옵티머스 로봇들이 훈련 시설을 돌아다니며 축구공을 차는 모습이 담겼다. 3분 4초 길이 또 다른 영상에서는 로봇들의 달리기 속도와 공을 다루는 능력 등 축구 동작을 보다 자세히 확인할 수 있다. 테슬라는 영상에 등장하는 모든 로봇이 원격 조종 없이 자율적으로 작동했다고 밝혔다.옵티머스 개발 엔지니어에 따르면 테슬라는 처음에는 완전히 통제된 환경에서 휴머노이드 로봇을 훈련한 뒤 야외로 옮겨 울퉁불퉁한 지면과 요철, 진흙 등 다양한 환경에 적응하도록 했다.축구 시연은 로봇 성능이 얼마나 빠르게 향상되고 있는지를 보여주는 효과적인 방법이라는 설명이다. 특히 달리기 속도와 민첩성, 드리블 능력 등을 통해 로봇의 운동 능력 발전 수준을 확인할 수 있다고 덧붙였다.또한 옵티머스는 훈련 과정에서 외부 센서나 카",
+          "published": "2027-01-02T00:22:05+00:00",
+          "source_key": "zdnet_korea",
+          "source_name": "ZDNet Korea",
+          "source_weight": 1,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 7,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 1,
+            "recency": 3,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vRWtwQ1poRkR2WWt1NTVMc0tfVEtuUmw5d19BTlVuS1lZMHVKR2xmc01QdkNTOGVxQ3hHeFFmdF9NSEdfV3NHUUJMUk8zX3N4VS1fSk5NTjMyd0VRc0E2aUxyMzVaUld3d0E?oc=5",
+          "summary": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반 &nbsp;&nbsp; AI타임스",
+          "published": "2027-01-01T02:55:06+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
+          "category": "elon_musk",
+          "category_display": "일론 머스크",
+          "score": 6,
+          "score_breakdown": {
+            "keyword": 3,
+            "source": 2,
+            "recency": 1,
+            "event_bonus": 0,
+            "noise_penalty": 0
+          },
+          "event_labels": []
+        },
+        {
+          "title": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ya0dmZ2R3dFF0RmpfekxzSUlVeEQyUUo3ak1rOE0ybTJ6aWoydkgzc2IwSHhBZjFBN0NjR0hXazluMTU1VTdDdDJIQmkwZjlISUNIdEJsdGtDRGpBMEpOVGxqNGV6aWFwYmc?oc=5",
+          "summary": "xAI 공동 창업자, 4명으로 60일 만에 '딥시크 대항마' 개발 &nbsp;&nbsp; AI타임스",
+          "published": "2027-01-01T09:05:28+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
           "source_weight": 2,
           "category": "elon_musk",
           "category_display": "일론 머스크",
@@ -30,126 +93,58 @@
     },
     "bigtech": {
       "display_name": "빅테크",
-      "count": 3,
+      "count": 6,
       "articles": [
         {
-          "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
-          "link": "https://zdnet.co.kr/view/?no=20261231161758",
-          "summary": "[지디넷코리아]오라클이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴으로부터 최대 157억 달러를 조달한다. 오픈AI가 초기 투자 부담을 줄이면서 자체 설계한 반도체를 대규모로 활용할 기반을 마련해 엔비디아 그래픽처리장치(GPU) 의존도를 낮출 수 있을지 주목된다.28일(현지시간) 디인포메이션은 복수의 소식통을 인용해 오라클이 오픈AI의 AI 추론용 반도체 '할라피뇨(Jalapeño)' 구매를 위한 자금 조달 계약을 브로드컴과 체결했다고 보도했다.이번 거래는 오픈AI가 브로드컴과 공동 개발한 반도체를 오라클이 구매해 소유하고 오픈AI가 이를 빌려 사용하는 방식이다. 브로드컴은 오라클에 반도체 구매 자금을 지원한다.오라클과 브로드컴은 각각 미국 증권거래위원회(SEC)에 제출한 공시를 통해 동일한 규모의 대출 계약을 공개했다. 다만 계약 상대방과 구매 대상 장비는 구체적으로 명시하지 않았다.공시에 따르면 오라클은 2029년 3월 29일까지 최대 157억 달러를 나눠 인출할",
-          "published": "2026-12-31T07:18:06+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격 - AI타임스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xeXRFYlNyTl9OdmNrd19zX1NERkxFUmk2OGxQVlhyOC1IWlNjb3pXVW9JQkpsaVQzUE9aUzlFMVVyOUs5RWxFQVZPWUJIODVTY1VQUzljY0lJQjJkUG12RTlnaHBsX2JIdUE?oc=5",
+          "summary": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격 &nbsp;&nbsp; AI타임스",
+          "published": "2027-01-01T02:24:49+00:00",
+          "source_key": "aitimes",
+          "source_name": "AI타임스",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 10,
+          "score": 11,
           "score_breakdown": {
-            "keyword": 5,
-            "source": 1,
+            "keyword": 8,
+            "source": 2,
             "recency": 1,
-            "event_bonus": 3,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "regulation"
-          ]
+          "event_labels": []
         },
         {
-          "title": "Meta Pushes Muse Out Front as AI’s Next Big Thing",
-          "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
-          "summary": "The company is betting on the consumer AI agent to lead a new way for people to engage online",
-          "published": "2026-12-31T12:02:01+00:00",
+          "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "summary": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.",
+          "published": "2027-01-01T20:12:38+00:00",
           "source_key": "bloomberg_tech",
           "source_name": "Bloomberg Technology",
           "source_weight": 3,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 7,
+          "score": 11,
           "score_breakdown": {
-            "keyword": 3,
+            "keyword": 5,
             "source": 3,
-            "recency": 1,
+            "recency": 3,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "글로벌 IT 모니터링 기업 '데이터독' 해킹…협력사 정보 노출",
-          "link": "https://zdnet.co.kr/view/?no=20270101082226",
-          "summary": "[지디넷코리아]글로벌 클라우드 모니터링·보안 기업 '데이터독'이 외부 해킹 공격으로 일부 협력사의 정보가 노출되는 사고를 겪었다.31일(현지시간) 로이터통신과 디인포메이션에 따르면 외부 공격자가 최근 데이터독 내부 시스템에 무단으로 접근해 협력사 정보를 확보한 것으로 나타났다.공격자는 데이터독 시스템에 저장된 애플리케이션 키를 이용해 협력사의 애플리케이션프로그래밍인터페이스(API) 키와 조직 설정 정보, 이용자 이름 및 이메일 주소 등에 접근했다.피해 대상은 데이터독 제품을 재판매하거나 자사 서비스와 연동하는 기업들로 구성된 파트너 네트워크 소속 계정이다.데이터독은 지난 30일 피해 협력사에 보안 사고 관련 안내문을 전달했다.회사 측은 직원 인증정보가 유출되면서 이번 사고가 발생했으며 소수의 협력사에 영향을 미쳤다고 설명했다.구체적인 피해 기업 수와 정보 노출 규모는 공개되지 않았다.데이터독은 클라우드 인프라와 애플리케이션의 성능 및 보안 상태를 실시간으로 모니터링하는 서비스를 제공",
-          "published": "2026-12-31T23:48:27+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
+          "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+          "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. Known domestically as Xiaohongshu, the company is driving that push through Dots Studio, its artificial intelligence division, and its AI search platform Dots – a name it happens to share with US start-up OpenAI’s.",
+          "published": "2027-01-01T08:00:10+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
           "category": "bigtech",
           "category_display": "빅테크",
-          "score": 7,
-          "score_breakdown": {
-            "keyword": 3,
-            "source": 1,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        }
-      ]
-    },
-    "digital_asset": {
-      "display_name": "디지털 자산",
-      "count": 3,
-      "articles": [
-        {
-          "title": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVFZ5VjFnUEMxUjJWajBTU0t2cmVUVU1qWTZUQVU1VmRMSnZhcHprWkFwNDBaeks3bl91UUQxMFMzMFdJU2dDS0phdHM3b09FTEE?oc=5",
-          "summary": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 &nbsp;&nbsp; 매일경제 마켓",
-          "published": "2026-12-31T23:48:30+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMeG80WnVOQVNkWnJ4VHdtU0FCOVQ2S2tjVDRnS215ckV1cFNjZ3dvVVJIekMyVkJxaWowOGJMSU81cTVxZlJ3MklWTmxacnpWankwTg?oc=5",
-          "summary": "올해 1억원 다시 넘을까…지난해 43% 급락 비트코인, 전망 보니 &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-31T23:48:30+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
-          "score": 10,
-          "score_breakdown": {
-            "keyword": 5,
-            "source": 2,
-            "recency": 3,
-            "event_bonus": 0,
-            "noise_penalty": 0
-          },
-          "event_labels": []
-        },
-        {
-          "title": "“떨어질 때 사라” 믿었는데…비트코인, 17년 만에 2년 연속 하락 ‘충격’ - 매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MME5fcHBIVjk1dF9KVHIxM1ROdmlvSEo0YkQ1S0lsSVphU1liek9HWkFkNGwtVmhuSjh1M2NLbVdyXzNPWHc4Y1g0M2xlcElLRHc?oc=5",
-          "summary": "“떨어질 때 사라” 믿었는데…비트코인, 17년 만에 2년 연속 하락 ‘충격’ &nbsp;&nbsp; 매일경제",
-          "published": "2026-12-31T02:28:37+00:00",
-          "source_key": "mk_economy",
-          "source_name": "매일경제",
-          "source_weight": 2,
-          "category": "digital_asset",
-          "category_display": "디지털 자산",
           "score": 8,
           "score_breakdown": {
             "keyword": 5,
@@ -159,76 +154,78 @@
             "noise_penalty": 0
           },
           "event_labels": []
-        }
-      ]
-    },
-    "korea_fintech": {
-      "display_name": "한국 핀테크",
-      "count": 3,
-      "articles": [
+        },
         {
-          "title": "안랩·구글 등 국내외 11대 기업이 본 2027년 보안 전망",
-          "link": "https://zdnet.co.kr/view/?no=20261231193136",
-          "summary": "[지디넷코리아]인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모가 달라지고 있다. 소프트웨어 공급망 공격은 개발 도구와 오픈소스뿐 아니라 클라우드 계정, 외부 서비스 연동, 응용프로그램 인터페이스(API)로 확대될 전망이다. 공격 대상도 디지털 시스템에 머물지 않는다. AI가 생산설비, 물류, 스마트빌딩 등 물리적 자산과 연결되면서 사이버 침해가 산업 현장의 가동 중단과 안전 문제로 이어질 수 있다. 작년에는 앤트로픽이 만든 범용AI 미토스가 등장해 세계 보안판을 흔들었다. 새해는 어떤 AI가 등장하며 그에 따라 보안판이 어떤 영향을 받을까. 특히 새해는 AI가 스스로 오류를 진단하고, 훈련 시스템을 개선하며, 분석까지 진행하는 자동화 모델을 만드는 RSI(Recursive Self-Improvement)가 등장하리라 예상된다. 정보",
-          "published": "2027-01-01T00:15:16+00:00",
-          "source_key": "zdnet_korea",
-          "source_name": "ZDNet Korea",
-          "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 9,
+          "title": "US AI models are pulling ahead, but Beijing still has an edge",
+          "link": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+          "summary": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth. In December, a separate assessment by the China...",
+          "published": "2027-01-01T12:30:06+00:00",
+          "source_key": "scmp_tech",
+          "source_name": "SCMP Tech",
+          "source_weight": 2,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 8,
           "score_breakdown": {
             "keyword": 5,
-            "source": 1,
-            "recency": 3,
+            "source": 2,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         },
         {
-          "title": "퍼플렉시티 韓 공략 이끈 모리타 준, APAC 대표 사임",
-          "link": "https://zdnet.co.kr/view/?no=20261231201414",
-          "summary": "[지디넷코리아]글로벌 인공지능(AI) 검색 기업 퍼플렉시티의 아시아태평양(APAC) 시장 공략을 이끌어온 모리타 준 대표가 2년여 만에 회사를 떠난다.모리타 대표는 31일 지디넷코리아에 이날부로 퍼플렉시티에서의 업무를 마무리한다고 밝혔다.그는 \"앞으로 이루고 싶은 꿈들이 더 있기에 회사와 충분한 논의를 거쳐 서로의 앞날을 응원하며 내린 결정\"이라고 설명했다.모리타 대표의 향후 거취는 아직 정해지지 않았다. 퍼플렉시티도 차기 APAC 대표를 내정하지 않은 상태다. 한국 사업은 기존 담당자가 계속 지원할 예정이다.모리타 대표는 미국 스탠퍼드대와 하버드대 교육대학원을 거쳐 카카오 글로벌 블록체인 사업 일본 디렉터 등을 역임했다. 2024년 11월 퍼플렉시티에 합류해 한국과 일본, 대만, 홍콩, 싱가포르 등 아태지역 사업을 총괄했다.퍼플렉시티는 2022년 설립된 미국 AI 기업이다. 이용자가 질문하면 웹에서 관련 정보를 찾아 답변과 출처를 함께 제공하는 '답변 엔진'으로 성장했다. 최근에는",
-          "published": "2026-12-31T13:19:31+00:00",
+          "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+          "link": "https://zdnet.co.kr/view/?no=20270101111743",
+          "summary": "[지디넷코리아]구글이 '오픈소스' 인공지능(AI) 모델 성능 1위에 올랐다는 순위표가 소셜미디어(SNS)를 중심으로 확산하고 있다. 비공개로 지켜 온 최신 모델의 코드를 해커에게 털렸으니 '오픈당한 소스'가 됐다는 사실상 '조롱'이다. 구글뿐 아니라 다른 AI 기업을 겨냥한 공격마저 알려지면서, 해킹은 AI 산업을 위협하는 주요 변수로 떠올랐다.구글은 지난달 29일(현지시간) 직원 인증정보 관련 취약점을 악용한 공격자가 '제미나이 4 하이드로젠'과 '제미나이 4 카본'의 코드 일부를 복사해 갔다고 공개했다. 침입은 지난달 24~25일 모델 시험용 클라우드에서 일어났다.카본은 보안 취약점을 찾는 능력이 뛰어나 구글이 악용을 우려해 제한적으로 제공해 온 모델이다. 구글은 모델 변조나 고객, 학습 데이터에 접근한 흔적은 없으며 다른 모델에 접근한 정황도 없다고 설명했다.'왕관에 박힌 보석'으로 불리는 모델 가중치까지 빠져나갔을 수 있다는 우려는 파장을 키웠다. 가중치는 AI가 학습으로 익",
+          "published": "2027-01-01T05:00:03+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 7,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 5,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
             "recency": 1,
-            "event_bonus": 2,
+            "event_bonus": 0,
             "noise_penalty": 0
           },
-          "event_labels": [
-            "exec_change"
-          ]
+          "event_labels": []
         },
         {
-          "title": "李대통령 \"모두의 AI 국민과 키워가며 인공지능 주권 확립\"",
-          "link": "https://zdnet.co.kr/view/?no=20270101082515",
-          "summary": "[지디넷코리아]이재명 대통령이 인공지능(AI) 기술 발전에 따른 양극화에 선제적으로 대응하고 지난해 출시한 ‘모두의 AI’를 통해 인공지능 주권을 확립하겠다는 뜻을 밝혔다.이 대통령은 1일 신년사를 통해 “인공지능이 불러올 미래의 양극화까지 사전에 대비하겠다”며 “지난해 선보인 모두의 AI를 국민과 키워가며 인공지능 주권을 굳건히 확립하겠다”고 말했다.이어 “누구나 기술 발전의 혜택을 누릴 수 있도록 교육의 기회를 확대할 뿐 아니라 산업구조 전환과 일자리 문제에도 적극 대응하며 AI 기본사회를 향해 힘차게 나아가겠다”고 강조했다.모두의 AI는 지난해 12월15일 출시된 국산 AI 모델 기반의 대국민 서비스다. SK텔레콤의 에이닷올, KT의 이음큐브, 카카오의 톡톡박사 등 3개 서비스를 통해 전화와 문자, 카카오톡 등 일상에 익숙한 수단으로 누구나 무료로 AI를 이용할 수 있도록 했다.이 대통령은 새해 국정 목표로 양극화 극복을 제시하면서 AI가 가져올 혁신의 이면에 주목했다.이 대통",
-          "published": "2026-12-31T23:25:15+00:00",
+          "title": "서울대, 유지보수 업체 해킹에 이메일 사용자 목록 유출",
+          "link": "https://zdnet.co.kr/view/?no=20270101170547",
+          "summary": "[지디넷코리아]서울대학교의 구글 이메일 서비스를 유지보수하는 업체가 해킹당해 메일 전체 사용자 목록 파일이 유출됐다. 지난해 11월 중앙도서관 웹사이트 해킹으로 개인정보가 빠져나간 지 한 달여 만이다.1일 서울대에 따르면 유지보수 업체 에쓰비씨테크놀러지의 침해 사고로 구글 메일 이용자의 이름, 이메일 주소, 소속, 학생과 교직원 구분 정보가 유출됐다. 비밀번호는 유출되지 않았고 피해 인원은 아직 확인되지 않았다.업체 측 통지에 따르면 공격자는 서울대 메일 관리를 위해 연결해 둔 연동 정보를 악용했다. 지난달 30일 12시1분부터 오후 4시44분까지 약 4시간40분 동안 구글 워크스페이스 관리 환경에 비정상적으로 접근했다. 서울대가 파악한 유출 시점은 이날 오후 3시11분이다.서울대는 업체의 연동 권한을 회수하고 접근을 차단한 뒤 개인정보보호위원회, 한국인터넷진흥원(KISA), 교육부에 신고했다. 구성원에게는 비밀번호 외에 한 번 더 본인을 확인하는 절차인 2단계 인증을 설정하고 교수",
+          "published": "2027-01-01T09:06:14+00:00",
           "source_key": "zdnet_korea",
           "source_name": "ZDNet Korea",
           "source_weight": 1,
-          "category": "korea_fintech",
-          "category_display": "한국 핀테크",
-          "score": 7,
+          "category": "bigtech",
+          "category_display": "빅테크",
+          "score": 5,
           "score_breakdown": {
             "keyword": 3,
             "source": 1,
-            "recency": 3,
+            "recency": 1,
             "event_bonus": 0,
             "noise_penalty": 0
           },
           "event_labels": []
         }
       ]
+    },
+    "digital_asset": {
+      "display_name": "디지털 자산",
+      "count": 0,
+      "articles": []
+    },
+    "korea_fintech": {
+      "display_name": "한국 핀테크",
+      "count": 0,
+      "articles": []
     },
     "mirae_asset": {
       "display_name": "미래에셋",
